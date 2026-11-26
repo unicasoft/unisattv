@@ -16,6 +16,11 @@
       "id": "ezan_diger",
       "title": "Diğer vakitler ezanı",
       "description": "Öğle, ikindi, akşam ve yatsı için ezan kayıtları."
+    },
+    {
+      "id": "theme",
+      "title": "Temalar",
+      "description": "Menü ve bilgi paneli temaları (.utheme). İndirince Görünüm > Tema listesine eklenir."
     }
   ],
   "items": [
@@ -50,6 +55,36 @@
       "width": 1280,
       "height": 720,
       "thumb": "thumbs/sonbahar_temasi.jpg"
+    },
+    {
+      "id": "tema_muhafazakar",
+      "added": "2026-11-26",
+      "category": "theme",
+      "title": "Muhafazakâr",
+      "description": "Koyu yeşil ve altın; sekiz köşeli yıldız desenli panel.",
+      "file": "tema_muhafazakar.utheme",
+      "url": "media/tema_muhafazakar.utheme",
+      "type": "application/zip",
+      "size": 19546,
+      "sha256": "1de382a0158d88a079744742ce5199f67b7e40b5df0d76ef584293165bc426d6",
+      "thumb": "thumbs/tema_muhafazakar.jpg",
+      "themeKey": "muhafazakar",
+      "themeName": "Muhafazakâr"
+    },
+    {
+      "id": "tema_turkiye",
+      "added": "2026-11-26",
+      "category": "theme",
+      "title": "Türkiye",
+      "description": "Al ve beyaz; ay yıldızlı panel.",
+      "file": "tema_turkiye.utheme",
+      "url": "media/tema_turkiye.utheme",
+      "type": "application/zip",
+      "size": 15353,
+      "sha256": "c6db703aede4f7e18b17d7accce5d8f5e19569e33ac8c2700ecd5125e979e468",
+      "thumb": "thumbs/tema_turkiye.jpg",
+      "themeKey": "turkiye",
+      "themeName": "Türkiye"
     }
   ]
 }

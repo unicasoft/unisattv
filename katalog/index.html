@@ -82,10 +82,11 @@ function render() {
     const card = document.createElement('div');
     card.className = 'card';
     const video = item.type.startsWith('video/');
+    const audio = item.type.startsWith('audio/');
     card.innerHTML =
       '<div class="preview">' + (video
         ? '<img alt="" src="' + (item.thumb || '') + '"><video muted loop playsinline preload="none" src="' + item.url + '" hidden></video>'
-        : '<div class="audio">♪</div>') + '</div>' +
+        : audio ? '<div class="audio">♪</div>' : '<img alt="" src="' + (item.thumb || '') + '">') + '</div>' +
       '<div class="body"><div class="title"></div><div class="meta"></div><div class="stars"></div>' +
       '<div class="meta count"></div><div class="actions"><button class="play"></button><a class="down" href="' + item.url + '" download>İndir</a></div></div>';
     card.querySelector('.title').textContent = item.title;
@@ -105,6 +106,7 @@ function render() {
     card.querySelector('.count').textContent = downloads ? 'Bu tarayıcıdan ' + downloads + ' kez indirildi' : '';
     card.querySelector('.down').onclick = () => local.set('downloads:' + item.id, downloads + 1);
     const play = card.querySelector('.play');
+    if (!video && !audio) play.remove();
     play.textContent = video ? 'Önizle' : 'Dinle';
     play.onclick = () => {
       if (video) {
