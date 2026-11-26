@@ -8,9 +8,14 @@
       "description": "Radyo dinlerken ekranda dönen sessiz videolar (720p, döngü)."
     },
     {
-      "id": "ezan",
-      "title": "Ezan sesleri",
-      "description": "Namaz vakti bildirimiyle çalınabilecek ezan kayıtları."
+      "id": "ezan_sabah",
+      "title": "Sabah ezanı",
+      "description": "Sabah vakti için ezan kayıtları (\"Es-salâtu hayrun mine'n-nevm\" ile)."
+    },
+    {
+      "id": "ezan_diger",
+      "title": "Diğer vakitler ezanı",
+      "description": "Öğle, ikindi, akşam ve yatsı için ezan kayıtları."
     }
   ],
   "items": [
