@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UniSat TV Katalog</title>
+<meta name="description" content="UniSat TV için indirilebilir radyo arka planları ve sesler.">
+<style>
+:root{--page:#0d1218;--card:#161f2a;--line:#2b3746;--text:#eef2f7;--muted:#9fb0c6;--blue:#2f5f9e;--amber:#ffc107;--green:#3fae5a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:15px/1.5 "Segoe UI",Roboto,Arial,sans-serif}
+header{padding:22px 16px 8px;max-width:1180px;margin:0 auto}
+h1{margin:0;font-size:26px}
+.lead{color:var(--muted);margin:4px 0 0}
+nav{max-width:1180px;margin:14px auto 0;padding:0 16px;display:flex;gap:8px;flex-wrap:wrap}
+nav button{background:transparent;color:var(--text);border:1px solid var(--line);border-radius:20px;padding:6px 16px;font-size:15px;cursor:pointer}
+nav button.on{background:var(--blue);border-color:var(--blue)}
+main{max-width:1180px;margin:0 auto;padding:16px}
+.desc{color:var(--muted);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.preview{position:relative;aspect-ratio:16/9;background:#000}
+.preview img,.preview video{width:100%;height:100%;object-fit:cover;display:block}
+.preview .audio{display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:var(--amber)}
+.body{padding:12px 14px;flex:1;display:flex;flex-direction:column;gap:4px}
+.title{font-size:18px;font-weight:600}
+.meta{color:var(--muted);font-size:13px}
+.stars{color:var(--amber);font-size:20px;letter-spacing:2px;cursor:pointer;user-select:none}
+.stars span{opacity:.35}.stars span.on{opacity:1}
+.actions{display:flex;gap:8px;margin-top:8px}
+.actions button,.actions a{flex:1;text-align:center;border-radius:8px;padding:8px 0;font-size:15px;text-decoration:none;cursor:pointer;border:0}
+.play{background:var(--green);color:#fff}
+.down{background:var(--amber);color:#111}
+.empty{color:var(--muted);padding:30px 0}
+footer{max-width:1180px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <h1>UniSat TV Katalog</h1>
+  <p class="lead">Uygulamada Ayarlar › Sistem › Katalog'dan da indirilebilir. Puanlar ve indirme sayıları bu tarayıcıda tutulur.</p>
+</header>
+<nav id="tabs"></nav>
+<main>
+  <p class="desc" id="categoryDescription"></p>
+  <div class="grid" id="grid"></div>
+</main>
+<footer id="footer"></footer>
+<script>
+const local = {
+  get(key, fallback) { try { const v = localStorage.getItem(key); return v === null ? fallback : JSON.parse(v); } catch (e) { return fallback; } },
+  set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {} }
+};
+let catalog = null, current = null, audio = null;
+
+function megabytes(size) { return (size / 1048576).toFixed(1).replace('.', ',') + ' MB'; }
+function duration(seconds) { if (!seconds) return ''; const m = Math.floor(seconds / 60), s = seconds % 60; return m ? m + ' dk ' + (s ? s + ' sn' : '') : s + ' sn'; }
+function date(text) { if (!text) return ''; const p = text.split('-'); return p[2] + '.' + p[1] + '.' + p[0]; }
+
+function showTabs() {
+  const tabs = document.getElementById('tabs');
+  tabs.innerHTML = '';
+  for (const category of catalog.categories) {
+    const count = catalog.items.filter(i => i.category === category.id).length;
+    const button = document.createElement('button');
+    button.textContent = category.title + ' (' + count + ')';
+    button.className = category.id === current ? 'on' : '';
+    button.onclick = () => { current = category.id; render(); };
+    tabs.appendChild(button);
+  }
+}
+
+function render() {
+  showTabs();
+  const category = catalog.categories.find(c => c.id === current);
+  document.getElementById('categoryDescription').textContent = category ? category.description : '';
+  const grid = document.getElementById('grid');
+  grid.innerHTML = '';
+  const items = catalog.items.filter(i => i.category === current);
+  if (!items.length) { grid.innerHTML = '<p class="empty">Bu kategoride henüz bir şey yok.</p>'; return; }
+  for (const item of items) {
+    const card = document.createElement('div');
+    card.className = 'card';
+    const video = item.type.startsWith('video/');
+    card.innerHTML =
+      '<div class="preview">' + (video
+        ? '<img alt="" src="' + (item.thumb || '') + '"><video muted loop playsinline preload="none" src="' + item.url + '" hidden></video>'
+        : '<div class="audio">♪</div>') + '</div>' +
+      '<div class="body"><div class="title"></div><div class="meta"></div><div class="stars"></div>' +
+      '<div class="meta count"></div><div class="actions"><button class="play"></button><a class="down" href="' + item.url + '" download>İndir</a></div></div>';
+    card.querySelector('.title').textContent = item.title;
+    card.querySelector('.meta').textContent = [megabytes(item.size), duration(item.durationSeconds),
+      item.width ? item.width + '×' + item.height : '', 'eklendi ' + date(item.added)].filter(Boolean).join(' · ');
+    const rating = local.get('rating:' + item.id, 0);
+    const stars = card.querySelector('.stars');
+    for (let n = 1; n <= 5; ++n) {
+      const star = document.createElement('span');
+      star.textContent = '★';
+      star.className = n <= rating ? 'on' : '';
+      star.title = n + ' puan';
+      star.onclick = () => { local.set('rating:' + item.id, n); render(); };
+      stars.appendChild(star);
+    }
+    const downloads = local.get('downloads:' + item.id, 0);
+    card.querySelector('.count').textContent = downloads ? 'Bu tarayıcıdan ' + downloads + ' kez indirildi' : '';
+    card.querySelector('.down').onclick = () => local.set('downloads:' + item.id, downloads + 1);
+    const play = card.querySelector('.play');
+    play.textContent = video ? 'Önizle' : 'Dinle';
+    play.onclick = () => {
+      if (video) {
+        const v = card.querySelector('video'), image = card.querySelector('img');
+        if (v.hidden) { v.hidden = false; image.hidden = true; v.play(); play.textContent = 'Durdur'; }
+        else { v.pause(); v.hidden = true; image.hidden = false; play.textContent = 'Önizle'; }
+      } else {
+        if (audio && audio.dataset.id === item.id && !audio.paused) { audio.pause(); play.textContent = 'Dinle'; return; }
+        if (audio) audio.pause();
+        audio = new Audio(item.url); audio.dataset.id = item.id; audio.play(); play.textContent = 'Durdur';
+        audio.onended = () => { play.textContent = 'Dinle'; };
+      }
+    };
+    grid.appendChild(card);
+  }
+}
+
+fetch('catalog.json', {cache: 'no-store'}).then(r => r.json()).then(data => {
+  catalog = data;
+  current = (catalog.categories[0] || {}).id;
+  document.getElementById('footer').textContent = 'Son güncelleme ' + date(catalog.updated) + ' · ' + catalog.items.length + ' öğe';
+  render();
+}).catch(() => { document.getElementById('grid').innerHTML = '<p class="empty">Katalog okunamadı.</p>'; });
+</script>
+</body>
+</html>

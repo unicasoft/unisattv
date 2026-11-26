@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "updated": "2026-11-26",
+  "categories": [
+    {
+      "id": "radio_backdrop",
+      "title": "Radyo arka planları",
+      "description": "Radyo dinlerken ekranda dönen sessiz videolar (720p, döngü)."
+    },
+    {
+      "id": "ezan",
+      "title": "Ezan sesleri",
+      "description": "Namaz vakti bildirimiyle çalınabilecek ezan kayıtları."
+    }
+  ],
+  "items": [
+    {
+      "id": "kis_temasi",
+      "added": "2026-11-26",
+      "category": "radio_backdrop",
+      "title": "Kış",
+      "description": "Karlı bir kış manzarası.",
+      "file": "kis_temasi.mp4",
+      "url": "media/kis_temasi.mp4",
+      "type": "video/mp4",
+      "size": 14088736,
+      "sha256": "da289e798f5c279d917775406e650448b54ee2176e10956a1ced915d162e0952",
+      "durationSeconds": 30,
+      "width": 1280,
+      "height": 720,
+      "thumb": "thumbs/kis_temasi.jpg"
+    },
+    {
+      "id": "sonbahar_temasi",
+      "added": "2026-11-26",
+      "category": "radio_backdrop",
+      "title": "Sonbahar",
+      "description": "Sararan yapraklarla sonbahar.",
+      "file": "sonbahar_temasi.mp4",
+      "url": "media/sonbahar_temasi.mp4",
+      "type": "video/mp4",
+      "size": 13969676,
+      "sha256": "88d3a84a463914ce7eaad60d726537c0956fa3789c141bca0a71bfe527373cfa",
+      "durationSeconds": 30,
+      "width": 1280,
+      "height": 720,
+      "thumb": "thumbs/sonbahar_temasi.jpg"
+    }
+  ]
+}
