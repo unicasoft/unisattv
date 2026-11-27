@@ -297,20 +297,20 @@
       "thumb": "thumbs/dance1.jpg"
     },
     {
-      "id": "bahar_gelincik",
+      "id": "selale",
       "added": "2026-11-27",
       "category": "radio_backdrop",
-      "title": "Baharda Gelincikler",
-      "description": "Baharda açan gelincikler",
-      "file": "bahar_gelincik.mp4",
-      "url": "media/bahar_gelincik.mp4",
+      "title": "Şelale",
+      "description": "Şelale",
+      "file": "selale.mp4",
+      "url": "media/selale.mp4",
       "type": "video/mp4",
-      "size": 2520944,
-      "sha256": "32203aba83769dc184847a0574d1d1c7f94c5118545005cb4485c224e8be9570",
-      "durationSeconds": 19,
-      "width": 1274,
+      "size": 4158826,
+      "sha256": "522ca9a347f9720d91adcb9a5ac783e3cbd1d6af37373fee9aab445db2c2ca16",
+      "durationSeconds": 12,
+      "width": 1280,
       "height": 720,
-      "thumb": "thumbs/bahar_gelincik.jpg"
+      "thumb": "thumbs/selale.jpg"
     }
   ]
 }
