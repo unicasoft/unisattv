@@ -247,6 +247,54 @@
       "size": 8012249,
       "sha256": "832faef86369ab5a247ac19f0d1d770448a16c868745535d2884a90b6cca4278",
       "durationSeconds": 334
+    },
+    {
+      "id": "deniz1",
+      "added": "2026-11-27",
+      "category": "radio_backdrop",
+      "title": "Açık Deniz",
+      "description": "Deniz üstü hızlı bir gezinti",
+      "file": "deniz1.mp4",
+      "url": "media/deniz1.mp4",
+      "type": "video/mp4",
+      "size": 10356935,
+      "sha256": "f30d05195055581560c9094f279cf927f0b574d624c40ae24247430c78e8f1cf",
+      "durationSeconds": 30,
+      "width": 1280,
+      "height": 720,
+      "thumb": "thumbs/deniz1.jpg"
+    },
+    {
+      "id": "disco",
+      "added": "2026-11-27",
+      "category": "radio_backdrop",
+      "title": "Disko",
+      "description": "Müzik ve Dans",
+      "file": "disco.mp4",
+      "url": "media/disco.mp4",
+      "type": "video/mp4",
+      "size": 28842369,
+      "sha256": "07d72dc4e59db72310c847acc7fc7dbc65b593ec2e47bf51c24c17293e8e35a1",
+      "durationSeconds": 16,
+      "width": 960,
+      "height": 540,
+      "thumb": "thumbs/disco.jpg"
+    },
+    {
+      "id": "dance1",
+      "added": "2026-11-27",
+      "category": "radio_backdrop",
+      "title": "Dansçı",
+      "description": "Müzik ve Dansçı",
+      "file": "dance1.mp4",
+      "url": "media/dance1.mp4",
+      "type": "video/mp4",
+      "size": 8374392,
+      "sha256": "b5db1ea54ee3e456d67d5983e50447f7da43903afd1370cfb086e7f7454b4359",
+      "durationSeconds": 23,
+      "width": 1280,
+      "height": 720,
+      "thumb": "thumbs/dance1.jpg"
     }
   ]
 }
