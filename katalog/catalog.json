@@ -295,6 +295,22 @@
       "width": 1280,
       "height": 720,
       "thumb": "thumbs/dance1.jpg"
+    },
+    {
+      "id": "bahar1",
+      "added": "2026-11-27",
+      "category": "radio_backdrop",
+      "title": "Baharda Gelincikler",
+      "description": "Baharda açan gelincikler",
+      "file": "bahar1.mp4",
+      "url": "media/bahar1.mp4",
+      "type": "video/mp4",
+      "size": 54575101,
+      "sha256": "aee133a92f00d1571b176a0a46e337decc13346af07939c004392bd91a0aec92",
+      "durationSeconds": 19,
+      "width": 3840,
+      "height": 2160,
+      "thumb": "thumbs/bahar1.jpg"
     }
   ]
 }
