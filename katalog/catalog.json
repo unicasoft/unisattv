@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-11-27",
   "categories": [
     {
       "id": "radio_backdrop",
@@ -24,6 +24,38 @@
     }
   ],
   "items": [
+    {
+      "id": "somine",
+      "added": "2026-11-27",
+      "category": "radio_backdrop",
+      "title": "Şömine",
+      "description": "Çıtırdayan odunlarla yanan şömine.",
+      "file": "somine.mp4",
+      "url": "media/somine.mp4",
+      "type": "video/mp4",
+      "size": 5108858,
+      "sha256": "202cfa2b0f5caa788161bc867f8507c53eb5dd37f056a607f1e7c657fa3cd223",
+      "durationSeconds": 28,
+      "width": 1280,
+      "height": 720,
+      "thumb": "thumbs/somine.jpg"
+    },
+    {
+      "id": "akvaryum",
+      "added": "2026-11-27",
+      "category": "radio_backdrop",
+      "title": "Akvaryum",
+      "description": "Bitkiler arasında yüzen balıklar.",
+      "file": "akvaryum.mp4",
+      "url": "media/akvaryum.mp4",
+      "type": "video/mp4",
+      "size": 10711056,
+      "sha256": "d5708b41d1bfb5e6c3a35a28a967477ef61ae7de71368a66a9e527b001a41804",
+      "durationSeconds": 36,
+      "width": 1280,
+      "height": 720,
+      "thumb": "thumbs/akvaryum.jpg"
+    },
     {
       "id": "kis_temasi",
       "added": "2026-11-26",
@@ -85,6 +117,136 @@
       "thumb": "thumbs/tema_turkiye.jpg",
       "themeKey": "turkiye",
       "themeName": "Türkiye"
+    },
+    {
+      "id": "sabah-ezani-saba-abdulkadir-sehitoglu",
+      "added": "2026-11-27",
+      "category": "ezan_sabah",
+      "title": "Sabah Ezanı",
+      "description": "Sabah Ezanı: Sabâ makamında (Abdülkadir Şehitoğlu Hoca)",
+      "file": "sabah-ezani-saba-abdulkadir-sehitoglu.mp3",
+      "url": "media/sabah-ezani-saba-abdulkadir-sehitoglu.mp3",
+      "type": "audio/mpeg",
+      "size": 8632759,
+      "sha256": "cdc2e11a0a01ad959b7ee5efa739157a07aa62bdb20ef5f6e466d679f9fa6df1",
+      "durationSeconds": 317
+    },
+    {
+      "id": "ismail-cosar-saba",
+      "added": "2026-11-27",
+      "category": "ezan_sabah",
+      "title": "Sabah Ezanı",
+      "description": "Sabâ makamında (İsmail Coşar Hoca)",
+      "file": "Ismail-Cosar-Saba.mp3",
+      "url": "media/Ismail-Cosar-Saba.mp3",
+      "type": "audio/mpeg",
+      "size": 7582125,
+      "sha256": "ebaff807406bb07b0590ee7141b8ebad3166ec1d1e3ccdece2e3e8b555fc9994",
+      "durationSeconds": 316
+    },
+    {
+      "id": "ogle-ezani-rast-abdulkadir-sehitoglu",
+      "added": "2026-11-27",
+      "category": "ezan_diger",
+      "title": "Öğle Ezanı",
+      "description": "RAST makamında (Abdülkadir Şehitoğlu Hoca)",
+      "file": "ogle-ezani-rast-abdulkadir-sehitoglu.mp3",
+      "url": "media/ogle-ezani-rast-abdulkadir-sehitoglu.mp3",
+      "type": "audio/mpeg",
+      "size": 6712468,
+      "sha256": "02cb8a426d5a830e73f63b077338aa5d9ffbb0ff215e81426fccd7d110ba6884",
+      "durationSeconds": 245
+    },
+    {
+      "id": "ismail-cosar-ussak",
+      "added": "2026-11-27",
+      "category": "ezan_diger",
+      "title": "Öğle Ezanı",
+      "description": "Uşşak makamında (İsmail Coşar Hoca)",
+      "file": "Ismail-Cosar-Ussak.mp3",
+      "url": "media/Ismail-Cosar-Ussak.mp3",
+      "type": "audio/mpeg",
+      "size": 4730851,
+      "sha256": "8dd7fdf1a3938acc46366467c4f66c3f2b7d90b0fcc2f7462a035603a093700d",
+      "durationSeconds": 197
+    },
+    {
+      "id": "ikindi-ezani-hicaz-abdulkadir-sehitoglu",
+      "added": "2026-11-27",
+      "category": "ezan_diger",
+      "title": "İkindi Ezanı",
+      "description": "Hicaz makamında (Abdülkadir Şehitoğlu Hoca)",
+      "file": "ikindi-ezani-hicaz-abdulkadir-sehitoglu.mp3",
+      "url": "media/ikindi-ezani-hicaz-abdulkadir-sehitoglu.mp3",
+      "type": "audio/mpeg",
+      "size": 6983692,
+      "sha256": "b98071bb75a027c8a38bd8bbcda3a24fb468f9146c862c28fade6f9fa57262f9",
+      "durationSeconds": 254
+    },
+    {
+      "id": "ismail-cosar-rast",
+      "added": "2026-11-27",
+      "category": "ezan_diger",
+      "title": "İkindi Ezanı",
+      "description": "Rast makamında (İsmail Coşar Hoca)",
+      "file": "Ismail-Cosar-Rast.mp3",
+      "url": "media/Ismail-Cosar-Rast.mp3",
+      "type": "audio/mpeg",
+      "size": 6347099,
+      "sha256": "75c900dd22686f7bf46f6b0c80afa9022730cf9845728384ad50733d6a12c11e",
+      "durationSeconds": 264
+    },
+    {
+      "id": "aksam-ezani-segah-abdulkadir-sehitoglu",
+      "added": "2026-11-27",
+      "category": "ezan_diger",
+      "title": "Akşam Ezanı",
+      "description": "Segah makamında (Abdülkadir Şehitoğlu Hoca)",
+      "file": "aksam-ezani-segah-abdulkadir-sehitoglu.mp3",
+      "url": "media/aksam-ezani-segah-abdulkadir-sehitoglu.mp3",
+      "type": "audio/mpeg",
+      "size": 4016104,
+      "sha256": "3152a8fd75651e55b2fce8730ee2729933565a9b4d063fd8075f178391be0345",
+      "durationSeconds": 139
+    },
+    {
+      "id": "ismail-cosar-segah",
+      "added": "2026-11-27",
+      "category": "ezan_diger",
+      "title": "Akşam Ezanı",
+      "description": "Segah makamında (İsmail Coşar Hoca)",
+      "file": "Ismail-Cosar-Segah.mp3",
+      "url": "media/Ismail-Cosar-Segah.mp3",
+      "type": "audio/mpeg",
+      "size": 3974131,
+      "sha256": "6290462f6a9adb32de989b29258ed568e3828be2cfd78bd4c6cf7e0fe8f4a64f",
+      "durationSeconds": 165
+    },
+    {
+      "id": "yatsi-ezani-ussak-abdulkadir-sehitoglu",
+      "added": "2026-11-27",
+      "category": "ezan_diger",
+      "title": "Yatsı Ezanı",
+      "description": "Uşşak makamında (Abdülkadir Şehitoğlu Hoca)",
+      "file": "yatsi-ezani-ussak-abdulkadir-sehitoglu.mp3",
+      "url": "media/yatsi-ezani-ussak-abdulkadir-sehitoglu.mp3",
+      "type": "audio/mpeg",
+      "size": 8708179,
+      "sha256": "8f7714af06fc84c81cfbc49875479c2f94a5f7ecd78b380c20867af1ce09151a",
+      "durationSeconds": 292
+    },
+    {
+      "id": "ismail-cosar-hicaz",
+      "added": "2026-11-27",
+      "category": "ezan_diger",
+      "title": "Yatsı Ezanı",
+      "description": "Hicaz, (Bayatî) makamında (İsmail Coşar Hoca)",
+      "file": "Ismail-Cosar-Hicaz.mp3",
+      "url": "media/Ismail-Cosar-Hicaz.mp3",
+      "type": "audio/mpeg",
+      "size": 8012249,
+      "sha256": "832faef86369ab5a247ac19f0d1d770448a16c868745535d2884a90b6cca4278",
+      "durationSeconds": 334
     }
   ]
 }
