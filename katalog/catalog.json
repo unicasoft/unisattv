@@ -297,20 +297,20 @@
       "thumb": "thumbs/dance1.jpg"
     },
     {
-      "id": "bahar1",
+      "id": "bahar_gelincik",
       "added": "2026-11-27",
       "category": "radio_backdrop",
       "title": "Baharda Gelincikler",
       "description": "Baharda açan gelincikler",
-      "file": "bahar1.mp4",
-      "url": "media/bahar1.mp4",
+      "file": "bahar_gelincik.mp4",
+      "url": "media/bahar_gelincik.mp4",
       "type": "video/mp4",
-      "size": 54575101,
-      "sha256": "aee133a92f00d1571b176a0a46e337decc13346af07939c004392bd91a0aec92",
+      "size": 2520944,
+      "sha256": "32203aba83769dc184847a0574d1d1c7f94c5118545005cb4485c224e8be9570",
       "durationSeconds": 19,
-      "width": 3840,
-      "height": 2160,
-      "thumb": "thumbs/bahar1.jpg"
+      "width": 1274,
+      "height": 720,
+      "thumb": "thumbs/bahar_gelincik.jpg"
     }
   ]
 }
