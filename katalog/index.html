@@ -21,6 +21,9 @@ main{max-width:1180px;margin:0 auto;padding:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .preview{position:relative;aspect-ratio:16/9;background:#000}
 .preview img,.preview video{width:100%;height:100%;object-fit:cover;display:block}
+.preview .slides img{position:absolute;inset:0;opacity:0;transition:opacity .6s ease}
+.preview .slides img.on{opacity:1}
+.preview .caption{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;padding:2px 8px;border-radius:6px}
 .preview .audio{display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:var(--amber)}
 .body{padding:12px 14px;flex:1;display:flex;flex-direction:column;gap:4px}
 .title{font-size:18px;font-weight:600}
@@ -57,6 +60,28 @@ function megabytes(size) { return (size / 1048576).toFixed(1).replace('.', ',') 
 function duration(seconds) { if (!seconds) return ''; const m = Math.floor(seconds / 60), s = seconds % 60; return m ? m + ' dk ' + (s ? s + ' sn' : '') : s + ' sn'; }
 function date(text) { if (!text) return ''; const p = text.split('-'); return p[2] + '.' + p[1] + '.' + p[0]; }
 
+// Çok sayfalı önizleme (previews): sayfalar sırayla, 2,5 sn, yumuşak geçiş, başa döner.
+function slides(item) {
+  const pages = item.previews || [];
+  if (pages.length < 2) return '<img alt="" src="' + (item.thumb || '') + '">';
+  const titles = item.previewTitles || [];
+  return '<div class="slides" data-titles="' + encodeURIComponent(JSON.stringify(titles)) + '">' +
+    pages.map((src, n) => '<img alt="" src="' + src + '"' + (n ? ' loading="lazy"' : ' class="on"') + '>').join('') +
+    '</div><span class="caption">' + caption(titles, 0, pages.length) + '</span>';
+}
+function caption(titles, index, count) { return ((titles[index] || '') + ' ' + (index + 1) + '/' + count).trim(); }
+setInterval(() => {
+  for (const box of document.querySelectorAll('.slides')) {
+    const images = box.querySelectorAll('img');
+    let index = [...images].findIndex(i => i.classList.contains('on'));
+    images[index].classList.remove('on');
+    index = (index + 1) % images.length;
+    images[index].classList.add('on');
+    const label = box.parentNode.querySelector('.caption');
+    if (label) label.textContent = caption(JSON.parse(decodeURIComponent(box.dataset.titles)), index, images.length);
+  }
+}, 2500);
+
 function showTabs() {
   const tabs = document.getElementById('tabs');
   tabs.innerHTML = '';
@@ -86,7 +111,7 @@ function render() {
     card.innerHTML =
       '<div class="preview">' + (video
         ? '<img alt="" src="' + (item.thumb || '') + '"><video muted loop playsinline preload="none" src="' + item.url + '" hidden></video>'
-        : audio ? '<div class="audio">♪</div>' : '<img alt="" src="' + (item.thumb || '') + '">') + '</div>' +
+        : audio ? '<div class="audio">♪</div>' : slides(item)) + '</div>' +
       '<div class="body"><div class="title"></div><div class="meta"></div><div class="stars"></div>' +
       '<div class="meta count"></div><div class="actions"><button class="play"></button><a class="down" href="' + item.url + '" download>İndir</a></div></div>';
     card.querySelector('.title').textContent = item.title;

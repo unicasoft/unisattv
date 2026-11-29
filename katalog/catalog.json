@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "categories": [
     {
       "id": "radio_backdrop",
@@ -101,22 +101,510 @@
       "sha256": "1de382a0158d88a079744742ce5199f67b7e40b5df0d76ef584293165bc426d6",
       "thumb": "thumbs/tema_muhafazakar-gercek.jpg",
       "themeKey": "muhafazakar",
-      "themeName": "Muhafazakâr"
+      "themeName": "Muhafazakâr",
+      "previews": [
+        "thumbs/tema_muhafazakar-1.jpg",
+        "thumbs/tema_muhafazakar-2.jpg",
+        "thumbs/tema_muhafazakar-3.jpg",
+        "thumbs/tema_muhafazakar-4.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu",
+        "Logo"
+      ]
     },
     {
       "id": "tema_turkiye",
       "added": "2026-11-26",
       "category": "theme",
       "title": "Türkiye",
-      "description": "Al ve beyaz; ay yıldızlı panel.",
+      "description": "Al ve beyaz; kanal listesinin başında direğinde dalgalanan bayrak.",
       "file": "tema_turkiye.utheme",
       "url": "media/tema_turkiye.utheme",
       "type": "application/zip",
-      "size": 15353,
-      "sha256": "c6db703aede4f7e18b17d7accce5d8f5e19569e33ac8c2700ecd5125e979e468",
+      "size": 97531,
+      "sha256": "8603f0c13b85ac6869641d67e11e38f2fcb5f5bc35b0ed0b4ba399eb8b37e9a0",
       "thumb": "thumbs/tema_turkiye-gercek.jpg",
       "themeKey": "turkiye",
-      "themeName": "Türkiye"
+      "themeName": "Türkiye",
+      "previews": [
+        "thumbs/tema_turkiye-1.jpg",
+        "thumbs/tema_turkiye-2.jpg",
+        "thumbs/tema_turkiye-3.jpg",
+        "thumbs/tema_turkiye-4.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu",
+        "Logo"
+      ]
+    },
+    {
+      "id": "tema_livetv",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Live TV (koyu)",
+      "description": "Koyu gri, yuvarlak köşeli paneller; uygulamanın eski varsayılan görünümü.",
+      "file": "tema_livetv.utheme",
+      "url": "media/tema_livetv.utheme",
+      "type": "application/zip",
+      "size": 325,
+      "sha256": "5a24195698ff0fb8be6d127882d9ad7e7eef08860e5f46c5224eb3b6ac50438d",
+      "thumb": "thumbs/tema_livetv-gercek.jpg",
+      "themeKey": "livetv",
+      "themeName": "Live TV (koyu)",
+      "previews": [
+        "thumbs/tema_livetv-1.jpg",
+        "thumbs/tema_livetv-2.jpg",
+        "thumbs/tema_livetv-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
+    },
+    {
+      "id": "tema_nexblue",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Next mavi",
+      "description": "Lacivert ve mavi tonlarında menü ve kanal listesi.",
+      "file": "tema_nexblue.utheme",
+      "url": "media/tema_nexblue.utheme",
+      "type": "application/zip",
+      "size": 324,
+      "sha256": "c834140b22606d780151ef38103a5842db6eff627f91e71aebb3f4016de1bc7b",
+      "thumb": "thumbs/tema_nexblue-gercek.jpg",
+      "themeKey": "nexblue",
+      "themeName": "Next mavi",
+      "previews": [
+        "thumbs/tema_nexblue-1.jpg",
+        "thumbs/tema_nexblue-2.jpg",
+        "thumbs/tema_nexblue-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
+    },
+    {
+      "id": "tema_team_gs",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Taraftar: Galatasaray",
+      "description": "Sarı-kırmızı renkler; arma menüde, kanal listesinde ve bilgi çubuğunda.",
+      "file": "tema_team_gs.utheme",
+      "url": "media/tema_team_gs.utheme",
+      "type": "application/zip",
+      "size": 48163,
+      "sha256": "3ee76dc97ce13ad5dca95a056b6028627afc85fb27903b3eff8adb003d582f41",
+      "thumb": "thumbs/tema_team_gs-gercek.jpg",
+      "themeKey": "team_gs",
+      "themeName": "Taraftar: Galatasaray",
+      "previews": [
+        "thumbs/tema_team_gs-1.jpg",
+        "thumbs/tema_team_gs-2.jpg",
+        "thumbs/tema_team_gs-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
+    },
+    {
+      "id": "tema_team_fb",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Taraftar: Fenerbahçe",
+      "description": "Sarı-lacivert renkler; arma menüde, kanal listesinde ve bilgi çubuğunda.",
+      "file": "tema_team_fb.utheme",
+      "url": "media/tema_team_fb.utheme",
+      "type": "application/zip",
+      "size": 128192,
+      "sha256": "7bf647bba74cf106a4a5fdda617e71aeeb80f6a5c09790e5ba485bd3f7b91f74",
+      "thumb": "thumbs/tema_team_fb-gercek.jpg",
+      "themeKey": "team_fb",
+      "themeName": "Taraftar: Fenerbahçe",
+      "previews": [
+        "thumbs/tema_team_fb-1.jpg",
+        "thumbs/tema_team_fb-2.jpg",
+        "thumbs/tema_team_fb-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
+    },
+    {
+      "id": "tema_team_bjk",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Taraftar: Beşiktaş",
+      "description": "Siyah-beyaz renkler; arma menüde, kanal listesinde ve bilgi çubuğunda.",
+      "file": "tema_team_bjk.utheme",
+      "url": "media/tema_team_bjk.utheme",
+      "type": "application/zip",
+      "size": 39595,
+      "sha256": "0f1ce402dbf3613b7784575b0610631773e7958fab3d999aff358a2bde062bb3",
+      "thumb": "thumbs/tema_team_bjk-gercek.jpg",
+      "themeKey": "team_bjk",
+      "themeName": "Taraftar: Beşiktaş",
+      "previews": [
+        "thumbs/tema_team_bjk-1.jpg",
+        "thumbs/tema_team_bjk-2.jpg",
+        "thumbs/tema_team_bjk-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
+    },
+    {
+      "id": "tema_team_ts",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Taraftar: Trabzonspor",
+      "description": "Bordo-mavi renkler; arma menüde, kanal listesinde ve bilgi çubuğunda.",
+      "file": "tema_team_ts.utheme",
+      "url": "media/tema_team_ts.utheme",
+      "type": "application/zip",
+      "size": 33227,
+      "sha256": "f65e6a8e3b33bd44611785c7a9811895cced6c9bb62300a8b4112ab686c91e4a",
+      "thumb": "thumbs/tema_team_ts-gercek.jpg",
+      "themeKey": "team_ts",
+      "themeName": "Taraftar: Trabzonspor",
+      "previews": [
+        "thumbs/tema_team_ts-1.jpg",
+        "thumbs/tema_team_ts-2.jpg",
+        "thumbs/tema_team_ts-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
+    },
+    {
+      "id": "tema_liquid_glass",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Liquid Glass",
+      "description": "Buzlu cam paneller ve renkli simgeler.",
+      "file": "tema_liquid_glass.utheme",
+      "url": "media/tema_liquid_glass.utheme",
+      "type": "application/zip",
+      "size": 71929,
+      "sha256": "3ada5e90b0e3c090d0585f52a0a5d8417ed2eaa90d357931b659ac80b3a4d05f",
+      "thumb": "thumbs/tema_liquid_glass-gercek.jpg",
+      "themeKey": "liquid_glass",
+      "themeName": "Liquid Glass",
+      "previews": [
+        "thumbs/tema_liquid_glass-1.jpg",
+        "thumbs/tema_liquid_glass-2.jpg",
+        "thumbs/tema_liquid_glass-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
+    },
+    {
+      "id": "tema_rainbow",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Gökkuşağı",
+      "description": "Gökkuşağı renkleri, renkli simgeler ve logo.",
+      "file": "tema_rainbow.utheme",
+      "url": "media/tema_rainbow.utheme",
+      "type": "application/zip",
+      "size": 119218,
+      "sha256": "2c94621ca4d54f4d2ae1a758d97ce3ca831f9053cbc2e8510d60a04c53d63ece",
+      "thumb": "thumbs/tema_rainbow-gercek.jpg",
+      "themeKey": "rainbow",
+      "themeName": "Gökkuşağı",
+      "previews": [
+        "thumbs/tema_rainbow-1.jpg",
+        "thumbs/tema_rainbow-2.jpg",
+        "thumbs/tema_rainbow-3.jpg",
+        "thumbs/tema_rainbow-4.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu",
+        "Logo"
+      ]
+    },
+    {
+      "id": "tema_dark_glass",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Klasik koyu (cam)",
+      "description": "Klasik koyu, cam paneller ve renkli simgelerle.",
+      "file": "tema_dark_glass.utheme",
+      "url": "media/tema_dark_glass.utheme",
+      "type": "application/zip",
+      "size": 71916,
+      "sha256": "df30172acbe3ed00e751fe97b2b0dce1ff000e642babdd5a3e283ff9821d35ac",
+      "thumb": "thumbs/tema_dark_glass-gercek.jpg",
+      "themeKey": "dark_glass",
+      "themeName": "Klasik koyu (cam)",
+      "previews": [
+        "thumbs/tema_dark_glass-1.jpg",
+        "thumbs/tema_dark_glass-2.jpg",
+        "thumbs/tema_dark_glass-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
+    },
+    {
+      "id": "tema_ocean_glass",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Okyanus",
+      "description": "Mavi ve turkuaz tonlarında cam paneller.",
+      "file": "tema_ocean_glass.utheme",
+      "url": "media/tema_ocean_glass.utheme",
+      "type": "application/zip",
+      "size": 71930,
+      "sha256": "af884ab137d4b3b9fe0e6b297482168aa2bd010345ca233ce8d0e73398b6adcd",
+      "thumb": "thumbs/tema_ocean_glass-gercek.jpg",
+      "themeKey": "ocean_glass",
+      "themeName": "Okyanus",
+      "previews": [
+        "thumbs/tema_ocean_glass-1.jpg",
+        "thumbs/tema_ocean_glass-2.jpg",
+        "thumbs/tema_ocean_glass-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
+    },
+    {
+      "id": "tema_sunset_glass",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Gün batımı",
+      "description": "Turuncu-mor gün batımı renkleri ve logo.",
+      "file": "tema_sunset_glass.utheme",
+      "url": "media/tema_sunset_glass.utheme",
+      "type": "application/zip",
+      "size": 177262,
+      "sha256": "788b024d04e2770ab7282369227fa194fe84a53f911330816df135bcaebb7e0f",
+      "thumb": "thumbs/tema_sunset_glass-gercek.jpg",
+      "themeKey": "sunset_glass",
+      "themeName": "Gün batımı",
+      "previews": [
+        "thumbs/tema_sunset_glass-1.jpg",
+        "thumbs/tema_sunset_glass-2.jpg",
+        "thumbs/tema_sunset_glass-3.jpg",
+        "thumbs/tema_sunset_glass-4.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu",
+        "Logo"
+      ]
+    },
+    {
+      "id": "tema_forest_glass",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Orman",
+      "description": "Yeşil orman tonları, resimli panel ve logo.",
+      "file": "tema_forest_glass.utheme",
+      "url": "media/tema_forest_glass.utheme",
+      "type": "application/zip",
+      "size": 178695,
+      "sha256": "1f88f0df30988ba8380ad31b9caab19f9ba08097f6800fee088bf0fb24190c3d",
+      "thumb": "thumbs/tema_forest_glass-gercek.jpg",
+      "themeKey": "forest_glass",
+      "themeName": "Orman",
+      "previews": [
+        "thumbs/tema_forest_glass-1.jpg",
+        "thumbs/tema_forest_glass-2.jpg",
+        "thumbs/tema_forest_glass-3.jpg",
+        "thumbs/tema_forest_glass-4.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu",
+        "Logo"
+      ]
+    },
+    {
+      "id": "tema_nebula_glass",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Nebula",
+      "description": "Mor ve lacivert uzay tonları, cam paneller.",
+      "file": "tema_nebula_glass.utheme",
+      "url": "media/tema_nebula_glass.utheme",
+      "type": "application/zip",
+      "size": 71920,
+      "sha256": "6a9c71de03f1733ac981cc9cfef765f4b50fcd78198bbf59de862111bfe90e10",
+      "thumb": "thumbs/tema_nebula_glass-gercek.jpg",
+      "themeKey": "nebula_glass",
+      "themeName": "Nebula",
+      "previews": [
+        "thumbs/tema_nebula_glass-1.jpg",
+        "thumbs/tema_nebula_glass-2.jpg",
+        "thumbs/tema_nebula_glass-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
+    },
+    {
+      "id": "tema_sky_glass",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Gökyüzü",
+      "description": "Açık mavi gökyüzü, güneşli resimli panel.",
+      "file": "tema_sky_glass.utheme",
+      "url": "media/tema_sky_glass.utheme",
+      "type": "application/zip",
+      "size": 242041,
+      "sha256": "cf128e591c1f8ff790de882e270fdf86a5268207384e5a2d7cf8cee9ddd4c34f",
+      "thumb": "thumbs/tema_sky_glass-gercek.jpg",
+      "themeKey": "sky_glass",
+      "themeName": "Gökyüzü",
+      "previews": [
+        "thumbs/tema_sky_glass-1.jpg",
+        "thumbs/tema_sky_glass-2.jpg",
+        "thumbs/tema_sky_glass-3.jpg",
+        "thumbs/tema_sky_glass-4.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu",
+        "Logo"
+      ]
+    },
+    {
+      "id": "tema_sunflower_glass",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Ayçiçeği",
+      "description": "Sarı ayçiçeği, resimli panel ve logo.",
+      "file": "tema_sunflower_glass.utheme",
+      "url": "media/tema_sunflower_glass.utheme",
+      "type": "application/zip",
+      "size": 273814,
+      "sha256": "62c5d705644cef9aa01a1f34184f4c3afe2b48c4ab9369a4f509a30369dbac76",
+      "thumb": "thumbs/tema_sunflower_glass-gercek.jpg",
+      "themeKey": "sunflower_glass",
+      "themeName": "Ayçiçeği",
+      "previews": [
+        "thumbs/tema_sunflower_glass-1.jpg",
+        "thumbs/tema_sunflower_glass-2.jpg",
+        "thumbs/tema_sunflower_glass-3.jpg",
+        "thumbs/tema_sunflower_glass-4.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu",
+        "Logo"
+      ]
+    },
+    {
+      "id": "tema_daisy_glass",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Papatya",
+      "description": "Beyaz-yeşil papatya, resimli panel ve logo.",
+      "file": "tema_daisy_glass.utheme",
+      "url": "media/tema_daisy_glass.utheme",
+      "type": "application/zip",
+      "size": 254131,
+      "sha256": "47c318fb1837eb95626c14b37af5b4e0789e8f0951b22f74eef5e43d36576a1a",
+      "thumb": "thumbs/tema_daisy_glass-gercek.jpg",
+      "themeKey": "daisy_glass",
+      "themeName": "Papatya",
+      "previews": [
+        "thumbs/tema_daisy_glass-1.jpg",
+        "thumbs/tema_daisy_glass-2.jpg",
+        "thumbs/tema_daisy_glass-3.jpg",
+        "thumbs/tema_daisy_glass-4.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu",
+        "Logo"
+      ]
+    },
+    {
+      "id": "tema_moonlight_glass",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Ay ışığı",
+      "description": "Gece mavisi, ay ışıklı resimli panel ve logo.",
+      "file": "tema_moonlight_glass.utheme",
+      "url": "media/tema_moonlight_glass.utheme",
+      "type": "application/zip",
+      "size": 203526,
+      "sha256": "bf78a198e4215eba1f218d6e8614bcf19f491f9ba2d5a887bb06f0d3d2971cdc",
+      "thumb": "thumbs/tema_moonlight_glass-gercek.jpg",
+      "themeKey": "moonlight_glass",
+      "themeName": "Ay ışığı",
+      "previews": [
+        "thumbs/tema_moonlight_glass-1.jpg",
+        "thumbs/tema_moonlight_glass-2.jpg",
+        "thumbs/tema_moonlight_glass-3.jpg",
+        "thumbs/tema_moonlight_glass-4.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu",
+        "Logo"
+      ]
+    },
+    {
+      "id": "tema_aurora",
+      "added": "2026-11-29",
+      "category": "theme",
+      "title": "Aurora",
+      "description": "Kuzey ışıklarının yeşil ve mor tonları, cam paneller.",
+      "file": "tema_aurora.utheme",
+      "url": "media/tema_aurora.utheme",
+      "type": "application/zip",
+      "size": 71313,
+      "sha256": "d0eb388336f824ce7abb1348f8071b7f809f1301d6f70c951f17e83d9b0f2baf",
+      "thumb": "thumbs/tema_aurora-gercek.jpg",
+      "themeKey": "aurora",
+      "themeName": "Aurora",
+      "previews": [
+        "thumbs/tema_aurora-1.jpg",
+        "thumbs/tema_aurora-2.jpg",
+        "thumbs/tema_aurora-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
     },
     {
       "id": "sabah-ezani-saba-abdulkadir-sehitoglu",
