@@ -89,60 +89,6 @@
       "thumb": "thumbs/sonbahar_temasi.jpg"
     },
     {
-      "id": "tema_muhafazakar",
-      "added": "2026-11-26",
-      "category": "theme",
-      "title": "Muhafazakâr",
-      "description": "Koyu yeşil ve altın; sekiz köşeli yıldız desenli panel.",
-      "file": "tema_muhafazakar.utheme",
-      "url": "media/tema_muhafazakar.utheme",
-      "type": "application/zip",
-      "size": 19546,
-      "sha256": "1de382a0158d88a079744742ce5199f67b7e40b5df0d76ef584293165bc426d6",
-      "thumb": "thumbs/tema_muhafazakar-gercek.jpg",
-      "themeKey": "muhafazakar",
-      "themeName": "Muhafazakâr",
-      "previews": [
-        "thumbs/tema_muhafazakar-1.jpg",
-        "thumbs/tema_muhafazakar-2.jpg",
-        "thumbs/tema_muhafazakar-3.jpg",
-        "thumbs/tema_muhafazakar-4.jpg"
-      ],
-      "previewTitles": [
-        "Menü",
-        "Kanal listesi",
-        "Bilgi çubuğu",
-        "Logo"
-      ]
-    },
-    {
-      "id": "tema_turkiye",
-      "added": "2026-11-26",
-      "category": "theme",
-      "title": "Türkiye",
-      "description": "Al ve beyaz; kanal listesinin başında direğinde dalgalanan bayrak.",
-      "file": "tema_turkiye.utheme",
-      "url": "media/tema_turkiye.utheme",
-      "type": "application/zip",
-      "size": 97531,
-      "sha256": "8603f0c13b85ac6869641d67e11e38f2fcb5f5bc35b0ed0b4ba399eb8b37e9a0",
-      "thumb": "thumbs/tema_turkiye-gercek.jpg",
-      "themeKey": "turkiye",
-      "themeName": "Türkiye",
-      "previews": [
-        "thumbs/tema_turkiye-1.jpg",
-        "thumbs/tema_turkiye-2.jpg",
-        "thumbs/tema_turkiye-3.jpg",
-        "thumbs/tema_turkiye-4.jpg"
-      ],
-      "previewTitles": [
-        "Menü",
-        "Kanal listesi",
-        "Bilgi çubuğu",
-        "Logo"
-      ]
-    },
-    {
       "id": "tema_livetv",
       "added": "2026-11-29",
       "category": "theme",
@@ -604,6 +550,60 @@
         "Menü",
         "Kanal listesi",
         "Bilgi çubuğu"
+      ]
+    },
+    {
+      "id": "tema_muhafazakar",
+      "added": "2026-11-26",
+      "category": "theme",
+      "title": "Muhafazakâr",
+      "description": "Koyu yeşil ve altın; sekiz köşeli yıldız desenli panel.",
+      "file": "tema_muhafazakar.utheme",
+      "url": "media/tema_muhafazakar.utheme",
+      "type": "application/zip",
+      "size": 19546,
+      "sha256": "1de382a0158d88a079744742ce5199f67b7e40b5df0d76ef584293165bc426d6",
+      "thumb": "thumbs/tema_muhafazakar-gercek.jpg",
+      "themeKey": "muhafazakar",
+      "themeName": "Muhafazakâr",
+      "previews": [
+        "thumbs/tema_muhafazakar-1.jpg",
+        "thumbs/tema_muhafazakar-2.jpg",
+        "thumbs/tema_muhafazakar-3.jpg",
+        "thumbs/tema_muhafazakar-4.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu",
+        "Logo"
+      ]
+    },
+    {
+      "id": "tema_turkiye",
+      "added": "2026-11-26",
+      "category": "theme",
+      "title": "Türkiye",
+      "description": "Al ve beyaz; kanal listesinin başında direğinde dalgalanan bayrak.",
+      "file": "tema_turkiye.utheme",
+      "url": "media/tema_turkiye.utheme",
+      "type": "application/zip",
+      "size": 97531,
+      "sha256": "8603f0c13b85ac6869641d67e11e38f2fcb5f5bc35b0ed0b4ba399eb8b37e9a0",
+      "thumb": "thumbs/tema_turkiye-gercek.jpg",
+      "themeKey": "turkiye",
+      "themeName": "Türkiye",
+      "previews": [
+        "thumbs/tema_turkiye-1.jpg",
+        "thumbs/tema_turkiye-2.jpg",
+        "thumbs/tema_turkiye-3.jpg",
+        "thumbs/tema_turkiye-4.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu",
+        "Logo"
       ]
     },
     {
