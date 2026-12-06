@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UniSat Destek Gizlilik Politikası</title>
+<style>
+  :root { color-scheme: light dark; --text: #1d2433; --muted: #5a6478; --line: #d8dde8; --page: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --text: #e6e9f0; --muted: #a6afc2; --line: #343b4d; --page: #141824; } }
+  body { margin: 0; background: var(--page); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 6px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .date { color: var(--muted); margin: 0 0 20px; }
+  li { margin: 4px 0; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<!-- UniSat Destek (com.unidesk.client) gizlilik metni. Yayın adresi: https://unicasoft.github.io/unisattv/destek/
+     (depo github.com/unicasoft/unisattv, klasör destek/). Google Play'e bu adres verilir; uygulama değişirse burası da güncellenir. -->
+<h1>UniSat Destek Gizlilik Politikası</h1>
+<p class="date">Son güncelleme: 06.12.2026</p>
+
+<p>UniSat Destek, Android TV kutunuzun ekranını telefonunuzdaki UniSat TV Kontrol uygulamasında göstermenizi ve
+kutuyu telefondan kumanda gibi yönetmenizi sağlar. Bu sayfa, uygulamanın hangi bilgileri kullandığını, nerede
+sakladığını ve kimlerle paylaştığını anlatır.</p>
+
+<h2>Kısaca</h2>
+<ul>
+<li>Hesap açılmaz, kayıt istenmez.</li>
+<li>Reklam, analiz ya da kullanıcı izleme aracı yoktur.</li>
+<li>Ekran görüntüsü, ses ve kumanda tuşları yalnız sizin bağladığınız telefona gider; geliştiriciye gönderilmez,
+kaydedilmez, saklanmaz.</li>
+<li>Bağlantı yalnız kutunun kimliği ve şifresi bilinirken kurulabilir; her bağlantı kutunun ekranında
+bildirimle gösterilir.</li>
+</ul>
+
+<h2>Uzak ekran nasıl çalışır</h2>
+<ul>
+<li>Kutunun ekranında bir kutu kimliği ve şifre görünür. Telefonda bu ikisini girdiğinizde bağlantı kurulur.</li>
+<li>Kutunun görüntüsü ve sesi, telefonla kutu arasında doğrudan, şifreli bir WebRTC bağlantısıyla aktarılır.
+Doğrudan bağlantı kurulamazsa veri, içeriği açılmadan şifreli olarak bir aktarma sunucusundan geçebilir.</li>
+<li>Görüntü ve ses yalnız bağlantı süresince gönderilir. Uygulama bunları dosyaya yazmaz, buluta yüklemez.</li>
+<li>Bağlantı bitince ya da bir süre işlem yapılmazsa ekran paylaşımı durur.</li>
+</ul>
+
+<h2>Eşleştirme sunucusu</h2>
+<p>Telefonun kutuyu bulabilmesi için kutu, geliştiricinin Cloudflare üzerinde işlettiği bir eşleştirme
+sunucusuna bağlanır. Bu sunucuya yalnız şunlar gider:</p>
+<ul>
+<li>Kutu kimliği ve kutuya özgü rastgele bir anahtar.</li>
+<li>Şifrenin kendisi değil, şifreden üretilmiş geri çevrilemez bir özet (hash).</li>
+<li>Bağlantıyı kurmak için gereken teknik bilgiler (WebRTC teklif/yanıt ve ağ adayları; bunlar IP adresi içerebilir).</li>
+</ul>
+<p>Sunucu ekran görüntüsünü, sesi ya da kumanda tuşlarını görmez. Bağlantı bilgileri yalnız bağlantı kurulurken
+kullanılır; uygulama bunları kalıcı olarak saklamaz. Cloudflare'in kendi kayıtları için
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare gizlilik politikası</a> geçerlidir.</p>
+<p>Eşleştirme sunucularının listesi imzalı olarak unicasoft.github.io adresinden alınır.</p>
+
+<h2>Telefona gösterilen bilgiler</h2>
+<p>Bağlantı açıkken telefonda, kutuda o an açık olan uygulamanın adı ve oynatılan içeriğin başlığı ile süresi
+(cihazın medya oturumundan) gösterilebilir. Bu bilgiler yalnız bağlı telefona gider.</p>
+<p>Bazı uygulamalar (ör. YouTube) video oynatırken ekranlarının paylaşılmasına izin vermez; bu durumda telefonda
+görüntü yerine bir uyarı gösterilir.</p>
+
+<h2>Cihazda saklanan bilgiler</h2>
+<ul>
+<li>Kutu kimliği, şifre, kutuya özgü anahtar ve ayarlar.</li>
+<li>Erişilebilirlik bilgilendirmesine verdiğiniz yanıt.</li>
+</ul>
+<p>Bu bilgiler uygulama kaldırıldığında ya da Android ayarlarından uygulama verileri silindiğinde silinir.</p>
+
+<h2>Erişilebilirlik hizmeti</h2>
+<p>UniSat Destek, telefondan gönderilen kumanda tuşlarını (yön, tamam, geri, ana ekran ve benzeri) kutuya
+iletmek için Android'in Erişilebilirlik hizmetini kullanır. Bu hizmet:</p>
+<ul>
+<li>Yalnız uygulama içindeki bilgilendirme ekranında "Kabul ediyorum" seçildikten sonra kullanılır;
+kabul edilmezse kapalı kalır.</li>
+<li>Yalnız uzak ekran bağlantısı açıkken çalışır.</li>
+<li>Ekrandaki yazıları, girdiğiniz metinleri ya da şifreleri okumaz, saklamaz, kimseye göndermez.</li>
+</ul>
+<p>İzni istediğiniz zaman uygulamadaki "Kumanda izni ayarı" ya da Android ayarları › Erişilebilirlik
+bölümünden kapatabilirsiniz.</p>
+
+<h2>İzinler ve ne için kullanıldıkları</h2>
+<ul>
+<li><b>Ekran yakalama (MediaProjection):</b> kutunun görüntüsünü telefona aktarmak için; yalnız bağlantı süresince.</li>
+<li><b>Ses kaydı izni:</b> yalnız kutuda çalan sesi (TV sesini) telefona aktarmak için. Mikrofon açılmaz.</li>
+<li><b>Erişilebilirlik:</b> yukarıda anlatıldığı gibi, kumanda tuşları için.</li>
+<li><b>Ön plan hizmeti ve bildirim:</b> bağlantı açıkken çalışmayı sürdürmek ve bağlantıyı ekranda göstermek için.</li>
+<li><b>Açılışta başlatma:</b> kutu açılınca eşleştirme sunucusuna bağlanıp telefonun kutuyu bulabilmesi için.</li>
+<li><b>Diğer uygulamaların üzerinde gösterme:</b> erişilebilirlik hizmeti kapalıyken, ekran paylaşımı onay penceresini arka plandan açabilmek için (yedek yol).</li>
+<li><b>İnternet ve ağ durumu:</b> eşleştirme sunucusu ve telefonla bağlantı için.</li>
+</ul>
+
+<h2>Paylaşım</h2>
+<p>Bilgileriniz satılmaz, reklam için kullanılmaz ve yukarıda yazılanlar dışında kimseyle paylaşılmaz.</p>
+
+<h2>Çocuklar</h2>
+<p>UniSat Destek çocuklara yönelik değildir ve çocuklardan bilerek bilgi toplamaz.</p>
+
+<h2>Verilerin silinmesi</h2>
+<p>Uygulama hesap tutmadığı için geliştiricide silinecek kişisel veri yoktur. Cihazdaki bilgiler uygulama
+kaldırılınca silinir. Sorularınız için aşağıdaki adrese yazabilirsiniz.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse yeni hali bu sayfada, güncelleme tarihiyle yayımlanır.</p>
+
+<h2>İletişim</h2>
+<p>Geliştiren: Kazım Çetin<br>
+E-posta: <a href="mailto:unicasoft@hotmail.com">unicasoft@hotmail.com</a></p>
+</main>
+</body>
+</html>
