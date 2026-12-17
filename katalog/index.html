@@ -82,10 +82,18 @@ setInterval(() => {
   }
 }, 2500);
 
+// Picon kategorisi "categories" listesinde yok (eski uygulama sürümleri görmesin); kaydı varsa sona eklenir.
+function tabCategories() {
+  const list = catalog.categories.slice();
+  if (!list.some(c => c.id === 'picon') && catalog.items.some(i => i.category === 'picon'))
+    list.push(Object.assign({title: 'Picon (kanal logoları)', description: ''}, catalog.piconCategory || {}, {id: 'picon'}));
+  return list;
+}
+
 function showTabs() {
   const tabs = document.getElementById('tabs');
   tabs.innerHTML = '';
-  for (const category of catalog.categories) {
+  for (const category of tabCategories()) {
     const count = catalog.items.filter(i => i.category === category.id).length;
     const button = document.createElement('button');
     button.textContent = category.title + ' (' + count + ')';
@@ -97,7 +105,7 @@ function showTabs() {
 
 function render() {
   showTabs();
-  const category = catalog.categories.find(c => c.id === current);
+  const category = tabCategories().find(c => c.id === current);
   document.getElementById('categoryDescription').textContent = category ? category.description : '';
   const grid = document.getElementById('grid');
   grid.innerHTML = '';
@@ -115,7 +123,8 @@ function render() {
       '<div class="body"><div class="title"></div><div class="meta"></div><div class="stars"></div>' +
       '<div class="meta count"></div><div class="actions"><button class="play"></button><a class="down" href="' + item.url + '" download>İndir</a></div></div>';
     card.querySelector('.title').textContent = item.title;
-    card.querySelector('.meta').textContent = [megabytes(item.size), duration(item.durationSeconds),
+    card.querySelector('.meta').textContent = [item.satellite || '', item.logoCount ? item.logoCount + ' logo' : '',
+      megabytes(item.size), duration(item.durationSeconds),
       item.width ? item.width + '×' + item.height : '', 'eklendi ' + date(item.added)].filter(Boolean).join(' · ');
     const rating = local.get('rating:' + item.id, 0);
     const stars = card.querySelector('.stars');
