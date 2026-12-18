@@ -400,6 +400,36 @@
       "themeName": "Taraftar sinema: Bursaspor"
     },
     {
+      "id": "tema_team_bursa_e3_tribun",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Taraftar: Bursaspor E3 Tribün",
+      "description": "Yeşil-beyaz tribün teması; arma menüde ve kanal listesinde.",
+      "file": "tema_team_bursa_e3_tribun.utheme",
+      "url": "media/tema_team_bursa_e3_tribun.utheme",
+      "type": "application/zip",
+      "size": 1478184,
+      "sha256": "408af93b566d7ff78804be11b585e5c5b5d5b430acf5326e29321553662a345c",
+      "thumb": "thumbs/tema_team_bursa_e3_tribun.jpg",
+      "themeKey": "team_bursa_e3_tribun",
+      "themeName": "Taraftar: Bursaspor E3 Tribün"
+    },
+    {
+      "id": "tema_bursa_timsah_1963",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Bursaspor • Timsah 1963",
+      "description": "Yeşil-beyaz; bölünmüş kanal listesi, başlıkta hareketli timsah, kutulu bilgi paneli, logo plakası.",
+      "file": "tema_bursa_timsah_1963.utheme",
+      "url": "media/tema_bursa_timsah_1963.utheme",
+      "type": "application/zip",
+      "size": 1478174,
+      "sha256": "e630b88758fee8c3414cc217d9750558a4e53192ac61324a2bab88e8898cc501",
+      "thumb": "thumbs/tema_bursa_timsah_1963.jpg",
+      "themeKey": "bursa_timsah_1963",
+      "themeName": "Bursaspor • Timsah 1963"
+    },
+    {
       "id": "tema_liquid_glass",
       "added": "2026-11-29",
       "category": "theme",
