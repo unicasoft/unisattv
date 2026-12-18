@@ -347,7 +347,7 @@
         "Kanal listesi",
         "Bilgi çubuğu"
       ],
-      "description": "Maç yayını grafiği görünümü: lacivert zemin, sarı kanal numarası, beyaz saat bloğu, kırmızı SONRA etiketi; solda kanal listesi, sağda önizleme. Yeni uygulama sürümü gerekir."
+      "description": "Maç yayını grafiği görünümü: lacivert zemin, sarı kanal numarası, beyaz saat bloğu, kırmızı SONRA etiketi; solda kanal listesi, sağda önizleme. Eğik bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
     },
     {
       "id": "tema_seffaf",
