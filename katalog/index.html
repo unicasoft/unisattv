@@ -54,6 +54,9 @@ const local = {
   get(key, fallback) { try { const v = localStorage.getItem(key); return v === null ? fallback : JSON.parse(v); } catch (e) { return fallback; } },
   set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {} }
 };
+// Aynı adla yenilenen resim tarayıcı önbelleğinden gelmesin: adres yayınla birlikte değişir.
+let pictureVersion = '';
+function fresh(address) { return address ? address + (pictureVersion ? '?v=' + pictureVersion : '') : ''; }
 let catalog = null, current = null, audio = null;
 
 function megabytes(size) { return (size / 1048576).toFixed(1).replace('.', ',') + ' MB'; }
@@ -63,10 +66,10 @@ function date(text) { if (!text) return ''; const p = text.split('-'); return p[
 // Çok sayfalı önizleme (previews): sayfalar sırayla, 2,5 sn, yumuşak geçiş, başa döner.
 function slides(item) {
   const pages = item.previews || [];
-  if (pages.length < 2) return '<img alt="" src="' + (item.thumb || '') + '">';
+  if (pages.length < 2) return '<img alt="" src="' + fresh(item.thumb) + '">';
   const titles = item.previewTitles || [];
   return '<div class="slides" data-titles="' + encodeURIComponent(JSON.stringify(titles)) + '">' +
-    pages.map((src, n) => '<img alt="" src="' + src + '"' + (n ? ' loading="lazy"' : ' class="on"') + '>').join('') +
+    pages.map((src, n) => '<img alt="" src="' + fresh(src) + '"' + (n ? ' loading="lazy"' : ' class="on"') + '>').join('') +
     '</div><span class="caption">' + caption(titles, 0, pages.length) + '</span>';
 }
 function caption(titles, index, count) { return ((titles[index] || '') + ' ' + (index + 1) + '/' + count).trim(); }
@@ -118,7 +121,7 @@ function render() {
     const audio = item.type.startsWith('audio/');
     card.innerHTML =
       '<div class="preview">' + (video
-        ? '<img alt="" src="' + (item.thumb || '') + '"><video muted loop playsinline preload="none" src="' + item.url + '" hidden></video>'
+        ? '<img alt="" src="' + fresh(item.thumb) + '"><video muted loop playsinline preload="none" src="' + item.url + '" hidden></video>'
         : audio ? '<div class="audio">♪</div>' : slides(item)) + '</div>' +
       '<div class="body"><div class="title"></div><div class="meta"></div><div class="stars"></div>' +
       '<div class="meta count"></div><div class="actions"><button class="play"></button><a class="down" href="' + item.url + '" download>İndir</a></div></div>';
@@ -158,7 +161,10 @@ function render() {
   }
 }
 
-fetch('catalog.json', {cache: 'no-store'}).then(r => r.json()).then(data => {
+fetch('catalog.json', {cache: 'no-store'}).then(r => {
+  pictureVersion = encodeURIComponent(Date.parse(r.headers.get('last-modified')) || '');
+  return r.json();
+}).then(data => {
   catalog = data;
   current = (catalog.categories[0] || {}).id;
   document.getElementById('footer').textContent = 'Son güncelleme ' + date(catalog.updated) + ' · ' + catalog.items.length + ' öğe';

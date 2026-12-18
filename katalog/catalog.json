@@ -175,6 +175,31 @@
       ]
     },
     {
+      "id": "tema_team_bursa",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Taraftar: Bursaspor",
+      "description": "Yeşil-beyaz renkler; arma menüde ve bilgi çubuğunda, bayraklı hareketli timsah kanal listesinde.",
+      "file": "tema_team_bursa.utheme",
+      "url": "media/tema_team_bursa.utheme",
+      "type": "application/zip",
+      "size": 467520,
+      "sha256": "b49288419d456a7f4502f485464408c33e638520b32ddeef4a663de98f2d5301",
+      "thumb": "thumbs/tema_team_bursa-gercek.jpg",
+      "themeKey": "team_bursa",
+      "themeName": "Taraftar: Bursaspor",
+      "previews": [
+        "thumbs/tema_team_bursa-1.jpg",
+        "thumbs/tema_team_bursa-2.jpg",
+        "thumbs/tema_team_bursa-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ]
+    },
+    {
       "id": "tema_team_gs_glass",
       "added": "2026-12-18",
       "category": "theme",
@@ -183,8 +208,8 @@
       "file": "tema_team_gs_glass.utheme",
       "url": "media/tema_team_gs_glass.utheme",
       "type": "application/zip",
-      "size": 969022,
-      "sha256": "c65f4c0abaf65ff6a0d6a0a35192021cc3a3d7cb9bedb5c38a43d3accc5b3038",
+      "size": 969020,
+      "sha256": "c24bcd597edcdc3e96da6b0a9c7ed5da58ac9f52d1ad7e1b233bbf0d94edb595",
       "thumb": "thumbs/tema_team_gs_glass-gercek.jpg",
       "themeKey": "team_gs_glass",
       "themeName": "Taraftar cam: Galatasaray",
@@ -208,8 +233,8 @@
       "file": "tema_team_fb_glass.utheme",
       "url": "media/tema_team_fb_glass.utheme",
       "type": "application/zip",
-      "size": 1049081,
-      "sha256": "45de0d485d04f2361506d963c89abc9c1afd6bd1b4cc5c134d9dc8c328f039f5",
+      "size": 1049098,
+      "sha256": "e65a9f1082fbab31c257959b0b3c7cd338107719830ac604234015f116f89545",
       "thumb": "thumbs/tema_team_fb_glass-gercek.jpg",
       "themeKey": "team_fb_glass",
       "themeName": "Taraftar cam: Fenerbahçe",
@@ -233,8 +258,8 @@
       "file": "tema_team_bjk_glass.utheme",
       "url": "media/tema_team_bjk_glass.utheme",
       "type": "application/zip",
-      "size": 960489,
-      "sha256": "5c6d2054afa76614bafa6a9edbd879aac264c12cc066ad81abd0cc4eb4eb63b3",
+      "size": 960521,
+      "sha256": "efae7032df670cb8c9d8e7b661e351c2476828a34640d9eeaee93ae740f40623",
       "thumb": "thumbs/tema_team_bjk_glass-gercek.jpg",
       "themeKey": "team_bjk_glass",
       "themeName": "Taraftar cam: Beşiktaş",
@@ -258,8 +283,8 @@
       "file": "tema_team_ts_glass.utheme",
       "url": "media/tema_team_ts_glass.utheme",
       "type": "application/zip",
-      "size": 954142,
-      "sha256": "76b3ad635ca301ca31a0d72de98efc654d1ceb7be9dd4a150fc04cd27b04d75f",
+      "size": 954140,
+      "sha256": "b7415034f7557b586813f3c86c5754eed8119563dc8ccceb0f7187d43b7ff8f8",
       "thumb": "thumbs/tema_team_ts_glass-gercek.jpg",
       "themeKey": "team_ts_glass",
       "themeName": "Taraftar cam: Trabzonspor",
@@ -279,12 +304,12 @@
       "added": "2026-12-18",
       "category": "theme",
       "title": "Taraftar cam: Bursaspor",
-      "description": "Yeşil-beyaz cam paneller, renkli simgeler; arma menüde ve kanal listesinde.",
+      "description": "Yeşil-beyaz cam paneller, renkli simgeler; arma menüde, bayraklı hareketli timsah kanal listesinde.",
       "file": "tema_team_bursa_glass.utheme",
       "url": "media/tema_team_bursa_glass.utheme",
       "type": "application/zip",
-      "size": 539120,
-      "sha256": "57dc281510721902a9a6512a605a8d8455838b249a430abbefa98e44cabf53a2",
+      "size": 1388393,
+      "sha256": "e984abbceea9f3b5a54f56adc036e1e96d216ca739b6e2db1e09e7dacf84ccfb",
       "thumb": "thumbs/tema_team_bursa_glass-gercek.jpg",
       "themeKey": "team_bursa_glass",
       "themeName": "Taraftar cam: Bursaspor",
@@ -292,181 +317,6 @@
         "thumbs/tema_team_bursa_glass-1.jpg",
         "thumbs/tema_team_bursa_glass-2.jpg",
         "thumbs/tema_team_bursa_glass-3.jpg"
-      ],
-      "previewTitles": [
-        "Menü",
-        "Kanal listesi",
-        "Bilgi çubuğu"
-      ]
-    },
-    {
-      "id": "tema_team_gs_sade",
-      "added": "2026-12-18",
-      "category": "theme",
-      "title": "Taraftar sade: Galatasaray",
-      "description": "Sarı-kırmızı; klasik bölünmüş kanal listesi, saydam bilgi paneli, tam üst şerit, arma.",
-      "file": "tema_team_gs_sade.utheme",
-      "url": "media/tema_team_gs_sade.utheme",
-      "type": "application/zip",
-      "size": 48215,
-      "sha256": "87efe66ccff0c12c04e58e71fb0aa1bd86dc8bd2d164986dc03c6c30ffb1a1eb",
-      "thumb": "thumbs/tema_team_gs_sade-gercek.jpg",
-      "themeKey": "team_gs_sade",
-      "themeName": "Taraftar sade: Galatasaray",
-      "previews": [
-        "thumbs/tema_team_gs_sade-1.jpg",
-        "thumbs/tema_team_gs_sade-2.jpg",
-        "thumbs/tema_team_gs_sade-3.jpg"
-      ],
-      "previewTitles": [
-        "Menü",
-        "Kanal listesi",
-        "Bilgi çubuğu"
-      ]
-    },
-    {
-      "id": "tema_team_fb_sade",
-      "added": "2026-12-18",
-      "category": "theme",
-      "title": "Taraftar sade: Fenerbahçe",
-      "description": "Sarı-lacivert; klasik bölünmüş kanal listesi, saydam bilgi paneli, tam üst şerit, arma.",
-      "file": "tema_team_fb_sade.utheme",
-      "url": "media/tema_team_fb_sade.utheme",
-      "type": "application/zip",
-      "size": 128251,
-      "sha256": "a6dc98a4e9c94d238e81c54d6d3ade613a875a6ab9034fdda139799c3d2afec1",
-      "thumb": "thumbs/tema_team_fb_sade-gercek.jpg",
-      "themeKey": "team_fb_sade",
-      "themeName": "Taraftar sade: Fenerbahçe",
-      "previews": [
-        "thumbs/tema_team_fb_sade-1.jpg",
-        "thumbs/tema_team_fb_sade-2.jpg",
-        "thumbs/tema_team_fb_sade-3.jpg"
-      ],
-      "previewTitles": [
-        "Menü",
-        "Kanal listesi",
-        "Bilgi çubuğu"
-      ]
-    },
-    {
-      "id": "tema_team_bjk_sade",
-      "added": "2026-12-18",
-      "category": "theme",
-      "title": "Taraftar sade: Beşiktaş",
-      "description": "Siyah-beyaz; klasik bölünmüş kanal listesi, saydam bilgi paneli, tam üst şerit, arma.",
-      "file": "tema_team_bjk_sade.utheme",
-      "url": "media/tema_team_bjk_sade.utheme",
-      "type": "application/zip",
-      "size": 39654,
-      "sha256": "4f1e9a87c4a936a28f1eb85b6e951bd1cf53306139e9c8a2577656bdf4f8ad7b",
-      "thumb": "thumbs/tema_team_bjk_sade-gercek.jpg",
-      "themeKey": "team_bjk_sade",
-      "themeName": "Taraftar sade: Beşiktaş",
-      "previews": [
-        "thumbs/tema_team_bjk_sade-1.jpg",
-        "thumbs/tema_team_bjk_sade-2.jpg",
-        "thumbs/tema_team_bjk_sade-3.jpg"
-      ],
-      "previewTitles": [
-        "Menü",
-        "Kanal listesi",
-        "Bilgi çubuğu"
-      ]
-    },
-    {
-      "id": "tema_team_ts_sade",
-      "added": "2026-12-18",
-      "category": "theme",
-      "title": "Taraftar sade: Trabzonspor",
-      "description": "Bordo-mavi; klasik bölünmüş kanal listesi, saydam bilgi paneli, tam üst şerit, arma.",
-      "file": "tema_team_ts_sade.utheme",
-      "url": "media/tema_team_ts_sade.utheme",
-      "type": "application/zip",
-      "size": 33286,
-      "sha256": "21c4c886f4f502bbe8fee87a7117026313dc599cc0771bdd5c13dbd0389a56d4",
-      "thumb": "thumbs/tema_team_ts_sade-gercek.jpg",
-      "themeKey": "team_ts_sade",
-      "themeName": "Taraftar sade: Trabzonspor",
-      "previews": [
-        "thumbs/tema_team_ts_sade-1.jpg",
-        "thumbs/tema_team_ts_sade-2.jpg",
-        "thumbs/tema_team_ts_sade-3.jpg"
-      ],
-      "previewTitles": [
-        "Menü",
-        "Kanal listesi",
-        "Bilgi çubuğu"
-      ]
-    },
-    {
-      "id": "tema_team_bursa_sade",
-      "added": "2026-12-18",
-      "category": "theme",
-      "title": "Taraftar sade: Bursaspor",
-      "description": "Yeşil-beyaz; klasik bölünmüş kanal listesi, saydam bilgi paneli, tam üst şerit, arma.",
-      "file": "tema_team_bursa_sade.utheme",
-      "url": "media/tema_team_bursa_sade.utheme",
-      "type": "application/zip",
-      "size": 69093,
-      "sha256": "17edd7c380b12ae7a9bf872a6ff6686c5e250b52e3a779d11be5a60583c0bfa8",
-      "thumb": "thumbs/tema_team_bursa_sade-gercek.jpg",
-      "themeKey": "team_bursa_sade",
-      "themeName": "Taraftar sade: Bursaspor",
-      "previews": [
-        "thumbs/tema_team_bursa_sade-1.jpg",
-        "thumbs/tema_team_bursa_sade-2.jpg",
-        "thumbs/tema_team_bursa_sade-3.jpg"
-      ],
-      "previewTitles": [
-        "Menü",
-        "Kanal listesi",
-        "Bilgi çubuğu"
-      ]
-    },
-    {
-      "id": "tema_team_bursa_e3_tribun",
-      "added": "2026-12-18",
-      "category": "theme",
-      "title": "Taraftar: Bursaspor E3 Tribün",
-      "description": "Yeşil-beyaz tribün teması; arma menüde ve kanal listesinde.",
-      "file": "tema_team_bursa_e3_tribun.utheme",
-      "url": "media/tema_team_bursa_e3_tribun.utheme",
-      "type": "application/zip",
-      "size": 2327454,
-      "sha256": "4fdf8b2c72b69f88e359c694fc58ed54590f724d94bae5762fa6b0a6bf9e0ff5",
-      "thumb": "thumbs/tema_team_bursa_e3_tribun-gercek.jpg",
-      "themeKey": "team_bursa_e3_tribun",
-      "themeName": "Taraftar: Bursaspor E3 Tribün",
-      "previews": [
-        "thumbs/tema_team_bursa_e3_tribun-1.jpg",
-        "thumbs/tema_team_bursa_e3_tribun-2.jpg",
-        "thumbs/tema_team_bursa_e3_tribun-3.jpg"
-      ],
-      "previewTitles": [
-        "Menü",
-        "Kanal listesi",
-        "Bilgi çubuğu"
-      ]
-    },
-    {
-      "id": "tema_bursa_timsah_1963",
-      "added": "2026-12-18",
-      "category": "theme",
-      "title": "Bursaspor • Timsah 1963",
-      "description": "Yeşil-beyaz; bölünmüş kanal listesi, başlıkta hareketli timsah, kutulu bilgi paneli, logo plakası.",
-      "file": "tema_bursa_timsah_1963.utheme",
-      "url": "media/tema_bursa_timsah_1963.utheme",
-      "type": "application/zip",
-      "size": 1478173,
-      "sha256": "faedb9db2d1af2456c2868d4d07321ae470749f8c250405f36fd877b1eed0ded",
-      "thumb": "thumbs/tema_bursa_timsah_1963-gercek.jpg",
-      "themeKey": "bursa_timsah_1963",
-      "themeName": "Bursaspor • Timsah 1963",
-      "previews": [
-        "thumbs/tema_bursa_timsah_1963-1.jpg",
-        "thumbs/tema_bursa_timsah_1963-2.jpg",
-        "thumbs/tema_bursa_timsah_1963-3.jpg"
       ],
       "previewTitles": [
         "Menü",
