@@ -325,6 +325,56 @@
       ]
     },
     {
+      "id": "tema_seffaf",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Şeffaf",
+      "file": "tema_seffaf.utheme",
+      "url": "media/tema_seffaf.utheme",
+      "type": "application/zip",
+      "size": 480,
+      "sha256": "3ba9dc2fd2936ec8d6d3cc32f4911b3c2f892f8fca2f861cad584f0fa1b02fab",
+      "thumb": "thumbs/tema_seffaf-gercek.jpg",
+      "themeKey": "seffaf",
+      "themeName": "Şeffaf",
+      "previews": [
+        "thumbs/tema_seffaf-1.jpg",
+        "thumbs/tema_seffaf-2.jpg",
+        "thumbs/tema_seffaf-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Saydam menü ve solda kavisli saydam kanal listesi; bilgi paneli görüntünün üstünde yumuşakça kararır. Yeni uygulama sürümü gerekir."
+    },
+    {
+      "id": "tema_enigma2_kavis",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Enigma2 Kavis",
+      "file": "tema_enigma2_kavis.utheme",
+      "url": "media/tema_enigma2_kavis.utheme",
+      "type": "application/zip",
+      "size": 481,
+      "sha256": "6d8cab0364822a8b9e37b0ab6118f27545261448cb510e227e2680b2a4320865",
+      "thumb": "thumbs/tema_enigma2_kavis-gercek.jpg",
+      "themeKey": "enigma2_kavis",
+      "themeName": "Enigma2 Kavis",
+      "previews": [
+        "thumbs/tema_enigma2_kavis-1.jpg",
+        "thumbs/tema_enigma2_kavis-2.jpg",
+        "thumbs/tema_enigma2_kavis-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Solda önizlemeli kanal listesi; altta ortası logolu kavisli bilgi paneli, üstte hava ve uydu şeridi. Yeni uygulama sürümü gerekir."
+    },
+    {
       "id": "tema_liquid_glass",
       "added": "2026-11-29",
       "category": "theme",
