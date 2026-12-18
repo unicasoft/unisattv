@@ -325,6 +325,31 @@
       ]
     },
     {
+      "id": "tema_mac_yayini",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Maç Yayını",
+      "file": "tema_mac_yayini.utheme",
+      "url": "media/tema_mac_yayini.utheme",
+      "type": "application/zip",
+      "size": 463,
+      "sha256": "fed4621017e452082a8c9bbc68f82e0ba9c5ea8c7a50b463b316604cf081001e",
+      "thumb": "thumbs/tema_mac_yayini-gercek.jpg",
+      "themeKey": "mac_yayini",
+      "themeName": "Maç Yayını",
+      "previews": [
+        "thumbs/tema_mac_yayini-1.jpg",
+        "thumbs/tema_mac_yayini-2.jpg",
+        "thumbs/tema_mac_yayini-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Maç yayını grafiği görünümü: lacivert zemin, sarı kanal numarası, beyaz saat bloğu, kırmızı SONRA etiketi; solda kanal listesi, sağda önizleme. Yeni uygulama sürümü gerekir."
+    },
+    {
       "id": "tema_seffaf",
       "added": "2026-12-18",
       "category": "theme",
