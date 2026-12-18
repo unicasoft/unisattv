@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "categories": [
     {
       "id": "theme",
@@ -173,6 +173,81 @@
         "Kanal listesi",
         "Bilgi çubuğu"
       ]
+    },
+    {
+      "id": "tema_team_gs_glass",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Taraftar cam: Galatasaray",
+      "description": "Sarı-kırmızı cam paneller, renkli simgeler; arma menüde ve kanal listesinde.",
+      "file": "tema_team_gs_glass.utheme",
+      "url": "media/tema_team_gs_glass.utheme",
+      "type": "application/zip",
+      "size": 119722,
+      "sha256": "6877a66be00a7945531d1e07e7bd3ebb2963072db6d18fc91bf0a8bd56ffbb55",
+      "thumb": "thumbs/tema_team_gs_glass.jpg",
+      "themeKey": "team_gs_glass",
+      "themeName": "Taraftar cam: Galatasaray"
+    },
+    {
+      "id": "tema_team_fb_glass",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Taraftar cam: Fenerbahçe",
+      "description": "Sarı-lacivert cam paneller, renkli simgeler; arma menüde ve kanal listesinde.",
+      "file": "tema_team_fb_glass.utheme",
+      "url": "media/tema_team_fb_glass.utheme",
+      "type": "application/zip",
+      "size": 199787,
+      "sha256": "2ba2b26071b88d259637cb66b95139f8a601e76340ea68ff9006c5797893e626",
+      "thumb": "thumbs/tema_team_fb_glass.jpg",
+      "themeKey": "team_fb_glass",
+      "themeName": "Taraftar cam: Fenerbahçe"
+    },
+    {
+      "id": "tema_team_bjk_glass",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Taraftar cam: Beşiktaş",
+      "description": "Siyah-beyaz cam paneller, renkli simgeler; arma menüde ve kanal listesinde.",
+      "file": "tema_team_bjk_glass.utheme",
+      "url": "media/tema_team_bjk_glass.utheme",
+      "type": "application/zip",
+      "size": 111197,
+      "sha256": "d03c277df7b1c01c25328dff5d6c632edeec17269c0e018e065f942a33fdd5fe",
+      "thumb": "thumbs/tema_team_bjk_glass.jpg",
+      "themeKey": "team_bjk_glass",
+      "themeName": "Taraftar cam: Beşiktaş"
+    },
+    {
+      "id": "tema_team_ts_glass",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Taraftar cam: Trabzonspor",
+      "description": "Bordo-mavi cam paneller, renkli simgeler; arma menüde ve kanal listesinde.",
+      "file": "tema_team_ts_glass.utheme",
+      "url": "media/tema_team_ts_glass.utheme",
+      "type": "application/zip",
+      "size": 104846,
+      "sha256": "acd85bfe8f5a3f0ab4a1c6e75e3326fbdacdee17262f07b11ddbce7e304d22bd",
+      "thumb": "thumbs/tema_team_ts_glass.jpg",
+      "themeKey": "team_ts_glass",
+      "themeName": "Taraftar cam: Trabzonspor"
+    },
+    {
+      "id": "tema_team_bursa_glass",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Taraftar cam: Bursaspor",
+      "description": "Yeşil-beyaz cam paneller, renkli simgeler; arma menüde ve kanal listesinde.",
+      "file": "tema_team_bursa_glass.utheme",
+      "url": "media/tema_team_bursa_glass.utheme",
+      "type": "application/zip",
+      "size": 140623,
+      "sha256": "46053c304695b88fc68bde513d6e9361af108088279a697f8a88286cd1614432",
+      "thumb": "thumbs/tema_team_bursa_glass.jpg",
+      "themeKey": "team_bursa_glass",
+      "themeName": "Taraftar cam: Bursaspor"
     },
     {
       "id": "tema_liquid_glass",
