@@ -183,11 +183,19 @@
       "file": "tema_team_gs_glass.utheme",
       "url": "media/tema_team_gs_glass.utheme",
       "type": "application/zip",
-      "size": 119745,
-      "sha256": "43d2b0c2cb720526c8bb50377c26beb29e71d48a5c9a07cd2ce4ac2a7a9dcefc",
-      "thumb": "thumbs/tema_team_gs_glass.jpg",
+      "size": 968682,
+      "sha256": "c002c728ff4e0c5af4ebd9353dd7a74f93e5ee4a675a957bc441a8e8f3772fa1",
+      "thumb": "thumbs/tema_team_gs_glass-gercek.jpg",
       "themeKey": "team_gs_glass",
-      "themeName": "Taraftar cam: Galatasaray"
+      "themeName": "Taraftar cam: Galatasaray",
+      "previews": [
+        "thumbs/tema_team_gs_glass-1.jpg",
+        "thumbs/tema_team_gs_glass-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_fb_glass",
@@ -198,11 +206,19 @@
       "file": "tema_team_fb_glass.utheme",
       "url": "media/tema_team_fb_glass.utheme",
       "type": "application/zip",
-      "size": 199809,
-      "sha256": "72bce46f2ff2a242cebd4ea82da854f57c6479d60c5098da1ddd128bf49c1f21",
-      "thumb": "thumbs/tema_team_fb_glass.jpg",
+      "size": 1048741,
+      "sha256": "694ebddafb4a848e3b0e17127a306e8a827d33587b4deafbf8780e0940c03af0",
+      "thumb": "thumbs/tema_team_fb_glass-gercek.jpg",
       "themeKey": "team_fb_glass",
-      "themeName": "Taraftar cam: Fenerbahçe"
+      "themeName": "Taraftar cam: Fenerbahçe",
+      "previews": [
+        "thumbs/tema_team_fb_glass-1.jpg",
+        "thumbs/tema_team_fb_glass-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_bjk_glass",
@@ -213,11 +229,19 @@
       "file": "tema_team_bjk_glass.utheme",
       "url": "media/tema_team_bjk_glass.utheme",
       "type": "application/zip",
-      "size": 111219,
-      "sha256": "524844b3afceda5d297029fbc21b4b74a1084fe3be7ceaea3941b57582abe5ea",
-      "thumb": "thumbs/tema_team_bjk_glass.jpg",
+      "size": 111216,
+      "sha256": "63586ad8c3a57f99d1b21c3521d1e411a55b9b6b037284d5a43ade2538abd5c3",
+      "thumb": "thumbs/tema_team_bjk_glass-gercek.jpg",
       "themeKey": "team_bjk_glass",
-      "themeName": "Taraftar cam: Beşiktaş"
+      "themeName": "Taraftar cam: Beşiktaş",
+      "previews": [
+        "thumbs/tema_team_bjk_glass-1.jpg",
+        "thumbs/tema_team_bjk_glass-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_ts_glass",
@@ -229,10 +253,18 @@
       "url": "media/tema_team_ts_glass.utheme",
       "type": "application/zip",
       "size": 104856,
-      "sha256": "1e5cb398091f4f50c6d3254e5833135d84c45bd9b7092b7728136fa846324283",
-      "thumb": "thumbs/tema_team_ts_glass.jpg",
+      "sha256": "bbc83d4b511360ceb454157fbfddadf067b2874d3bce2dfe96068c902b7b4cdc",
+      "thumb": "thumbs/tema_team_ts_glass-gercek.jpg",
       "themeKey": "team_ts_glass",
-      "themeName": "Taraftar cam: Trabzonspor"
+      "themeName": "Taraftar cam: Trabzonspor",
+      "previews": [
+        "thumbs/tema_team_ts_glass-1.jpg",
+        "thumbs/tema_team_ts_glass-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_bursa_glass",
@@ -243,11 +275,19 @@
       "file": "tema_team_bursa_glass.utheme",
       "url": "media/tema_team_bursa_glass.utheme",
       "type": "application/zip",
-      "size": 539121,
-      "sha256": "711f3389010e2feb6d89335ee28cb07abbae787462277307c29585d7f1e4426f",
-      "thumb": "thumbs/tema_team_bursa_glass.jpg",
+      "size": 539120,
+      "sha256": "57dc281510721902a9a6512a605a8d8455838b249a430abbefa98e44cabf53a2",
+      "thumb": "thumbs/tema_team_bursa_glass-gercek.jpg",
       "themeKey": "team_bursa_glass",
-      "themeName": "Taraftar cam: Bursaspor"
+      "themeName": "Taraftar cam: Bursaspor",
+      "previews": [
+        "thumbs/tema_team_bursa_glass-1.jpg",
+        "thumbs/tema_team_bursa_glass-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_gs_sade",
@@ -258,11 +298,19 @@
       "file": "tema_team_gs_sade.utheme",
       "url": "media/tema_team_gs_sade.utheme",
       "type": "application/zip",
-      "size": 48214,
-      "sha256": "4f99d06a9afbcb4b3b9014c89114c66c75e21a4dd9e7d0313e979b3c631fc60e",
-      "thumb": "thumbs/tema_team_gs_sade.jpg",
+      "size": 48215,
+      "sha256": "87efe66ccff0c12c04e58e71fb0aa1bd86dc8bd2d164986dc03c6c30ffb1a1eb",
+      "thumb": "thumbs/tema_team_gs_sade-gercek.jpg",
       "themeKey": "team_gs_sade",
-      "themeName": "Taraftar sade: Galatasaray"
+      "themeName": "Taraftar sade: Galatasaray",
+      "previews": [
+        "thumbs/tema_team_gs_sade-1.jpg",
+        "thumbs/tema_team_gs_sade-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_fb_sade",
@@ -274,10 +322,18 @@
       "url": "media/tema_team_fb_sade.utheme",
       "type": "application/zip",
       "size": 128251,
-      "sha256": "7dda91d99b5456ee4d2f9e4321425925149ccfb887bdb2407676eeaa45586a98",
-      "thumb": "thumbs/tema_team_fb_sade.jpg",
+      "sha256": "a6dc98a4e9c94d238e81c54d6d3ade613a875a6ab9034fdda139799c3d2afec1",
+      "thumb": "thumbs/tema_team_fb_sade-gercek.jpg",
       "themeKey": "team_fb_sade",
-      "themeName": "Taraftar sade: Fenerbahçe"
+      "themeName": "Taraftar sade: Fenerbahçe",
+      "previews": [
+        "thumbs/tema_team_fb_sade-1.jpg",
+        "thumbs/tema_team_fb_sade-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_bjk_sade",
@@ -288,11 +344,19 @@
       "file": "tema_team_bjk_sade.utheme",
       "url": "media/tema_team_bjk_sade.utheme",
       "type": "application/zip",
-      "size": 39653,
-      "sha256": "77bd9a44ccee247a751246dd2f960e8ded5fbdf38994ce6b0e6432db6649f51c",
-      "thumb": "thumbs/tema_team_bjk_sade.jpg",
+      "size": 39654,
+      "sha256": "4f1e9a87c4a936a28f1eb85b6e951bd1cf53306139e9c8a2577656bdf4f8ad7b",
+      "thumb": "thumbs/tema_team_bjk_sade-gercek.jpg",
       "themeKey": "team_bjk_sade",
-      "themeName": "Taraftar sade: Beşiktaş"
+      "themeName": "Taraftar sade: Beşiktaş",
+      "previews": [
+        "thumbs/tema_team_bjk_sade-1.jpg",
+        "thumbs/tema_team_bjk_sade-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_ts_sade",
@@ -303,11 +367,19 @@
       "file": "tema_team_ts_sade.utheme",
       "url": "media/tema_team_ts_sade.utheme",
       "type": "application/zip",
-      "size": 33287,
-      "sha256": "0304fff4903c394ccded9e19f555a63c5662161f8e7ddff02174df2953e21a3c",
-      "thumb": "thumbs/tema_team_ts_sade.jpg",
+      "size": 33286,
+      "sha256": "21c4c886f4f502bbe8fee87a7117026313dc599cc0771bdd5c13dbd0389a56d4",
+      "thumb": "thumbs/tema_team_ts_sade-gercek.jpg",
       "themeKey": "team_ts_sade",
-      "themeName": "Taraftar sade: Trabzonspor"
+      "themeName": "Taraftar sade: Trabzonspor",
+      "previews": [
+        "thumbs/tema_team_ts_sade-1.jpg",
+        "thumbs/tema_team_ts_sade-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_bursa_sade",
@@ -319,10 +391,18 @@
       "url": "media/tema_team_bursa_sade.utheme",
       "type": "application/zip",
       "size": 69093,
-      "sha256": "b20bcd9019f29d76ed0a166ba11ba4db8f751fa47d1c6ba38913823109826470",
-      "thumb": "thumbs/tema_team_bursa_sade.jpg",
+      "sha256": "17edd7c380b12ae7a9bf872a6ff6686c5e250b52e3a779d11be5a60583c0bfa8",
+      "thumb": "thumbs/tema_team_bursa_sade-gercek.jpg",
       "themeKey": "team_bursa_sade",
-      "themeName": "Taraftar sade: Bursaspor"
+      "themeName": "Taraftar sade: Bursaspor",
+      "previews": [
+        "thumbs/tema_team_bursa_sade-1.jpg",
+        "thumbs/tema_team_bursa_sade-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_gs_sinema",
@@ -334,10 +414,18 @@
       "url": "media/tema_team_gs_sinema.utheme",
       "type": "application/zip",
       "size": 48232,
-      "sha256": "7e9d05a1ec142639d523d3a74c32efd5199d285da99d97eeaadb6012e58f17e2",
-      "thumb": "thumbs/tema_team_gs_sinema.jpg",
+      "sha256": "4b870b140774034b8f06593f38039de3fe348b6397d256a2a3bc0bb4d692b2ad",
+      "thumb": "thumbs/tema_team_gs_sinema-gercek.jpg",
       "themeKey": "team_gs_sinema",
-      "themeName": "Taraftar sinema: Galatasaray"
+      "themeName": "Taraftar sinema: Galatasaray",
+      "previews": [
+        "thumbs/tema_team_gs_sinema-1.jpg",
+        "thumbs/tema_team_gs_sinema-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_fb_sinema",
@@ -349,10 +437,18 @@
       "url": "media/tema_team_fb_sinema.utheme",
       "type": "application/zip",
       "size": 128281,
-      "sha256": "a6c1abceeb22c2214ef1558cf26dc2f70b969263822f1a421569dbeec95f00b0",
-      "thumb": "thumbs/tema_team_fb_sinema.jpg",
+      "sha256": "7a391164edfb6a2c544993bb36e5ff663a8642f063fd02430b8ec120618128c1",
+      "thumb": "thumbs/tema_team_fb_sinema-gercek.jpg",
       "themeKey": "team_fb_sinema",
-      "themeName": "Taraftar sinema: Fenerbahçe"
+      "themeName": "Taraftar sinema: Fenerbahçe",
+      "previews": [
+        "thumbs/tema_team_fb_sinema-1.jpg",
+        "thumbs/tema_team_fb_sinema-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_bjk_sinema",
@@ -363,11 +459,19 @@
       "file": "tema_team_bjk_sinema.utheme",
       "url": "media/tema_team_bjk_sinema.utheme",
       "type": "application/zip",
-      "size": 39681,
-      "sha256": "17f0355844b595acfd8a3fbb182292406ecab6beefcf9d551d58c02abb3f4126",
-      "thumb": "thumbs/tema_team_bjk_sinema.jpg",
+      "size": 39682,
+      "sha256": "0c004496a1d17bf80e6194b073a6dc7fff23ea2e626c856736d3126cacd56592",
+      "thumb": "thumbs/tema_team_bjk_sinema-gercek.jpg",
       "themeKey": "team_bjk_sinema",
-      "themeName": "Taraftar sinema: Beşiktaş"
+      "themeName": "Taraftar sinema: Beşiktaş",
+      "previews": [
+        "thumbs/tema_team_bjk_sinema-1.jpg",
+        "thumbs/tema_team_bjk_sinema-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_ts_sinema",
@@ -378,11 +482,19 @@
       "file": "tema_team_ts_sinema.utheme",
       "url": "media/tema_team_ts_sinema.utheme",
       "type": "application/zip",
-      "size": 33316,
-      "sha256": "2144d89c66cc4ac42b692bc15fd18b662936f2ae865ba59c4d24e56b3da26718",
-      "thumb": "thumbs/tema_team_ts_sinema.jpg",
+      "size": 33315,
+      "sha256": "8247b1a76a0decd83bf23cbc9be5d84ed8d86fc5ed6e2008c132b7b69aae8e1d",
+      "thumb": "thumbs/tema_team_ts_sinema-gercek.jpg",
       "themeKey": "team_ts_sinema",
-      "themeName": "Taraftar sinema: Trabzonspor"
+      "themeName": "Taraftar sinema: Trabzonspor",
+      "previews": [
+        "thumbs/tema_team_ts_sinema-1.jpg",
+        "thumbs/tema_team_ts_sinema-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_bursa_sinema",
@@ -393,11 +505,19 @@
       "file": "tema_team_bursa_sinema.utheme",
       "url": "media/tema_team_bursa_sinema.utheme",
       "type": "application/zip",
-      "size": 69122,
-      "sha256": "0f596301359673c07b57a0c020c15c9cadb33ca6eeb199956dc69425426bfdc8",
-      "thumb": "thumbs/tema_team_bursa_sinema.jpg",
+      "size": 69124,
+      "sha256": "ff4a667196cff87e519f00ac05e191fd9aa478914424ab671f3335201603aa51",
+      "thumb": "thumbs/tema_team_bursa_sinema-gercek.jpg",
       "themeKey": "team_bursa_sinema",
-      "themeName": "Taraftar sinema: Bursaspor"
+      "themeName": "Taraftar sinema: Bursaspor",
+      "previews": [
+        "thumbs/tema_team_bursa_sinema-1.jpg",
+        "thumbs/tema_team_bursa_sinema-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_team_bursa_e3_tribun",
@@ -408,11 +528,19 @@
       "file": "tema_team_bursa_e3_tribun.utheme",
       "url": "media/tema_team_bursa_e3_tribun.utheme",
       "type": "application/zip",
-      "size": 1478184,
-      "sha256": "408af93b566d7ff78804be11b585e5c5b5d5b430acf5326e29321553662a345c",
-      "thumb": "thumbs/tema_team_bursa_e3_tribun.jpg",
+      "size": 2327114,
+      "sha256": "aeb04fff10932fd1e534c922bdc524d3c4c79ebb6bc85aaeaf26424782c98045",
+      "thumb": "thumbs/tema_team_bursa_e3_tribun-gercek.jpg",
       "themeKey": "team_bursa_e3_tribun",
-      "themeName": "Taraftar: Bursaspor E3 Tribün"
+      "themeName": "Taraftar: Bursaspor E3 Tribün",
+      "previews": [
+        "thumbs/tema_team_bursa_e3_tribun-1.jpg",
+        "thumbs/tema_team_bursa_e3_tribun-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_bursa_timsah_1963",
@@ -423,11 +551,19 @@
       "file": "tema_bursa_timsah_1963.utheme",
       "url": "media/tema_bursa_timsah_1963.utheme",
       "type": "application/zip",
-      "size": 1478174,
-      "sha256": "e630b88758fee8c3414cc217d9750558a4e53192ac61324a2bab88e8898cc501",
-      "thumb": "thumbs/tema_bursa_timsah_1963.jpg",
+      "size": 1478173,
+      "sha256": "faedb9db2d1af2456c2868d4d07321ae470749f8c250405f36fd877b1eed0ded",
+      "thumb": "thumbs/tema_bursa_timsah_1963-gercek.jpg",
       "themeKey": "bursa_timsah_1963",
-      "themeName": "Bursaspor • Timsah 1963"
+      "themeName": "Bursaspor • Timsah 1963",
+      "previews": [
+        "thumbs/tema_bursa_timsah_1963-1.jpg",
+        "thumbs/tema_bursa_timsah_1963-2.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi"
+      ]
     },
     {
       "id": "tema_liquid_glass",
