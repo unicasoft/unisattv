@@ -183,18 +183,20 @@
       "file": "tema_team_gs_glass.utheme",
       "url": "media/tema_team_gs_glass.utheme",
       "type": "application/zip",
-      "size": 968682,
-      "sha256": "c002c728ff4e0c5af4ebd9353dd7a74f93e5ee4a675a957bc441a8e8f3772fa1",
+      "size": 969022,
+      "sha256": "c65f4c0abaf65ff6a0d6a0a35192021cc3a3d7cb9bedb5c38a43d3accc5b3038",
       "thumb": "thumbs/tema_team_gs_glass-gercek.jpg",
       "themeKey": "team_gs_glass",
       "themeName": "Taraftar cam: Galatasaray",
       "previews": [
         "thumbs/tema_team_gs_glass-1.jpg",
-        "thumbs/tema_team_gs_glass-2.jpg"
+        "thumbs/tema_team_gs_glass-2.jpg",
+        "thumbs/tema_team_gs_glass-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -206,18 +208,20 @@
       "file": "tema_team_fb_glass.utheme",
       "url": "media/tema_team_fb_glass.utheme",
       "type": "application/zip",
-      "size": 1048741,
-      "sha256": "694ebddafb4a848e3b0e17127a306e8a827d33587b4deafbf8780e0940c03af0",
+      "size": 1049081,
+      "sha256": "45de0d485d04f2361506d963c89abc9c1afd6bd1b4cc5c134d9dc8c328f039f5",
       "thumb": "thumbs/tema_team_fb_glass-gercek.jpg",
       "themeKey": "team_fb_glass",
       "themeName": "Taraftar cam: Fenerbahçe",
       "previews": [
         "thumbs/tema_team_fb_glass-1.jpg",
-        "thumbs/tema_team_fb_glass-2.jpg"
+        "thumbs/tema_team_fb_glass-2.jpg",
+        "thumbs/tema_team_fb_glass-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -229,18 +233,20 @@
       "file": "tema_team_bjk_glass.utheme",
       "url": "media/tema_team_bjk_glass.utheme",
       "type": "application/zip",
-      "size": 111216,
-      "sha256": "63586ad8c3a57f99d1b21c3521d1e411a55b9b6b037284d5a43ade2538abd5c3",
+      "size": 960489,
+      "sha256": "5c6d2054afa76614bafa6a9edbd879aac264c12cc066ad81abd0cc4eb4eb63b3",
       "thumb": "thumbs/tema_team_bjk_glass-gercek.jpg",
       "themeKey": "team_bjk_glass",
       "themeName": "Taraftar cam: Beşiktaş",
       "previews": [
         "thumbs/tema_team_bjk_glass-1.jpg",
-        "thumbs/tema_team_bjk_glass-2.jpg"
+        "thumbs/tema_team_bjk_glass-2.jpg",
+        "thumbs/tema_team_bjk_glass-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -252,18 +258,20 @@
       "file": "tema_team_ts_glass.utheme",
       "url": "media/tema_team_ts_glass.utheme",
       "type": "application/zip",
-      "size": 104856,
-      "sha256": "bbc83d4b511360ceb454157fbfddadf067b2874d3bce2dfe96068c902b7b4cdc",
+      "size": 954142,
+      "sha256": "76b3ad635ca301ca31a0d72de98efc654d1ceb7be9dd4a150fc04cd27b04d75f",
       "thumb": "thumbs/tema_team_ts_glass-gercek.jpg",
       "themeKey": "team_ts_glass",
       "themeName": "Taraftar cam: Trabzonspor",
       "previews": [
         "thumbs/tema_team_ts_glass-1.jpg",
-        "thumbs/tema_team_ts_glass-2.jpg"
+        "thumbs/tema_team_ts_glass-2.jpg",
+        "thumbs/tema_team_ts_glass-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -282,11 +290,13 @@
       "themeName": "Taraftar cam: Bursaspor",
       "previews": [
         "thumbs/tema_team_bursa_glass-1.jpg",
-        "thumbs/tema_team_bursa_glass-2.jpg"
+        "thumbs/tema_team_bursa_glass-2.jpg",
+        "thumbs/tema_team_bursa_glass-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -305,11 +315,13 @@
       "themeName": "Taraftar sade: Galatasaray",
       "previews": [
         "thumbs/tema_team_gs_sade-1.jpg",
-        "thumbs/tema_team_gs_sade-2.jpg"
+        "thumbs/tema_team_gs_sade-2.jpg",
+        "thumbs/tema_team_gs_sade-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -328,11 +340,13 @@
       "themeName": "Taraftar sade: Fenerbahçe",
       "previews": [
         "thumbs/tema_team_fb_sade-1.jpg",
-        "thumbs/tema_team_fb_sade-2.jpg"
+        "thumbs/tema_team_fb_sade-2.jpg",
+        "thumbs/tema_team_fb_sade-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -351,11 +365,13 @@
       "themeName": "Taraftar sade: Beşiktaş",
       "previews": [
         "thumbs/tema_team_bjk_sade-1.jpg",
-        "thumbs/tema_team_bjk_sade-2.jpg"
+        "thumbs/tema_team_bjk_sade-2.jpg",
+        "thumbs/tema_team_bjk_sade-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -374,11 +390,13 @@
       "themeName": "Taraftar sade: Trabzonspor",
       "previews": [
         "thumbs/tema_team_ts_sade-1.jpg",
-        "thumbs/tema_team_ts_sade-2.jpg"
+        "thumbs/tema_team_ts_sade-2.jpg",
+        "thumbs/tema_team_ts_sade-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -397,11 +415,13 @@
       "themeName": "Taraftar sade: Bursaspor",
       "previews": [
         "thumbs/tema_team_bursa_sade-1.jpg",
-        "thumbs/tema_team_bursa_sade-2.jpg"
+        "thumbs/tema_team_bursa_sade-2.jpg",
+        "thumbs/tema_team_bursa_sade-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -420,11 +440,13 @@
       "themeName": "Taraftar sinema: Galatasaray",
       "previews": [
         "thumbs/tema_team_gs_sinema-1.jpg",
-        "thumbs/tema_team_gs_sinema-2.jpg"
+        "thumbs/tema_team_gs_sinema-2.jpg",
+        "thumbs/tema_team_gs_sinema-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -443,11 +465,13 @@
       "themeName": "Taraftar sinema: Fenerbahçe",
       "previews": [
         "thumbs/tema_team_fb_sinema-1.jpg",
-        "thumbs/tema_team_fb_sinema-2.jpg"
+        "thumbs/tema_team_fb_sinema-2.jpg",
+        "thumbs/tema_team_fb_sinema-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -466,11 +490,13 @@
       "themeName": "Taraftar sinema: Beşiktaş",
       "previews": [
         "thumbs/tema_team_bjk_sinema-1.jpg",
-        "thumbs/tema_team_bjk_sinema-2.jpg"
+        "thumbs/tema_team_bjk_sinema-2.jpg",
+        "thumbs/tema_team_bjk_sinema-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -489,11 +515,13 @@
       "themeName": "Taraftar sinema: Trabzonspor",
       "previews": [
         "thumbs/tema_team_ts_sinema-1.jpg",
-        "thumbs/tema_team_ts_sinema-2.jpg"
+        "thumbs/tema_team_ts_sinema-2.jpg",
+        "thumbs/tema_team_ts_sinema-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -512,11 +540,13 @@
       "themeName": "Taraftar sinema: Bursaspor",
       "previews": [
         "thumbs/tema_team_bursa_sinema-1.jpg",
-        "thumbs/tema_team_bursa_sinema-2.jpg"
+        "thumbs/tema_team_bursa_sinema-2.jpg",
+        "thumbs/tema_team_bursa_sinema-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -528,18 +558,20 @@
       "file": "tema_team_bursa_e3_tribun.utheme",
       "url": "media/tema_team_bursa_e3_tribun.utheme",
       "type": "application/zip",
-      "size": 2327114,
-      "sha256": "aeb04fff10932fd1e534c922bdc524d3c4c79ebb6bc85aaeaf26424782c98045",
+      "size": 2327454,
+      "sha256": "4fdf8b2c72b69f88e359c694fc58ed54590f724d94bae5762fa6b0a6bf9e0ff5",
       "thumb": "thumbs/tema_team_bursa_e3_tribun-gercek.jpg",
       "themeKey": "team_bursa_e3_tribun",
       "themeName": "Taraftar: Bursaspor E3 Tribün",
       "previews": [
         "thumbs/tema_team_bursa_e3_tribun-1.jpg",
-        "thumbs/tema_team_bursa_e3_tribun-2.jpg"
+        "thumbs/tema_team_bursa_e3_tribun-2.jpg",
+        "thumbs/tema_team_bursa_e3_tribun-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
@@ -558,11 +590,13 @@
       "themeName": "Bursaspor • Timsah 1963",
       "previews": [
         "thumbs/tema_bursa_timsah_1963-1.jpg",
-        "thumbs/tema_bursa_timsah_1963-2.jpg"
+        "thumbs/tema_bursa_timsah_1963-2.jpg",
+        "thumbs/tema_bursa_timsah_1963-3.jpg"
       ],
       "previewTitles": [
         "Menü",
-        "Kanal listesi"
+        "Kanal listesi",
+        "Bilgi çubuğu"
       ]
     },
     {
