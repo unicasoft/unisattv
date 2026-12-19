@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "categories": [
     {
       "id": "theme",
@@ -1304,33 +1304,35 @@
       "id": "picon_46_0e",
       "category": "picon",
       "title": "Picon 46.0°E Azerspace 46E",
-      "description": "Azerspace 46E uydusundaki kanalların logoları (30 logo, 35 servis).",
+      "description": "Azerspace 46E uydusundaki kanalların logoları (39 logo, 44 servis).",
       "file": "unisat-picon-46.0E.zip",
       "url": "picons/unisat-picon-46.0E.zip",
       "thumb": "picons/unisat-picon-46.0E-preview.jpg",
       "previews": [
         "picons/unisat-picon-46.0E-preview-1.jpg",
-        "picons/unisat-picon-46.0E-preview-2.jpg"
+        "picons/unisat-picon-46.0E-preview-2.jpg",
+        "picons/unisat-picon-46.0E-preview-3.jpg"
       ],
       "previewTitles": [
+        "Logolar",
         "Logolar",
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "2ebcaf0b150bdeb7e2c86cdad924fefb78db51a4eb5636d1252ae51d23a182da",
-      "size": 295990,
+      "sha256": "15b9647eb4c3ef94c20848a25c4738e02c453c6ce14efcbecdf853fd39ece1f0",
+      "size": 477480,
       "added": "2026-12-14",
       "orbital": 460,
       "satellite": "Azerspace 46E",
-      "logoCount": 30,
-      "serviceCount": 35,
+      "logoCount": 39,
+      "serviceCount": 44,
       "packageVersion": 20261214
     },
     {
       "id": "picon_45_0e",
       "category": "picon",
       "title": "Picon 45.0°E Azerspace 2 45.1E",
-      "description": "Azerspace 2 45.1E uydusundaki kanalların logoları (38 logo, 41 servis).",
+      "description": "Azerspace 2 45.1E uydusundaki kanalların logoları (42 logo, 45 servis).",
       "file": "unisat-picon-45.0E.zip",
       "url": "picons/unisat-picon-45.0E.zip",
       "thumb": "picons/unisat-picon-45.0E-preview.jpg",
@@ -1345,20 +1347,20 @@
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "cb7617ab496f0f63f881408c114e0e411ef0478d0c55b3a38aa7ff1b0f45ea17",
-      "size": 310945,
+      "sha256": "38daf3efa2c6b5616c26a799104ae792f746217de39d0d459462ddc4c540ce27",
+      "size": 362624,
       "added": "2026-12-14",
       "orbital": 450,
       "satellite": "Azerspace 2 45.1E",
-      "logoCount": 38,
-      "serviceCount": 41,
+      "logoCount": 42,
+      "serviceCount": 45,
       "packageVersion": 20261214
     },
     {
       "id": "picon_39_0e",
       "category": "picon",
       "title": "Picon 39.0°E Hellas Sat 39E",
-      "description": "Hellas Sat 39E uydusundaki kanalların logoları (421 logo, 628 servis).",
+      "description": "Hellas Sat 39E uydusundaki kanalların logoları (553 logo, 788 servis).",
       "file": "unisat-picon-39.0E.zip",
       "url": "picons/unisat-picon-39.0E.zip",
       "thumb": "picons/unisat-picon-39.0E-preview.jpg",
@@ -1373,20 +1375,20 @@
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "2cadf1dff35256d14370a45780da05671315d6635b777b6c3db6d13c7f780410",
-      "size": 3918405,
+      "sha256": "907aafd9bf3a577e7274df38e0453199334c184aa55a08d5ae27bd583efcef76",
+      "size": 6002810,
       "added": "2026-12-14",
       "orbital": 390,
       "satellite": "Hellas Sat 39E",
-      "logoCount": 421,
-      "serviceCount": 628,
+      "logoCount": 553,
+      "serviceCount": 788,
       "packageVersion": 20261214
     },
     {
       "id": "picon_26_0e",
       "category": "picon",
       "title": "Picon 26.0°E Badr 26E",
-      "description": "Badr 26E uydusundaki kanalların logoları (416 logo, 737 servis).",
+      "description": "Badr 26E uydusundaki kanalların logoları (608 logo, 940 servis).",
       "file": "unisat-picon-26.0E.zip",
       "url": "picons/unisat-picon-26.0E.zip",
       "thumb": "picons/unisat-picon-26.0E-preview.jpg",
@@ -1401,20 +1403,20 @@
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "2aadf80b00a58601054d5c0caf48734926f299e2c9fef66640a9fe119e8499db",
-      "size": 4999829,
+      "sha256": "f84f607e879492d02b3acb81417d55575448a79139e6aea6374b6573371cf604",
+      "size": 8605576,
       "added": "2026-12-14",
       "orbital": 260,
       "satellite": "Badr 26E",
-      "logoCount": 416,
-      "serviceCount": 737,
+      "logoCount": 608,
+      "serviceCount": 940,
       "packageVersion": 20261214
     },
     {
       "id": "picon_23_5e",
       "category": "picon",
       "title": "Picon 23.5°E Astra 23.5E",
-      "description": "Astra 23.5E uydusundaki kanalların logoları (563 logo, 748 servis).",
+      "description": "Astra 23.5E uydusundaki kanalların logoları (618 logo, 807 servis).",
       "file": "unisat-picon-23.5E.zip",
       "url": "picons/unisat-picon-23.5E.zip",
       "thumb": "picons/unisat-picon-23.5E-preview.jpg",
@@ -1429,20 +1431,20 @@
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "355d07906fcae674c6a537bf85418475fe8487fa41c5dff889a158ab1546c2b1",
-      "size": 4561776,
+      "sha256": "08f5cc1622e8f0ef3981e57d4dbb122b4f3ab3bfccdba4226b09f871b5b3f7d1",
+      "size": 5241572,
       "added": "2026-12-14",
       "orbital": 235,
       "satellite": "Astra 23.5E",
-      "logoCount": 563,
-      "serviceCount": 748,
+      "logoCount": 618,
+      "serviceCount": 807,
       "packageVersion": 20261214
     },
     {
       "id": "picon_19_2e",
       "category": "picon",
       "title": "Picon 19.2°E Astra 19.2E",
-      "description": "Astra 19.2E uydusundaki kanalların logoları (819 logo, 1262 servis).",
+      "description": "Astra 19.2E uydusundaki kanalların logoları (1100 logo, 1545 servis).",
       "file": "unisat-picon-19.2E.zip",
       "url": "picons/unisat-picon-19.2E.zip",
       "thumb": "picons/unisat-picon-19.2E-preview.jpg",
@@ -1457,20 +1459,20 @@
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "fff4829d5c2f8c7f376b628a7812c08af5a0c248225249e71cd89ee4d328a189",
-      "size": 6286905,
+      "sha256": "c219da4fa0c6929dd854180379a16f9f80302b107d855724da3f264bc080228a",
+      "size": 10177923,
       "added": "2026-12-14",
       "orbital": 192,
       "satellite": "Astra 19.2E",
-      "logoCount": 819,
-      "serviceCount": 1262,
+      "logoCount": 1100,
+      "serviceCount": 1545,
       "packageVersion": 20261214
     },
     {
       "id": "picon_16_0e",
       "category": "picon",
       "title": "Picon 16.0°E Eutelsat 16E",
-      "description": "Eutelsat 16E uydusundaki kanalların logoları (616 logo, 953 servis).",
+      "description": "Eutelsat 16E uydusundaki kanalların logoları (797 logo, 1063 servis).",
       "file": "unisat-picon-16.0E.zip",
       "url": "picons/unisat-picon-16.0E.zip",
       "thumb": "picons/unisat-picon-16.0E-preview.jpg",
@@ -1485,20 +1487,20 @@
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "589c9a64936856177c90d60261a7009dbf6cfdb06d6d0b642d7cbcc9f09acf4a",
-      "size": 5464924,
+      "sha256": "35fc196fa6cf9a702e4fcc76af16652f329b4b02df0e26ae0f21ee241602f81f",
+      "size": 8057513,
       "added": "2026-12-14",
       "orbital": 160,
       "satellite": "Eutelsat 16E",
-      "logoCount": 616,
-      "serviceCount": 953,
+      "logoCount": 797,
+      "serviceCount": 1063,
       "packageVersion": 20261214
     },
     {
       "id": "picon_13_0e",
       "category": "picon",
       "title": "Picon 13.0°E Hotbird 13E",
-      "description": "Hotbird 13E uydusundaki kanalların logoları (1089 logo, 1633 servis).",
+      "description": "Hotbird 13E uydusundaki kanalların logoları (1623 logo, 2343 servis).",
       "file": "unisat-picon-13.0E.zip",
       "url": "picons/unisat-picon-13.0E.zip",
       "thumb": "picons/unisat-picon-13.0E-preview.jpg",
@@ -1513,20 +1515,20 @@
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "02c515a1c92dcc34c07e930b5c0e12591118613ac6eaf10fa500ed8e25c55409",
-      "size": 9965296,
-      "added": "2026-01-07",
+      "sha256": "0b78d976a79049f9025f9cf20f44ecb09443aacd943f80829bf2af88fb2f3445",
+      "size": 18368085,
+      "added": "2026-12-12",
       "orbital": 130,
       "satellite": "Hotbird 13E",
-      "logoCount": 1089,
-      "serviceCount": 1633,
-      "packageVersion": 20260107
+      "logoCount": 1623,
+      "serviceCount": 2343,
+      "packageVersion": 20261212
     },
     {
       "id": "picon_7_0e",
       "category": "picon",
       "title": "Picon 7.0°E Eutelsat 7E",
-      "description": "Eutelsat 7E uydusundaki kanalların logoları (33 logo, 41 servis).",
+      "description": "Eutelsat 7E uydusundaki kanalların logoları (64 logo, 72 servis).",
       "file": "unisat-picon-7.0E.zip",
       "url": "picons/unisat-picon-7.0E.zip",
       "thumb": "picons/unisat-picon-7.0E-preview.jpg",
@@ -1541,20 +1543,20 @@
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "49cbdb9762272b6a59dba780c826c4664eca581b4188c02cdcb8ecf1bbf203c8",
-      "size": 400416,
+      "sha256": "f0e99a8a75fbbd061107e9eb27360d59069db98fb56f06ad30c4a447d093c752",
+      "size": 896149,
       "added": "2026-12-14",
       "orbital": 70,
       "satellite": "Eutelsat 7E",
-      "logoCount": 33,
-      "serviceCount": 41,
+      "logoCount": 64,
+      "serviceCount": 72,
       "packageVersion": 20261214
     },
     {
       "id": "picon_7_0w",
       "category": "picon",
       "title": "Picon 7.0°W Nilesat 7W",
-      "description": "Nilesat 7W uydusundaki kanalların logoları (562 logo, 798 servis).",
+      "description": "Nilesat 7W uydusundaki kanalların logoları (708 logo, 888 servis).",
       "file": "unisat-picon-7.0W.zip",
       "url": "picons/unisat-picon-7.0W.zip",
       "thumb": "picons/unisat-picon-7.0W-preview.jpg",
@@ -1569,20 +1571,20 @@
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "59040739365d97f6d190c92476f4260a55dfb8b5a7c2e67d5555fa4c8a272623",
-      "size": 6937968,
+      "sha256": "c35570f2f050a2772534ee72c1d27a4736508b0df1c9c97fa14a7d02db6baf5d",
+      "size": 9429701,
       "added": "2026-12-14",
       "orbital": -70,
       "satellite": "Nilesat 7W",
-      "logoCount": 562,
-      "serviceCount": 798,
+      "logoCount": 708,
+      "serviceCount": 888,
       "packageVersion": 20261214
     },
     {
       "id": "picon_8_0w",
       "category": "picon",
       "title": "Picon 8.0°W Eutelsat 8W",
-      "description": "Eutelsat 8W uydusundaki kanalların logoları (189 logo, 248 servis).",
+      "description": "Eutelsat 8W uydusundaki kanalların logoları (233 logo, 283 servis).",
       "file": "unisat-picon-8.0W.zip",
       "url": "picons/unisat-picon-8.0W.zip",
       "thumb": "picons/unisat-picon-8.0W-preview.jpg",
@@ -1597,14 +1599,518 @@
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "d62a17ce405c09fba4dd3291f749615829bf3898dcb206abb99deb01f3fe7c32",
-      "size": 2383577,
+      "sha256": "abb6d3df4c6c9d014b2c55807f214d642a772a816d6be712a2b61d68a7e3438e",
+      "size": 3226758,
       "added": "2026-12-14",
       "orbital": -80,
       "satellite": "Eutelsat 8W",
-      "logoCount": 189,
-      "serviceCount": 248,
+      "logoCount": 233,
+      "serviceCount": 283,
       "packageVersion": 20261214
+    },
+    {
+      "id": "picon_53_0e",
+      "category": "picon",
+      "title": "Picon 53.0°E Express AM6 53E",
+      "description": "Express AM6 53E uydusundaki kanalların logoları (14 logo, 16 servis).",
+      "file": "unisat-picon-53.0E.zip",
+      "url": "picons/unisat-picon-53.0E.zip",
+      "thumb": "picons/unisat-picon-53.0E-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-53.0E-preview-1.jpg"
+      ],
+      "previewTitles": [
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "1a6babc6adafb9b7f354e710ae48af94235cf302758f02a98f603566bbebde01",
+      "size": 291185,
+      "added": "2026-12-12",
+      "orbital": 530,
+      "satellite": "Express AM6 53E",
+      "logoCount": 14,
+      "serviceCount": 16,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_52_0e",
+      "category": "picon",
+      "title": "Picon 52.0°E Turkmenälem 52E",
+      "description": "Turkmenälem 52E uydusundaki kanalların logoları (186 logo, 198 servis).",
+      "file": "unisat-picon-52.0E.zip",
+      "url": "picons/unisat-picon-52.0E.zip",
+      "thumb": "picons/unisat-picon-52.0E-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-52.0E-preview-1.jpg",
+        "picons/unisat-picon-52.0E-preview-2.jpg",
+        "picons/unisat-picon-52.0E-preview-3.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "cdfd358bcc353d28521e212c9b9a05b565ce3d89838c93101eb9927c925c5b63",
+      "size": 3167880,
+      "added": "2026-12-12",
+      "orbital": 520,
+      "satellite": "Turkmenälem 52E",
+      "logoCount": 186,
+      "serviceCount": 198,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_51_5e",
+      "category": "picon",
+      "title": "Picon 51.5°E Belintersat 1 51.5E",
+      "description": "Belintersat 1 51.5E uydusundaki kanalların logoları (14 logo, 18 servis).",
+      "file": "unisat-picon-51.5E.zip",
+      "url": "picons/unisat-picon-51.5E.zip",
+      "thumb": "picons/unisat-picon-51.5E-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-51.5E-preview-1.jpg"
+      ],
+      "previewTitles": [
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "bff8b6e53e496e443baf198fa5192d70186bb7225e4eb52e6bafb2130fba9941",
+      "size": 229723,
+      "added": "2026-12-12",
+      "orbital": 515,
+      "satellite": "Belintersat 1 51.5E",
+      "logoCount": 14,
+      "serviceCount": 18,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_36_0e",
+      "category": "picon",
+      "title": "Picon 36.0°E Eutelsat 36E",
+      "description": "Eutelsat 36E uydusundaki kanalların logoları (323 logo, 515 servis).",
+      "file": "unisat-picon-36.0E.zip",
+      "url": "picons/unisat-picon-36.0E.zip",
+      "thumb": "picons/unisat-picon-36.0E-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-36.0E-preview-1.jpg",
+        "picons/unisat-picon-36.0E-preview-2.jpg",
+        "picons/unisat-picon-36.0E-preview-3.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "635061f73ac345a5431c96fed19f8ae3c9ee21fb4b50a52532352db278e89685",
+      "size": 5812848,
+      "added": "2026-12-12",
+      "orbital": 360,
+      "satellite": "Eutelsat 36E",
+      "logoCount": 323,
+      "serviceCount": 515,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_28_2e",
+      "category": "picon",
+      "title": "Picon 28.2°E Astra 28.2E",
+      "description": "Astra 28.2E uydusundaki kanalların logoları (408 logo, 870 servis).",
+      "file": "unisat-picon-28.2E.zip",
+      "url": "picons/unisat-picon-28.2E.zip",
+      "thumb": "picons/unisat-picon-28.2E-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-28.2E-preview-1.jpg",
+        "picons/unisat-picon-28.2E-preview-2.jpg",
+        "picons/unisat-picon-28.2E-preview-3.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "dca4a045cbc09883598471388c7753e6d092c292ff6d89cb76d01117df55de97",
+      "size": 6321840,
+      "added": "2026-12-12",
+      "orbital": 282,
+      "satellite": "Astra 28.2E",
+      "logoCount": 408,
+      "serviceCount": 870,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_21_5e",
+      "category": "picon",
+      "title": "Picon 21.5°E Eutelsat 21.5E",
+      "description": "Eutelsat 21.5E uydusundaki kanalların logoları (76 logo, 94 servis).",
+      "file": "unisat-picon-21.5E.zip",
+      "url": "picons/unisat-picon-21.5E.zip",
+      "thumb": "picons/unisat-picon-21.5E-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-21.5E-preview-1.jpg",
+        "picons/unisat-picon-21.5E-preview-2.jpg",
+        "picons/unisat-picon-21.5E-preview-3.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "b55d898473c6ec118dcd654838515be3db657d3f29328471fa472f06b9149330",
+      "size": 1204536,
+      "added": "2026-12-12",
+      "orbital": 215,
+      "satellite": "Eutelsat 21.5E",
+      "logoCount": 76,
+      "serviceCount": 94,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_10_0e",
+      "category": "picon",
+      "title": "Picon 10.0°E Eutelsat 10E",
+      "description": "Eutelsat 10E uydusundaki kanalların logoları (52 logo, 67 servis).",
+      "file": "unisat-picon-10.0E.zip",
+      "url": "picons/unisat-picon-10.0E.zip",
+      "thumb": "picons/unisat-picon-10.0E-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-10.0E-preview-1.jpg",
+        "picons/unisat-picon-10.0E-preview-2.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "b52843a2e57a99298198d0db7cd39fe71215b27640b9e4d21cce90442af86c99",
+      "size": 816504,
+      "added": "2026-12-12",
+      "orbital": 100,
+      "satellite": "Eutelsat 10E",
+      "logoCount": 52,
+      "serviceCount": 67,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_9_0e",
+      "category": "picon",
+      "title": "Picon 9.0°E Eutelsat 9E",
+      "description": "Eutelsat 9E uydusundaki kanalların logoları (355 logo, 442 servis).",
+      "file": "unisat-picon-9.0E.zip",
+      "url": "picons/unisat-picon-9.0E.zip",
+      "thumb": "picons/unisat-picon-9.0E-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-9.0E-preview-1.jpg",
+        "picons/unisat-picon-9.0E-preview-2.jpg",
+        "picons/unisat-picon-9.0E-preview-3.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "870267641cdf9a7f1f9a27d3475f7921d26fc5710a0b88cf3fbb7c60bf1c9bba",
+      "size": 5553682,
+      "added": "2026-12-12",
+      "orbital": 90,
+      "satellite": "Eutelsat 9E",
+      "logoCount": 355,
+      "serviceCount": 442,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_4_8e",
+      "category": "picon",
+      "title": "Picon 4.8°E Astra 4.8E",
+      "description": "Astra 4.8E uydusundaki kanalların logoları (235 logo, 351 servis).",
+      "file": "unisat-picon-4.8E.zip",
+      "url": "picons/unisat-picon-4.8E.zip",
+      "thumb": "picons/unisat-picon-4.8E-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-4.8E-preview-1.jpg",
+        "picons/unisat-picon-4.8E-preview-2.jpg",
+        "picons/unisat-picon-4.8E-preview-3.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "8003a7d9fd70be7218c07029910e2ac954637c8e148d1d3643a69e31f3c7f1c2",
+      "size": 3328276,
+      "added": "2026-12-12",
+      "orbital": 48,
+      "satellite": "Astra 4.8E",
+      "logoCount": 235,
+      "serviceCount": 351,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_3_0e",
+      "category": "picon",
+      "title": "Picon 3.0°E Eutelsat 3E",
+      "description": "Eutelsat 3E uydusundaki kanalların logoları (25 logo, 53 servis).",
+      "file": "unisat-picon-3.0E.zip",
+      "url": "picons/unisat-picon-3.0E.zip",
+      "thumb": "picons/unisat-picon-3.0E-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-3.0E-preview-1.jpg",
+        "picons/unisat-picon-3.0E-preview-2.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "ad671f4e53d59a1421521d6e9b3982fe5fc00467425ff97b8cfa503e29eb7688",
+      "size": 361422,
+      "added": "2026-12-12",
+      "orbital": 30,
+      "satellite": "Eutelsat 3E",
+      "logoCount": 25,
+      "serviceCount": 53,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_1_9e",
+      "category": "picon",
+      "title": "Picon 1.9°E BulgariaSat 1.9E",
+      "description": "BulgariaSat 1.9E uydusundaki kanalların logoları (220 logo, 252 servis).",
+      "file": "unisat-picon-1.9E.zip",
+      "url": "picons/unisat-picon-1.9E.zip",
+      "thumb": "picons/unisat-picon-1.9E-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-1.9E-preview-1.jpg",
+        "picons/unisat-picon-1.9E-preview-2.jpg",
+        "picons/unisat-picon-1.9E-preview-3.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "571d0562983aa806e88df36bd3df875ce04ab436d779e2c2d236cc0c097c56a5",
+      "size": 3250438,
+      "added": "2026-12-12",
+      "orbital": 19,
+      "satellite": "BulgariaSat 1.9E",
+      "logoCount": 220,
+      "serviceCount": 252,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_0_8w",
+      "category": "picon",
+      "title": "Picon 0.8°W Thor 0.8W",
+      "description": "Thor 0.8W uydusundaki kanalların logoları (650 logo, 1636 servis).",
+      "file": "unisat-picon-0.8W.zip",
+      "url": "picons/unisat-picon-0.8W.zip",
+      "thumb": "picons/unisat-picon-0.8W-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-0.8W-preview-1.jpg",
+        "picons/unisat-picon-0.8W-preview-2.jpg",
+        "picons/unisat-picon-0.8W-preview-3.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "40c800131d31cee1e58f7b6e7dd985f8e2c48d5a3186962c8e76b1932dd92739",
+      "size": 8754746,
+      "added": "2026-12-12",
+      "orbital": -8,
+      "satellite": "Thor 0.8W",
+      "logoCount": 650,
+      "serviceCount": 1636,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_4_0w",
+      "category": "picon",
+      "title": "Picon 4.0°W Dror 4W",
+      "description": "Dror 4W uydusundaki kanalların logoları (9 logo, 9 servis).",
+      "file": "unisat-picon-4.0W.zip",
+      "url": "picons/unisat-picon-4.0W.zip",
+      "thumb": "picons/unisat-picon-4.0W-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-4.0W-preview-1.jpg"
+      ],
+      "previewTitles": [
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "e34180e80f26584b19df0b59ca6964cf595e7089d252fa5c5faf50abaffe8983",
+      "size": 77739,
+      "added": "2026-12-12",
+      "orbital": -40,
+      "satellite": "Dror 4W",
+      "logoCount": 9,
+      "serviceCount": 9,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_5_0w",
+      "category": "picon",
+      "title": "Picon 5.0°W Eutelsat 5W",
+      "description": "Eutelsat 5W uydusundaki kanalların logoları (303 logo, 686 servis).",
+      "file": "unisat-picon-5.0W.zip",
+      "url": "picons/unisat-picon-5.0W.zip",
+      "thumb": "picons/unisat-picon-5.0W-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-5.0W-preview-1.jpg",
+        "picons/unisat-picon-5.0W-preview-2.jpg",
+        "picons/unisat-picon-5.0W-preview-3.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "7212a82f4b7be08094e08ce8bff89ec8cf14f1c3f27a338abaa3b4b7a74ff5c9",
+      "size": 4278584,
+      "added": "2026-12-12",
+      "orbital": -50,
+      "satellite": "Eutelsat 5W",
+      "logoCount": 303,
+      "serviceCount": 686,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_14_0w",
+      "category": "picon",
+      "title": "Picon 14.0°W Express AM8 14W",
+      "description": "Express AM8 14W uydusundaki kanalların logoları (9 logo, 14 servis).",
+      "file": "unisat-picon-14.0W.zip",
+      "url": "picons/unisat-picon-14.0W.zip",
+      "thumb": "picons/unisat-picon-14.0W-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-14.0W-preview-1.jpg"
+      ],
+      "previewTitles": [
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "8f85e62707a3b74187312cabd4f951de4c1abc753bf167bd08f398320e0c9803",
+      "size": 135462,
+      "added": "2026-12-12",
+      "orbital": -140,
+      "satellite": "Express AM8 14W",
+      "logoCount": 9,
+      "serviceCount": 14,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_15_0w",
+      "category": "picon",
+      "title": "Picon 15.0°W Telstar 12 15W",
+      "description": "Telstar 12 15W uydusundaki kanalların logoları (63 logo, 78 servis).",
+      "file": "unisat-picon-15.0W.zip",
+      "url": "picons/unisat-picon-15.0W.zip",
+      "thumb": "picons/unisat-picon-15.0W-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-15.0W-preview-1.jpg",
+        "picons/unisat-picon-15.0W-preview-2.jpg",
+        "picons/unisat-picon-15.0W-preview-3.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "4742aabc121834b439cfd3af02693cb3df0ff98244999a7633061e5e48246a77",
+      "size": 849552,
+      "added": "2026-12-12",
+      "orbital": -150,
+      "satellite": "Telstar 12 15W",
+      "logoCount": 63,
+      "serviceCount": 78,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_22_0w",
+      "category": "picon",
+      "title": "Picon 22.0°W SES 4 22W",
+      "description": "SES 4 22W uydusundaki kanalların logoları (64 logo, 67 servis).",
+      "file": "unisat-picon-22.0W.zip",
+      "url": "picons/unisat-picon-22.0W.zip",
+      "thumb": "picons/unisat-picon-22.0W-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-22.0W-preview-1.jpg"
+      ],
+      "previewTitles": [
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "d0ec86c7be87515b837ed38e9ff3ef50c755a2f4e784a11e658bc78807e7b3f9",
+      "size": 1494869,
+      "added": "2026-12-12",
+      "orbital": -220,
+      "satellite": "SES 4 22W",
+      "logoCount": 64,
+      "serviceCount": 67,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_24_5w",
+      "category": "picon",
+      "title": "Picon 24.5°W Alcomsat 1 24.5W",
+      "description": "Alcomsat 1 24.5W uydusundaki kanalların logoları (68 logo, 74 servis).",
+      "file": "unisat-picon-24.5W.zip",
+      "url": "picons/unisat-picon-24.5W.zip",
+      "thumb": "picons/unisat-picon-24.5W-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-24.5W-preview-1.jpg"
+      ],
+      "previewTitles": [
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "88c86a42a0dd44d33cd219c973cd721161699a8eea408dcce475d232e9286a13",
+      "size": 1549695,
+      "added": "2026-12-12",
+      "orbital": -245,
+      "satellite": "Alcomsat 1 24.5W",
+      "logoCount": 68,
+      "serviceCount": 74,
+      "packageVersion": 20261212
+    },
+    {
+      "id": "picon_30_0w",
+      "category": "picon",
+      "title": "Picon 30.0°W Hispasat 30W",
+      "description": "Hispasat 30W uydusundaki kanalların logoları (221 logo, 565 servis).",
+      "file": "unisat-picon-30.0W.zip",
+      "url": "picons/unisat-picon-30.0W.zip",
+      "thumb": "picons/unisat-picon-30.0W-preview.jpg",
+      "previews": [
+        "picons/unisat-picon-30.0W-preview-1.jpg",
+        "picons/unisat-picon-30.0W-preview-2.jpg",
+        "picons/unisat-picon-30.0W-preview-3.jpg"
+      ],
+      "previewTitles": [
+        "Logolar",
+        "Logolar",
+        "Logolar"
+      ],
+      "type": "application/zip",
+      "sha256": "6c492aa66ff59991db1d3d6d6c418204d3f1f074368340cb4e0e6bfbf0760641",
+      "size": 3014665,
+      "added": "2026-12-12",
+      "orbital": -300,
+      "satellite": "Hispasat 30W",
+      "logoCount": 221,
+      "serviceCount": 565,
+      "packageVersion": 20261212
     }
   ],
   "piconCategory": {
