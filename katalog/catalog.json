@@ -325,6 +325,281 @@
       ]
     },
     {
+      "id": "tema_mor_kapsul",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Mor Kapsül",
+      "file": "tema_mor_kapsul.utheme",
+      "url": "media/tema_mor_kapsul.utheme",
+      "type": "application/zip",
+      "size": 471,
+      "sha256": "ec1320226fb19a6434085be2c636b8349788cc754374057c733ecd6e7ccf9c71",
+      "thumb": "thumbs/tema_mor_kapsul-gercek.jpg",
+      "themeKey": "mor_kapsul",
+      "themeName": "Mor Kapsül",
+      "previews": [
+        "thumbs/tema_mor_kapsul-1.jpg",
+        "thumbs/tema_mor_kapsul-2.jpg",
+        "thumbs/tema_mor_kapsul-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Mor zeminde mercan rengi seçim, yuvarlak köşeler ve halkalı bilgi paneli. Halkalı bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
+    },
+    {
+      "id": "tema_hifi_lcd",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Hi-Fi LCD",
+      "file": "tema_hifi_lcd.utheme",
+      "url": "media/tema_hifi_lcd.utheme",
+      "type": "application/zip",
+      "size": 471,
+      "sha256": "b341030c92731977595f705886fd3d02d64520709e3abd312e59b12ae9ed4d32",
+      "thumb": "thumbs/tema_hifi_lcd-gercek.jpg",
+      "themeKey": "hifi_lcd",
+      "themeName": "Hi-Fi LCD",
+      "previews": [
+        "thumbs/tema_hifi_lcd-1.jpg",
+        "thumbs/tema_hifi_lcd-2.jpg",
+        "thumbs/tema_hifi_lcd-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Müzik seti ön yüzü gibi gri metal zemin, yeşil LCD ekranlı bilgi paneli. LCD bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
+    },
+    {
+      "id": "tema_neon_80",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Neon 80’ler",
+      "file": "tema_neon_80.utheme",
+      "url": "media/tema_neon_80.utheme",
+      "type": "application/zip",
+      "size": 466,
+      "sha256": "89cc9bee5c1fb7768c36dbb0ed60fc36d95c1564772f7c48e5b6213d2c062f49",
+      "thumb": "thumbs/tema_neon_80-gercek.jpg",
+      "themeKey": "neon_80",
+      "themeName": "Neon 80’ler",
+      "previews": [
+        "thumbs/tema_neon_80-1.jpg",
+        "thumbs/tema_neon_80-2.jpg",
+        "thumbs/tema_neon_80-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Mor zeminde pembe ve turkuaz neon çizgiler, dijital saatli bilgi paneli. Neon bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
+    },
+    {
+      "id": "tema_simdi_sonra",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Şimdi / Sonra",
+      "file": "tema_simdi_sonra.utheme",
+      "url": "media/tema_simdi_sonra.utheme",
+      "type": "application/zip",
+      "size": 434,
+      "sha256": "6a6f1c98b05d61263e18db8945a26bf172573c3bd5690f1efb96d3f49cb18233",
+      "thumb": "thumbs/tema_simdi_sonra-gercek.jpg",
+      "themeKey": "simdi_sonra",
+      "themeName": "Şimdi / Sonra",
+      "previews": [
+        "thumbs/tema_simdi_sonra-1.jpg",
+        "thumbs/tema_simdi_sonra-2.jpg",
+        "thumbs/tema_simdi_sonra-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Siyah zeminde yeşil seçim; bilgi panelinde şimdiki ve sonraki program yan yana. Bu bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
+    },
+    {
+      "id": "tema_elmas",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Elmas",
+      "file": "tema_elmas.utheme",
+      "url": "media/tema_elmas.utheme",
+      "type": "application/zip",
+      "size": 454,
+      "sha256": "6348263c97aba0b0142f897070455253505d17a33405904daee9693a34c70377",
+      "thumb": "thumbs/tema_elmas-gercek.jpg",
+      "themeKey": "elmas",
+      "themeName": "Elmas",
+      "previews": [
+        "thumbs/tema_elmas-1.jpg",
+        "thumbs/tema_elmas-2.jpg",
+        "thumbs/tema_elmas-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Elmas biçimli logo alanı, pembe şerit ve ibreli saat. Elmas bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
+    },
+    {
+      "id": "tema_ustten_panel",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Üstten Panel",
+      "file": "tema_ustten_panel.utheme",
+      "url": "media/tema_ustten_panel.utheme",
+      "type": "application/zip",
+      "size": 466,
+      "sha256": "005722ae7820b20de42f5dc9c2195592c5256b6bdc34810fc27fae4b95985ebb",
+      "thumb": "thumbs/tema_ustten_panel-gercek.jpg",
+      "themeKey": "ustten_panel",
+      "themeName": "Üstten Panel",
+      "previews": [
+        "thumbs/tema_ustten_panel-1.jpg",
+        "thumbs/tema_ustten_panel-2.jpg",
+        "thumbs/tema_ustten_panel-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Mavi seçimli koyu tema; bilgi paneli ekranın üstünden açılır. Üstten açılan panel uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
+    },
+    {
+      "id": "tema_teletekst",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Teletekst",
+      "file": "tema_teletekst.utheme",
+      "url": "media/tema_teletekst.utheme",
+      "type": "application/zip",
+      "size": 401,
+      "sha256": "e2e86894aec27b3d5a1a176c1c3900663ead4aef3576bcf6271adaa71f106497",
+      "thumb": "thumbs/tema_teletekst-gercek.jpg",
+      "themeKey": "teletekst",
+      "themeName": "Teletekst",
+      "previews": [
+        "thumbs/tema_teletekst-1.jpg",
+        "thumbs/tema_teletekst-2.jpg",
+        "thumbs/tema_teletekst-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Siyah zeminde mavi, sarı, yeşil ve turkuaz: eski teletekst sayfalarının renkleri."
+    },
+    {
+      "id": "tema_beyaz_sade",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Beyaz Sade",
+      "file": "tema_beyaz_sade.utheme",
+      "url": "media/tema_beyaz_sade.utheme",
+      "type": "application/zip",
+      "size": 535,
+      "sha256": "bfb54462e88bea6990d2f71a2d286eea0f4ee4a2006b3c26fd44540f06f5d638",
+      "thumb": "thumbs/tema_beyaz_sade-gercek.jpg",
+      "themeKey": "beyaz_sade",
+      "themeName": "Beyaz Sade",
+      "previews": [
+        "thumbs/tema_beyaz_sade-1.jpg",
+        "thumbs/tema_beyaz_sade-2.jpg",
+        "thumbs/tema_beyaz_sade-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Koyu gri menü ve liste, beyaz bilgi paneli. Eski uygulama sürümünde beyaz kanal logoları bilgi panelinde seçilmez; yeni sürüm önerilir."
+    },
+    {
+      "id": "tema_yuksek_kontrast",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Yüksek Kontrast",
+      "file": "tema_yuksek_kontrast.utheme",
+      "url": "media/tema_yuksek_kontrast.utheme",
+      "type": "application/zip",
+      "size": 427,
+      "sha256": "1c856287f0bda220e2d6faa984d62185ee30625bd146465ce050d2047f287c06",
+      "thumb": "thumbs/tema_yuksek_kontrast-gercek.jpg",
+      "themeKey": "yuksek_kontrast",
+      "themeName": "Yüksek Kontrast",
+      "previews": [
+        "thumbs/tema_yuksek_kontrast-1.jpg",
+        "thumbs/tema_yuksek_kontrast-2.jpg",
+        "thumbs/tema_yuksek_kontrast-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Siyah zeminde sarı seçim ve beyaz yazı; uzaktan kolay okunur."
+    },
+    {
+      "id": "tema_siyah_altin_kule",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Siyah Altın Kule",
+      "file": "tema_siyah_altin_kule.utheme",
+      "url": "media/tema_siyah_altin_kule.utheme",
+      "type": "application/zip",
+      "size": 472,
+      "sha256": "a024c2a55e00002d546ee349ede47e0e2a3e8785cd3ed442c16479c544daeaf4",
+      "thumb": "thumbs/tema_siyah_altin_kule-gercek.jpg",
+      "themeKey": "siyah_altin_kule",
+      "themeName": "Siyah Altın Kule",
+      "previews": [
+        "thumbs/tema_siyah_altin_kule-1.jpg",
+        "thumbs/tema_siyah_altin_kule-2.jpg",
+        "thumbs/tema_siyah_altin_kule-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Siyah ve altın renkler, solda kavisli kanal listesi, yüksek logo alanlı bilgi paneli. Bu görünüm için yeni uygulama sürümü gerekir; eski sürümde standart panel çıkar."
+    },
+    {
+      "id": "tema_toprak_kartlar",
+      "added": "2026-12-18",
+      "category": "theme",
+      "title": "Toprak Kartlar",
+      "file": "tema_toprak_kartlar.utheme",
+      "url": "media/tema_toprak_kartlar.utheme",
+      "type": "application/zip",
+      "size": 443,
+      "sha256": "2e8c1d8056bfa2ab0fc6dc725fad10b8628f331c85b7c421c10e3a909c1b4e4f",
+      "thumb": "thumbs/tema_toprak_kartlar-gercek.jpg",
+      "themeKey": "toprak_kartlar",
+      "themeName": "Toprak Kartlar",
+      "previews": [
+        "thumbs/tema_toprak_kartlar-1.jpg",
+        "thumbs/tema_toprak_kartlar-2.jpg",
+        "thumbs/tema_toprak_kartlar-3.jpg"
+      ],
+      "previewTitles": [
+        "Menü",
+        "Kanal listesi",
+        "Bilgi çubuğu"
+      ],
+      "description": "Kahverengi ve kiremit tonları, kartlara bölünmüş bilgi paneli. Kartlı bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
+    },
+    {
       "id": "tema_mac_yayini",
       "added": "2026-12-18",
       "category": "theme",
