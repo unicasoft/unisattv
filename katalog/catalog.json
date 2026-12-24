@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-24",
   "categories": [
     {
       "id": "theme",
@@ -1592,7 +1592,7 @@
       "id": "picon_46_0e",
       "category": "picon",
       "title": "Picon 46.0°E Azerspace 46E",
-      "description": "Azerspace 46E uydusundaki kanalların logoları (39 logo, 44 servis).",
+      "description": "Azerspace 46E uydusundaki kanalların logoları (79 logo, 91 servis).",
       "file": "unisat-picon-46.0E.zip",
       "url": "picons/unisat-picon-46.0E.zip",
       "thumb": "picons/unisat-picon-46.0E-preview.jpg",
@@ -1607,14 +1607,14 @@
         "Logolar"
       ],
       "type": "application/zip",
-      "sha256": "15b9647eb4c3ef94c20848a25c4738e02c453c6ce14efcbecdf853fd39ece1f0",
-      "size": 477480,
-      "added": "2026-12-14",
+      "sha256": "96f3adc05d9a61468785a703c1584b4c8182f89c49e505dc48724e87a130f847",
+      "size": 1107854,
+      "added": "2026-12-24",
       "orbital": 460,
       "satellite": "Azerspace 46E",
-      "logoCount": 39,
-      "serviceCount": 44,
-      "packageVersion": 20261214
+      "logoCount": 79,
+      "serviceCount": 91,
+      "packageVersion": 20261224
     },
     {
       "id": "picon_45_0e",
