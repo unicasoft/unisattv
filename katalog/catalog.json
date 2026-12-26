@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "categories": [
     {
       "id": "theme",
@@ -1040,6 +1040,1056 @@
         "Kanal listesi",
         "Bilgi çubuğu",
         "Logo"
+      ]
+    },
+    {
+      "id": "tema_ahsap_radyo",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Ahşap Radyo",
+      "description": "Ceviz kaplama eski radyo; frekans kadranı ve ibreli göstergeler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_ahsap_radyo.utheme",
+      "url": "media/tema_ahsap_radyo.utheme",
+      "type": "application/zip",
+      "size": 242157,
+      "sha256": "91a373d983f82b97b7e899a99578acdab639ba15c0f07fc4e82aff152b131608",
+      "thumb": "thumbs/tema_ahsap_radyo-gercek.jpg",
+      "themeKey": "ahsap_radyo",
+      "themeName": "Ahşap Radyo",
+      "previews": [
+        "thumbs/tema_ahsap_radyo-1.jpg",
+        "thumbs/tema_ahsap_radyo-2.jpg",
+        "thumbs/tema_ahsap_radyo-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_cift_hoparlor",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Çift Hoparlör",
+      "description": "İki hoparlörlü ceviz radyo; frekans kadranı ortada. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_cift_hoparlor.utheme",
+      "url": "media/tema_cift_hoparlor.utheme",
+      "type": "application/zip",
+      "size": 242164,
+      "sha256": "38a185f553e382f677402635f08d9d73b048f6e16884b9e36f107146e5f925d8",
+      "thumb": "thumbs/tema_cift_hoparlor-gercek.jpg",
+      "themeKey": "cift_hoparlor",
+      "themeName": "Çift Hoparlör",
+      "previews": [
+        "thumbs/tema_cift_hoparlor-1.jpg",
+        "thumbs/tema_cift_hoparlor-2.jpg",
+        "thumbs/tema_cift_hoparlor-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_ucak_panosu",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Uçak Panosu",
+      "description": "Kanatlı havaalanı tabelası biçiminde bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_ucak_panosu.utheme",
+      "url": "media/tema_ucak_panosu.utheme",
+      "type": "application/zip",
+      "size": 461,
+      "sha256": "0bbb0c67438d5bcb4dea59becbd85d5b4cf71a531ae8d4d0cdaae80df72e6f51",
+      "thumb": "thumbs/tema_ucak_panosu-gercek.jpg",
+      "themeKey": "ucak_panosu",
+      "themeName": "Uçak Panosu",
+      "previews": [
+        "thumbs/tema_ucak_panosu-1.jpg",
+        "thumbs/tema_ucak_panosu-2.jpg",
+        "thumbs/tema_ucak_panosu-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_kokpit",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Kokpit",
+      "description": "Uçak gösterge paneli; ibreli seviye ve kalite göstergeleri, listede uçan uçak. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_kokpit.utheme",
+      "url": "media/tema_kokpit.utheme",
+      "type": "application/zip",
+      "size": 1841899,
+      "sha256": "1947240fe0d5d2702551d7bf330ed309543d6b760ab06e29b569a4c6390d89a2",
+      "thumb": "thumbs/tema_kokpit-gercek.jpg",
+      "themeKey": "kokpit",
+      "themeName": "Kokpit",
+      "previews": [
+        "thumbs/tema_kokpit-1.jpg",
+        "thumbs/tema_kokpit-2.jpg",
+        "thumbs/tema_kokpit-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_cini",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Çini",
+      "description": "Lacivert ve turkuaz çini desenli bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_cini.utheme",
+      "url": "media/tema_cini.utheme",
+      "type": "application/zip",
+      "size": 958761,
+      "sha256": "f482666ddf3a41a712f0cd9066671c89f0013e32c2991eb24d02a64792976fa9",
+      "thumb": "thumbs/tema_cini-gercek.jpg",
+      "themeKey": "cini",
+      "themeName": "Çini",
+      "previews": [
+        "thumbs/tema_cini-1.jpg",
+        "thumbs/tema_cini-2.jpg",
+        "thumbs/tema_cini-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_spor_gosterge",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Spor Gösterge",
+      "description": "Karbon dokulu spor araba göstergesi; kilometre sayaçlı kanal numarası. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_spor_gosterge.utheme",
+      "url": "media/tema_spor_gosterge.utheme",
+      "type": "application/zip",
+      "size": 892595,
+      "sha256": "8da29475880c8469c9cc530f4f13dbdda88e6c5089f9a76dbfb749bbf9171bb6",
+      "thumb": "thumbs/tema_spor_gosterge-gercek.jpg",
+      "themeKey": "spor_gosterge",
+      "themeName": "Spor Gösterge",
+      "previews": [
+        "thumbs/tema_spor_gosterge-1.jpg",
+        "thumbs/tema_spor_gosterge-2.jpg",
+        "thumbs/tema_spor_gosterge-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_yaris_araci",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Yarış Aracı",
+      "description": "Bilgi paneli kırmızı bir yarış arabası; tekerlekleri gösterge. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_yaris_araci.utheme",
+      "url": "media/tema_yaris_araci.utheme",
+      "type": "application/zip",
+      "size": 765955,
+      "sha256": "a0a2a8a6010bf913eeb44d1ff1041b855264acb83d211c8bb1719ed2128e8d0a",
+      "thumb": "thumbs/tema_yaris_araci-gercek.jpg",
+      "themeKey": "yaris_araci",
+      "themeName": "Yarış Aracı",
+      "previews": [
+        "thumbs/tema_yaris_araci-1.jpg",
+        "thumbs/tema_yaris_araci-2.jpg",
+        "thumbs/tema_yaris_araci-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_kirmizi_yaris",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Kırmızı Yarış",
+      "description": "Karbon dokulu yarış pisti; araba program ilerledikçe damalı bayrağa gider. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_kirmizi_yaris.utheme",
+      "url": "media/tema_kirmizi_yaris.utheme",
+      "type": "application/zip",
+      "size": 822864,
+      "sha256": "f66bae435b87458906d6d7e9078bc8661b2aaeb1b9b13695fcfd245309420062",
+      "thumb": "thumbs/tema_kirmizi_yaris-gercek.jpg",
+      "themeKey": "kirmizi_yaris",
+      "themeName": "Kırmızı Yarış",
+      "previews": [
+        "thumbs/tema_kirmizi_yaris-1.jpg",
+        "thumbs/tema_kirmizi_yaris-2.jpg",
+        "thumbs/tema_kirmizi_yaris-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_pc_teknik",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "PC Teknik Elektronik",
+      "description": "PC Teknik Elektronik logolu mor tema, şimşekli bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_pc_teknik.utheme",
+      "url": "media/tema_pc_teknik.utheme",
+      "type": "application/zip",
+      "size": 396177,
+      "sha256": "6945658b4984d05d04b37b38e4692bb2a88284f82ce42473657e7f6b449effce",
+      "thumb": "thumbs/tema_pc_teknik-gercek.jpg",
+      "themeKey": "pc_teknik",
+      "themeName": "PC Teknik Elektronik",
+      "previews": [
+        "thumbs/tema_pc_teknik-1.jpg",
+        "thumbs/tema_pc_teknik-2.jpg",
+        "thumbs/tema_pc_teknik-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_pc_teknik_devre",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "PC Teknik Devre",
+      "description": "PC Teknik Elektronik logolu turkuaz tema, devre desenli bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_pc_teknik_devre.utheme",
+      "url": "media/tema_pc_teknik_devre.utheme",
+      "type": "application/zip",
+      "size": 599871,
+      "sha256": "9fb55f434354e7d82f2006c7b6168d04be388a558fc3acc8771e7ea320b44210",
+      "thumb": "thumbs/tema_pc_teknik_devre-gercek.jpg",
+      "themeKey": "pc_teknik_devre",
+      "themeName": "PC Teknik Devre",
+      "previews": [
+        "thumbs/tema_pc_teknik_devre-1.jpg",
+        "thumbs/tema_pc_teknik_devre-2.jpg",
+        "thumbs/tema_pc_teknik_devre-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_winter_forest_glass",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Kış ormanı",
+      "description": "Karla kaplı kütük biçiminde bilgi paneli, buz mavisi renkler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_winter_forest_glass.utheme",
+      "url": "media/tema_winter_forest_glass.utheme",
+      "type": "application/zip",
+      "size": 838890,
+      "sha256": "5d09cd8f4e258497c12a7d7c46091852207592b3693136dd328d19a77ba0bbd5",
+      "thumb": "thumbs/tema_winter_forest_glass-gercek.jpg",
+      "themeKey": "winter_forest_glass",
+      "themeName": "Kış ormanı",
+      "previews": [
+        "thumbs/tema_winter_forest_glass-1.jpg",
+        "thumbs/tema_winter_forest_glass-2.jpg",
+        "thumbs/tema_winter_forest_glass-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_autumn_forest_glass",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Sonbahar",
+      "description": "Sonbahar yapraklı kütük bilgi paneli, turuncu ve kahverengi renkler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_autumn_forest_glass.utheme",
+      "url": "media/tema_autumn_forest_glass.utheme",
+      "type": "application/zip",
+      "size": 1397375,
+      "sha256": "fcac36a1d7a214c6439e9c7b31af93106efdc7f21b00c288778d75f6deac5afc",
+      "thumb": "thumbs/tema_autumn_forest_glass-gercek.jpg",
+      "themeKey": "autumn_forest_glass",
+      "themeName": "Sonbahar",
+      "previews": [
+        "thumbs/tema_autumn_forest_glass-1.jpg",
+        "thumbs/tema_autumn_forest_glass-2.jpg",
+        "thumbs/tema_autumn_forest_glass-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_german_sedan",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Alman sedan",
+      "description": "Deri kaplı otomobil gösterge paneli, mavi ve turuncu renkler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_german_sedan.utheme",
+      "url": "media/tema_german_sedan.utheme",
+      "type": "application/zip",
+      "size": 1376022,
+      "sha256": "248d36b0581527e13702fcdd6ea588246d8e2bc7f5a6cda6608bf8e279eed862",
+      "thumb": "thumbs/tema_german_sedan-gercek.jpg",
+      "themeKey": "german_sedan",
+      "themeName": "Alman sedan",
+      "previews": [
+        "thumbs/tema_german_sedan-1.jpg",
+        "thumbs/tema_german_sedan-2.jpg",
+        "thumbs/tema_german_sedan-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_kids_world",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Çocuk Dünyası",
+      "description": "Çocuklar için oyuncak tren ve çalar saatli bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_kids_world.utheme",
+      "url": "media/tema_kids_world.utheme",
+      "type": "application/zip",
+      "size": 906530,
+      "sha256": "a9c7d9efc9cdbceff6861c698310c6c1adb266e19bbdb5e89bc991ea0a43f97d",
+      "thumb": "thumbs/tema_kids_world-gercek.jpg",
+      "themeKey": "kids_world",
+      "themeName": "Çocuk Dünyası",
+      "previews": [
+        "thumbs/tema_kids_world-1.jpg",
+        "thumbs/tema_kids_world-2.jpg",
+        "thumbs/tema_kids_world-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_pink_world_glass",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Pembe Dünya",
+      "description": "Pembe şato ve çalar saatli bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_pink_world_glass.utheme",
+      "url": "media/tema_pink_world_glass.utheme",
+      "type": "application/zip",
+      "size": 959465,
+      "sha256": "c1e548b2747e8d20db703549bf60d0c0ef3ca687ba1fd86b67416ce26c8d5ff8",
+      "thumb": "thumbs/tema_pink_world_glass-gercek.jpg",
+      "themeKey": "pink_world_glass",
+      "themeName": "Pembe Dünya",
+      "previews": [
+        "thumbs/tema_pink_world_glass-1.jpg",
+        "thumbs/tema_pink_world_glass-2.jpg",
+        "thumbs/tema_pink_world_glass-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_pink_dream_glass",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Pembe Rüya",
+      "description": "Pembe kapitone ve kurdeleli bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_pink_dream_glass.utheme",
+      "url": "media/tema_pink_dream_glass.utheme",
+      "type": "application/zip",
+      "size": 800289,
+      "sha256": "9ad7ec4d1fda7d493eac174c66a4180008d644685c4a512c70f8fc3e65cb4815",
+      "thumb": "thumbs/tema_pink_dream_glass-gercek.jpg",
+      "themeKey": "pink_dream_glass",
+      "themeName": "Pembe Rüya",
+      "previews": [
+        "thumbs/tema_pink_dream_glass-1.jpg",
+        "thumbs/tema_pink_dream_glass-2.jpg",
+        "thumbs/tema_pink_dream_glass-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_magic_library",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Büyü Kütüphanesi",
+      "description": "Mor ve altın renkli büyülü kütüphane. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_magic_library.utheme",
+      "url": "media/tema_magic_library.utheme",
+      "type": "application/zip",
+      "size": 1608445,
+      "sha256": "739420e5b31736aea47f5c10b8e38045fd7085c07d95a9951b6b38d97f2ab84a",
+      "thumb": "thumbs/tema_magic_library-gercek.jpg",
+      "themeKey": "magic_library",
+      "themeName": "Büyü Kütüphanesi",
+      "previews": [
+        "thumbs/tema_magic_library-1.jpg",
+        "thumbs/tema_magic_library-2.jpg",
+        "thumbs/tema_magic_library-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_space_adventure",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Uzay Macerası",
+      "description": "Roket biçiminde bilgi paneli, turuncu ve lacivert renkler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_space_adventure.utheme",
+      "url": "media/tema_space_adventure.utheme",
+      "type": "application/zip",
+      "size": 842182,
+      "sha256": "efcccf7286070a69d0719a931cb9fec9b4134464639807858e5c48ace4d79e06",
+      "thumb": "thumbs/tema_space_adventure-gercek.jpg",
+      "themeKey": "space_adventure",
+      "themeName": "Uzay Macerası",
+      "previews": [
+        "thumbs/tema_space_adventure-1.jpg",
+        "thumbs/tema_space_adventure-2.jpg",
+        "thumbs/tema_space_adventure-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_undersea_adventure",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Deniz Altı Macerası",
+      "description": "Denizaltı biçiminde bilgi paneli, turkuaz ve sarı renkler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_undersea_adventure.utheme",
+      "url": "media/tema_undersea_adventure.utheme",
+      "type": "application/zip",
+      "size": 883133,
+      "sha256": "aa42f92b628d61b00c1294d546e4aaf1417d5a57bfe3ffab4015644fdd715744",
+      "thumb": "thumbs/tema_undersea_adventure-gercek.jpg",
+      "themeKey": "undersea_adventure",
+      "themeName": "Deniz Altı Macerası",
+      "previews": [
+        "thumbs/tema_undersea_adventure-1.jpg",
+        "thumbs/tema_undersea_adventure-2.jpg",
+        "thumbs/tema_undersea_adventure-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_professional",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Profesyonel",
+      "description": "Metal yüzeyli, ibreli göstergeli ayrıntılı panel; frekans, PID ve SNR bilgisi. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_professional.utheme",
+      "url": "media/tema_professional.utheme",
+      "type": "application/zip",
+      "size": 1203829,
+      "sha256": "5e23caef77529669f66e2869f76a83fd03aa8dd6a94a5006bd6933fb412198dd",
+      "thumb": "thumbs/tema_professional-gercek.jpg",
+      "themeKey": "professional",
+      "themeName": "Profesyonel",
+      "previews": [
+        "thumbs/tema_professional-1.jpg",
+        "thumbs/tema_professional-2.jpg",
+        "thumbs/tema_professional-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_space_voyage",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Satürn Yolculuğu",
+      "description": "Lacivert uzay teması; ibreli göstergeler ve ilerleyen uzay mekiği. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_space_voyage.utheme",
+      "url": "media/tema_space_voyage.utheme",
+      "type": "application/zip",
+      "size": 613052,
+      "sha256": "8c23ac5ac037f2c3fe19b21585a986edfbb5448d5f8429e43e10ccc240f67817",
+      "thumb": "thumbs/tema_space_voyage-gercek.jpg",
+      "themeKey": "space_voyage",
+      "themeName": "Satürn Yolculuğu",
+      "previews": [
+        "thumbs/tema_space_voyage-1.jpg",
+        "thumbs/tema_space_voyage-2.jpg",
+        "thumbs/tema_space_voyage-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_mars_voyage",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Mars Yolculuğu",
+      "description": "Mars kızılı uzay teması; ibreli göstergeler ve ilerleyen uzay mekiği. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_mars_voyage.utheme",
+      "url": "media/tema_mars_voyage.utheme",
+      "type": "application/zip",
+      "size": 604985,
+      "sha256": "200ce6deac108ac369da9943dfbd78f7eec09debe41f9be3c9d40622baffdff6",
+      "thumb": "thumbs/tema_mars_voyage-gercek.jpg",
+      "themeKey": "mars_voyage",
+      "themeName": "Mars Yolculuğu",
+      "previews": [
+        "thumbs/tema_mars_voyage-1.jpg",
+        "thumbs/tema_mars_voyage-2.jpg",
+        "thumbs/tema_mars_voyage-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_moon_voyage",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Ay Yolculuğu",
+      "description": "Ay grisi uzay teması; ibreli göstergeler ve ilerleyen uzay mekiği. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_moon_voyage.utheme",
+      "url": "media/tema_moon_voyage.utheme",
+      "type": "application/zip",
+      "size": 617781,
+      "sha256": "b854682556eb667c39d1a295dff81846876ea155c243491eb0de2c43a5d46fe5",
+      "thumb": "thumbs/tema_moon_voyage-gercek.jpg",
+      "themeKey": "moon_voyage",
+      "themeName": "Ay Yolculuğu",
+      "previews": [
+        "thumbs/tema_moon_voyage-1.jpg",
+        "thumbs/tema_moon_voyage-2.jpg",
+        "thumbs/tema_moon_voyage-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_kemer",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Satürn Kemer",
+      "description": "Ekranın altında kemer biçiminde lacivert bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_kemer.utheme",
+      "url": "media/tema_shape_kemer.utheme",
+      "type": "application/zip",
+      "size": 1357431,
+      "sha256": "242a6c10ec46c5a5c660108d58d6388f3ad35bdd4da6feee608b62917154a0cc",
+      "thumb": "thumbs/tema_shape_kemer-gercek.jpg",
+      "themeKey": "shape_kemer",
+      "themeName": "Satürn Kemer",
+      "previews": [
+        "thumbs/tema_shape_kemer-1.jpg",
+        "thumbs/tema_shape_kemer-2.jpg",
+        "thumbs/tema_shape_kemer-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_sutun",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Mars Sütun",
+      "description": "Ekranın solunda dikey sütun biçiminde bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_sutun.utheme",
+      "url": "media/tema_shape_sutun.utheme",
+      "type": "application/zip",
+      "size": 1224025,
+      "sha256": "ba25cf33a9ec939ad14fa513c433623997dcab026745f602d1a3556381198ea2",
+      "thumb": "thumbs/tema_shape_sutun-gercek.jpg",
+      "themeKey": "shape_sutun",
+      "themeName": "Mars Sütun",
+      "previews": [
+        "thumbs/tema_shape_sutun-1.jpg",
+        "thumbs/tema_shape_sutun-2.jpg",
+        "thumbs/tema_shape_sutun-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_halka",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Ay Halka",
+      "description": "Metal halkalı yuvarlak saat ve ince bilgi şeridi. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_halka.utheme",
+      "url": "media/tema_shape_halka.utheme",
+      "type": "application/zip",
+      "size": 1596227,
+      "sha256": "b940a0a27740f3749fc10a8e18e7fb30bba766dc61cf58ffd1e0dd1601f5eed1",
+      "thumb": "thumbs/tema_shape_halka-gercek.jpg",
+      "themeKey": "shape_halka",
+      "themeName": "Ay Halka",
+      "previews": [
+        "thumbs/tema_shape_halka-1.jpg",
+        "thumbs/tema_shape_halka-2.jpg",
+        "thumbs/tema_shape_halka-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_petek",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Teknik Petek",
+      "description": "Turkuaz altıgenlerden oluşan bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_petek.utheme",
+      "url": "media/tema_shape_petek.utheme",
+      "type": "application/zip",
+      "size": 1512012,
+      "sha256": "568a4e409955234864bfcd9819294259f6e16d298c52586fab11f3c3157d4169",
+      "thumb": "thumbs/tema_shape_petek-gercek.jpg",
+      "themeKey": "shape_petek",
+      "themeName": "Teknik Petek",
+      "previews": [
+        "thumbs/tema_shape_petek-1.jpg",
+        "thumbs/tema_shape_petek-2.jpg",
+        "thumbs/tema_shape_petek-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_kapsul",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Orman Kapsül",
+      "description": "Yeşil kapsüllerden oluşan sade bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_kapsul.utheme",
+      "url": "media/tema_shape_kapsul.utheme",
+      "type": "application/zip",
+      "size": 1547642,
+      "sha256": "a586e365a9b26b90fbbda832a2d240a2cc67a6dc56446b99949a03658c25f369",
+      "thumb": "thumbs/tema_shape_kapsul-gercek.jpg",
+      "themeKey": "shape_kapsul",
+      "themeName": "Orman Kapsül",
+      "previews": [
+        "thumbs/tema_shape_kapsul-1.jpg",
+        "thumbs/tema_shape_kapsul-2.jpg",
+        "thumbs/tema_shape_kapsul-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_kademeli",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Profesyonel Kademe",
+      "description": "Sağa doğru yükselen kademeli bilgi paneli, ibreli göstergeler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_kademeli.utheme",
+      "url": "media/tema_shape_kademeli.utheme",
+      "type": "application/zip",
+      "size": 1429139,
+      "sha256": "84e2e8516306151d1b1ae87e3cf23fff8e89e664123765f553ffb2f8a6194c85",
+      "thumb": "thumbs/tema_shape_kademeli-gercek.jpg",
+      "themeKey": "shape_kademeli",
+      "themeName": "Profesyonel Kademe",
+      "previews": [
+        "thumbs/tema_shape_kademeli-1.jpg",
+        "thumbs/tema_shape_kademeli-2.jpg",
+        "thumbs/tema_shape_kademeli-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_bal",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Bal Peteği",
+      "description": "Bal rengi petekler ve uçan arı. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_bal.utheme",
+      "url": "media/tema_shape_bal.utheme",
+      "type": "application/zip",
+      "size": 464533,
+      "sha256": "5cb1c024d7eb2408041216366c21d8a0825041758c00fbe1e320b65834051222",
+      "thumb": "thumbs/tema_shape_bal-gercek.jpg",
+      "themeKey": "shape_bal",
+      "themeName": "Bal Peteği",
+      "previews": [
+        "thumbs/tema_shape_bal-1.jpg",
+        "thumbs/tema_shape_bal-2.jpg",
+        "thumbs/tema_shape_bal-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_bahar",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Bahar ve Çiçekler",
+      "description": "Bahar dalları, çiçekler ve kelebekler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_bahar.utheme",
+      "url": "media/tema_shape_bahar.utheme",
+      "type": "application/zip",
+      "size": 1307760,
+      "sha256": "c0a31d497302169861cde4e167b49a72d5e9f7c3cd1e6c233ff0d7aa0b0700aa",
+      "thumb": "thumbs/tema_shape_bahar-gercek.jpg",
+      "themeKey": "shape_bahar",
+      "themeName": "Bahar ve Çiçekler",
+      "previews": [
+        "thumbs/tema_shape_bahar-1.jpg",
+        "thumbs/tema_shape_bahar-2.jpg",
+        "thumbs/tema_shape_bahar-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_vu",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Profesyonel VU",
+      "description": "Sinyal için iki ibreli VU göstergesi, metal çerçeve. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_vu.utheme",
+      "url": "media/tema_shape_vu.utheme",
+      "type": "application/zip",
+      "size": 754604,
+      "sha256": "336fe3327595824c7cfa36e94114e3f2e05435c6e29a0935d040993766b8ae93",
+      "thumb": "thumbs/tema_shape_vu-gercek.jpg",
+      "themeKey": "shape_vu",
+      "themeName": "Profesyonel VU",
+      "previews": [
+        "thumbs/tema_shape_vu-1.jpg",
+        "thumbs/tema_shape_vu-2.jpg",
+        "thumbs/tema_shape_vu-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_dijital",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Tam Dijital",
+      "description": "Yeşil ve sarı dijital rakamlı gösterge paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_dijital.utheme",
+      "url": "media/tema_shape_dijital.utheme",
+      "type": "application/zip",
+      "size": 292495,
+      "sha256": "f1673cd37afd7f19ab2994287731596e3f0d7b64b42bf4224c7023cc6f008dc7",
+      "thumb": "thumbs/tema_shape_dijital-gercek.jpg",
+      "themeKey": "shape_dijital",
+      "themeName": "Tam Dijital",
+      "previews": [
+        "thumbs/tema_shape_dijital-1.jpg",
+        "thumbs/tema_shape_dijital-2.jpg",
+        "thumbs/tema_shape_dijital-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_calar",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Müzik Çalar",
+      "description": "İki pencereli müzik çalar görünümü, dijital saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_calar.utheme",
+      "url": "media/tema_shape_calar.utheme",
+      "type": "application/zip",
+      "size": 704595,
+      "sha256": "d3b51247b6426362938e5d12e55582f0ac8c3213a3b211306f601603620f3028",
+      "thumb": "thumbs/tema_shape_calar-gercek.jpg",
+      "themeKey": "shape_calar",
+      "themeName": "Müzik Çalar",
+      "previews": [
+        "thumbs/tema_shape_calar-1.jpg",
+        "thumbs/tema_shape_calar-2.jpg",
+        "thumbs/tema_shape_calar-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_teyp",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Araç Teybi",
+      "description": "Işık halkalı düğmeleri ve mavi ekranıyla araç teybi. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_teyp.utheme",
+      "url": "media/tema_shape_teyp.utheme",
+      "type": "application/zip",
+      "size": 839210,
+      "sha256": "265eea9e434b29890dcf470284ad4c03f6499fd15590309426d8ca14bf4515b8",
+      "thumb": "thumbs/tema_shape_teyp-gercek.jpg",
+      "themeKey": "shape_teyp",
+      "themeName": "Araç Teybi",
+      "previews": [
+        "thumbs/tema_shape_teyp-1.jpg",
+        "thumbs/tema_shape_teyp-2.jpg",
+        "thumbs/tema_shape_teyp-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_hifi",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Hi-Fi Deck",
+      "description": "Fırçalanmış metal müzik seti, iki ibreli VU göstergesi. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_hifi.utheme",
+      "url": "media/tema_shape_hifi.utheme",
+      "type": "application/zip",
+      "size": 1111101,
+      "sha256": "bc066ab150fab455f88263a998cc85e9d224d515ca937b6009580ed3cd4ad1d6",
+      "thumb": "thumbs/tema_shape_hifi-gercek.jpg",
+      "themeKey": "shape_hifi",
+      "themeName": "Hi-Fi Deck",
+      "previews": [
+        "thumbs/tema_shape_hifi-1.jpg",
+        "thumbs/tema_shape_hifi-2.jpg",
+        "thumbs/tema_shape_hifi-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_turuncu",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Turuncu Oynatıcı",
+      "description": "Koyu gövdeli, turuncu ışıklı oynatıcı. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_turuncu.utheme",
+      "url": "media/tema_shape_turuncu.utheme",
+      "type": "application/zip",
+      "size": 788431,
+      "sha256": "852cec9ca145c222cf6d592b4786f3558d1fdc129fe1dd957b930ff28470c1ee",
+      "thumb": "thumbs/tema_shape_turuncu-gercek.jpg",
+      "themeKey": "shape_turuncu",
+      "themeName": "Turuncu Oynatıcı",
+      "previews": [
+        "thumbs/tema_shape_turuncu-1.jpg",
+        "thumbs/tema_shape_turuncu-2.jpg",
+        "thumbs/tema_shape_turuncu-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_dtv_alici",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Hiremco DTV",
+      "description": "Uydu alıcısı görünümü; turkuaz seçili satır, turuncu kanal adı. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_dtv_alici.utheme",
+      "url": "media/tema_dtv_alici.utheme",
+      "type": "application/zip",
+      "size": 136943,
+      "sha256": "934897ed4811711ed1d607f9d99b7c28b4413983a6172368df3efaefcb2c4e86",
+      "thumb": "thumbs/tema_dtv_alici-gercek.jpg",
+      "themeKey": "dtv_alici",
+      "themeName": "Hiremco DTV",
+      "previews": [
+        "thumbs/tema_dtv_alici-1.jpg",
+        "thumbs/tema_dtv_alici-2.jpg",
+        "thumbs/tema_dtv_alici-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_tuplu",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Tüplü TV Ahşap",
+      "description": "Yayın, bilgi paneli açılınca ahşap kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_tuplu.utheme",
+      "url": "media/tema_shape_tuplu.utheme",
+      "type": "application/zip",
+      "size": 1132878,
+      "sha256": "c2929e52221f027cb56f11da263952148ea0c5515db833db487dff6bbdde2460",
+      "thumb": "thumbs/tema_shape_tuplu-gercek.jpg",
+      "themeKey": "shape_tuplu",
+      "themeName": "Tüplü TV Ahşap",
+      "previews": [
+        "thumbs/tema_shape_tuplu-1.jpg",
+        "thumbs/tema_shape_tuplu-2.jpg",
+        "thumbs/tema_shape_tuplu-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_tuplu2",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Tüplü TV Ceviz",
+      "description": "Yayın, bilgi paneli açılınca ceviz kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_tuplu2.utheme",
+      "url": "media/tema_shape_tuplu2.utheme",
+      "type": "application/zip",
+      "size": 1843367,
+      "sha256": "2870c1cb2f24fbbde4c63c757324218586abb1fd641b689d62fc551a2b720178",
+      "thumb": "thumbs/tema_shape_tuplu2-gercek.jpg",
+      "themeKey": "shape_tuplu2",
+      "themeName": "Tüplü TV Ceviz",
+      "previews": [
+        "thumbs/tema_shape_tuplu2-1.jpg",
+        "thumbs/tema_shape_tuplu2-2.jpg",
+        "thumbs/tema_shape_tuplu2-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_tuplu3",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Tüplü TV Siyah",
+      "description": "Yayın, bilgi paneli açılınca siyah kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_tuplu3.utheme",
+      "url": "media/tema_shape_tuplu3.utheme",
+      "type": "application/zip",
+      "size": 1195651,
+      "sha256": "fc7077378cf14dbad8c1df66301abbf6004c1ce0771caee59845dbbccd9fdcf7",
+      "thumb": "thumbs/tema_shape_tuplu3-gercek.jpg",
+      "themeKey": "shape_tuplu3",
+      "themeName": "Tüplü TV Siyah",
+      "previews": [
+        "thumbs/tema_shape_tuplu3-1.jpg",
+        "thumbs/tema_shape_tuplu3-2.jpg",
+        "thumbs/tema_shape_tuplu3-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_tuplu4",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "Tüplü TV Gri",
+      "description": "Yayın, bilgi paneli açılınca gri-siyah kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_shape_tuplu4.utheme",
+      "url": "media/tema_shape_tuplu4.utheme",
+      "type": "application/zip",
+      "size": 1224578,
+      "sha256": "17d0f4b2c88982e614833b194d428af63fc2a70418bdd111e72f3e7afe4dad3d",
+      "thumb": "thumbs/tema_shape_tuplu4-gercek.jpg",
+      "themeKey": "shape_tuplu4",
+      "themeName": "Tüplü TV Gri",
+      "previews": [
+        "thumbs/tema_shape_tuplu4-1.jpg",
+        "thumbs/tema_shape_tuplu4-2.jpg",
+        "thumbs/tema_shape_tuplu4-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
       ]
     },
     {
