@@ -1299,6 +1299,33 @@
       ]
     },
     {
+      "id": "tema_pc_teknik_tv",
+      "added": "2026-12-26",
+      "category": "theme",
+      "title": "PC Teknik TV",
+      "description": "PC Teknik TV logolu, lacivert cam paneller ve turkuaz çizgiler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_pc_teknik_tv.utheme",
+      "url": "media/tema_pc_teknik_tv.utheme",
+      "type": "application/zip",
+      "size": 373611,
+      "sha256": "368d68550865e51ce74f80f8604279fedbcb8ef68f1e6fa3a55c6cc4bbe8e5ef",
+      "thumb": "thumbs/tema_pc_teknik_tv-gercek.jpg",
+      "themeKey": "pc_teknik_tv",
+      "themeName": "PC Teknik TV",
+      "previews": [
+        "thumbs/tema_pc_teknik_tv-1.jpg",
+        "thumbs/tema_pc_teknik_tv-2.jpg",
+        "thumbs/tema_pc_teknik_tv-3.jpg",
+        "thumbs/tema_pc_teknik_tv-4.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi",
+        "Logo"
+      ]
+    },
+    {
       "id": "tema_winter_forest_glass",
       "added": "2026-12-26",
       "category": "theme",
