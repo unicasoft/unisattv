@@ -66,12 +66,14 @@
       "previews": [
         "thumbs/tema_nexblue-1.jpg",
         "thumbs/tema_nexblue-2.jpg",
-        "thumbs/tema_nexblue-3.jpg"
+        "thumbs/tema_nexblue-3.jpg",
+        "thumbs/tema_nexblue-4.jpg"
       ],
       "previewTitles": [
         "Menü",
         "Kanal listesi",
-        "Bilgi çubuğu"
+        "Bilgi çubuğu",
+        "TV Rehberi"
       ]
     },
     {
@@ -2059,8 +2061,8 @@
       "file": "tema_shape_tuplu2.utheme",
       "url": "media/tema_shape_tuplu2.utheme",
       "type": "application/zip",
-      "size": 1843367,
-      "sha256": "2870c1cb2f24fbbde4c63c757324218586abb1fd641b689d62fc551a2b720178",
+      "size": 1914296,
+      "sha256": "430ef7e6afa8c63fdcdb43d8b7f6b1644b41acbdde682592f6751d8e550a1a32",
       "thumb": "thumbs/tema_shape_tuplu2-gercek.jpg",
       "themeKey": "shape_tuplu2",
       "themeName": "Tüplü TV Ceviz",
