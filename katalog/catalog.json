@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "categories": [
     {
       "id": "theme",
@@ -484,8 +484,8 @@
       "file": "tema_teletekst.utheme",
       "url": "media/tema_teletekst.utheme",
       "type": "application/zip",
-      "size": 401,
-      "sha256": "e2e86894aec27b3d5a1a176c1c3900663ead4aef3576bcf6271adaa71f106497",
+      "size": 413,
+      "sha256": "4eac3a952ccca8fa5f2e4bb4c6fd049ed79038805ea2a9de48f58db03add1e56",
       "thumb": "thumbs/tema_teletekst-gercek.jpg",
       "themeKey": "teletekst",
       "themeName": "Teletekst",
@@ -499,7 +499,7 @@
         "Kanal listesi",
         "Bilgi çubuğu"
       ],
-      "description": "Siyah zeminde mavi, sarı, yeşil ve turkuaz: eski teletekst sayfalarının renkleri."
+      "description": "Siyah zeminde sarı, camgöbeği, mavi ve kırmızı: eski teletekst sayfaları gibi. Terminal yazısı uygulamanın yeni sürümünde görünür; eski sürümde standart yazı çıkar."
     },
     {
       "id": "tema_beyaz_sade",
@@ -1325,6 +1325,56 @@
         "Menü",
         "Kanal listesi",
         "Logo"
+      ]
+    },
+    {
+      "id": "tema_noel",
+      "added": "2026-12-28",
+      "category": "theme",
+      "title": "Noel",
+      "description": "Karlı çam dallı ahşap bilgi panelinde Noel Baba ve çam ağacı, bordo menüler. Lambalar sırayla yürür, sonra hep birlikte yanıp söner; canlı ışıklar 1.1.15.5 ve sonrasında, bilgi paneli 1.1.15 ve sonrasında görünür.",
+      "file": "tema_noel.utheme",
+      "url": "media/tema_noel.utheme",
+      "type": "application/zip",
+      "size": 1399847,
+      "sha256": "cca221311286e8e2b846c3bbc18fbd3554011f665fe291c38a16d8e17cc7a022",
+      "thumb": "thumbs/tema_noel-gercek.jpg",
+      "themeKey": "noel",
+      "themeName": "Noel",
+      "previews": [
+        "thumbs/tema_noel-1.jpg",
+        "thumbs/tema_noel-2.jpg",
+        "thumbs/tema_noel-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_kis_partisi",
+      "added": "2026-12-28",
+      "category": "theme",
+      "title": "Kış Partisi",
+      "description": "Karlı çam dalları ve sabit ışıklarla süslü ahşap bilgi paneli, koyu yeşil menüler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_kis_partisi.utheme",
+      "url": "media/tema_kis_partisi.utheme",
+      "type": "application/zip",
+      "size": 1042940,
+      "sha256": "82fbb9097de91fa59ad9cf915f87fff55dd5254c13789f53595fccd4e25c871f",
+      "thumb": "thumbs/tema_kis_partisi-gercek.jpg",
+      "themeKey": "kis_partisi",
+      "themeName": "Kış Partisi",
+      "previews": [
+        "thumbs/tema_kis_partisi-1.jpg",
+        "thumbs/tema_kis_partisi-2.jpg",
+        "thumbs/tema_kis_partisi-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
       ]
     },
     {
