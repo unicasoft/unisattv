@@ -21,7 +21,7 @@
 <!-- UniSat Destek (com.unidesk.client) gizlilik metni. Yayın adresi: https://unicasoft.github.io/unisattv/destek/
      (depo github.com/unicasoft/unisattv, klasör destek/). Google Play'e bu adres verilir; uygulama değişirse burası da güncellenir. -->
 <h1>UniSat Destek Gizlilik Politikası</h1>
-<p class="date">Son güncelleme: 06.12.2026</p>
+<p class="date">Son güncelleme: 29.12.2026</p>
 
 <p>UniSat Destek, Android TV kutunuzun ekranını telefonunuzdaki UniSat TV Kontrol uygulamasında göstermenizi ve
 kutuyu telefondan kumanda gibi yönetmenizi sağlar. Bu sayfa, uygulamanın hangi bilgileri kullandığını, nerede
@@ -60,8 +60,23 @@ kullanılır; uygulama bunları kalıcı olarak saklamaz. Cloudflare'in kendi ka
 <p>Eşleştirme sunucularının listesi imzalı olarak unicasoft.github.io adresinden alınır.</p>
 
 <h2>Telefona gösterilen bilgiler</h2>
-<p>Bağlantı açıkken telefonda, kutuda o an açık olan uygulamanın adı ve oynatılan içeriğin başlığı ile süresi
-(cihazın medya oturumundan) gösterilebilir. Bu bilgiler yalnız bağlı telefona gider.</p>
+<p>Bağlantı açıkken bağlı telefonda ya da bilgisayarda, kutuda o an açık olan uygulamanın adı ve oynatılan içeriğin başlığı ile süresi
+(cihazın medya oturumundan) gösterilebilir. Bu bilgiler yalnız bağlı cihaza gider.</p>
+
+<h2>Dosya ve uygulama işlemleri</h2>
+<p>Destek veren kişi bu işlemleri isterse TV'de ayrıca sorulur; "İzin ver" demezseniz hiçbiri çalışmaz. İzin verirseniz
+bağlantı bitene kadar, şifreli olarak ve yalnız bağlı cihaza şunlar gider:</p>
+<ul>
+<li>Cihaz bilgisi: marka, model, Android sürümü, boş alan ve bellek.</li>
+<li>Kutuda açılabilen uygulamaların adı ve sürümü.</li>
+<li>Durum raporu: yukarıdakilere ek olarak ağ türü, uygulama izinlerinin durumu, UniSat Destek'in kendi hataları ve son
+uzaktan işlemlerin sonucu. Kutu kimliği, şifre, IP adresi ve dosya adları rapora yazılmaz.</li>
+<li>Bağlantı testinin sonucu. Test için speed.cloudflare.com adresinden rastgele veri indirilir; kutu hakkında bilgi
+gönderilmez, ama Cloudflare her internet isteğinde olduğu gibi IP adresinizi görür.</li>
+</ul>
+<p>Destek veren kişinin gönderdiği dosya kutunun İndirilenler klasörüne kaydedilir. Bir uygulamanın kaldırılması her
+seferinde TV'de sorulur ve ardından Android'in kendi onayı gösterilir. İşlemlerin kaydı yalnız kutuda tutulur
+("İşlem kaydı").</p>
 <p>Bazı uygulamalar (ör. YouTube) video oynatırken ekranlarının paylaşılmasına izin vermez; bu durumda telefonda
 görüntü yerine bir uyarı gösterilir.</p>
 
@@ -78,8 +93,11 @@ iletmek için Android'in Erişilebilirlik hizmetini kullanır. Bu hizmet:</p>
 <ul>
 <li>Yalnız uygulama içindeki bilgilendirme ekranında "Kabul ediyorum" seçildikten sonra kullanılır;
 kabul edilmezse kapalı kalır.</li>
-<li>Yalnız uzak ekran bağlantısı açıkken çalışır.</li>
-<li>Ekrandaki yazıları, girdiğiniz metinleri ya da şifreleri okumaz, saklamaz, kimseye göndermez.</li>
+<li>Kumanda tuşlarını, dokunmaları ve yazıyı yalnız uzak ekran bağlantısı açıkken uygular. Bağlantı bitince hizmet açık
+kalır; o sırada yalnız öndeki uygulamanın adına bakar.</li>
+<li>Bağlantı sırasında ekranda uyarı ve destek veren kişinin kısa mesajını gösterir.</li>
+<li>Ekrandaki öğelere yalnız o an dokunulacak yeri ve yazı alanını bulmak için bakar; ekrandaki yazıları, girdiğiniz
+metinleri ya da şifreleri saklamaz, kimseye göndermez.</li>
 </ul>
 <p>İzni istediğiniz zaman uygulamadaki "Kumanda izni ayarı" ya da Android ayarları › Erişilebilirlik
 bölümünden kapatabilirsiniz.</p>
@@ -88,7 +106,8 @@ bölümünden kapatabilirsiniz.</p>
 <ul>
 <li><b>Ekran yakalama (MediaProjection):</b> kutunun görüntüsünü telefona aktarmak için; yalnız bağlantı süresince.</li>
 <li><b>Ses kaydı izni:</b> yalnız kutuda çalan sesi (TV sesini) telefona aktarmak için. Mikrofon açılmaz.</li>
-<li><b>Erişilebilirlik:</b> yukarıda anlatıldığı gibi, kumanda tuşları için.</li>
+<li><b>Erişilebilirlik:</b> yukarıda anlatıldığı gibi, kumanda tuşları, dokunma, yazı ve ekrandaki uyarılar için.</li>
+<li><b>Uygulama kaldırma isteği:</b> destek veren kişi istediğinde Android'in kaldırma onayını açmak için; onaylamadan hiçbir uygulama kaldırılmaz.</li>
 <li><b>Ön plan hizmeti ve bildirim:</b> bağlantı açıkken çalışmayı sürdürmek ve bağlantıyı ekranda göstermek için.</li>
 <li><b>Açılışta başlatma:</b> kutu açılınca eşleştirme sunucusuna bağlanıp telefonun kutuyu bulabilmesi için.</li>
 <li><b>Diğer uygulamaların üzerinde gösterme:</b> erişilebilirlik hizmeti kapalıyken, ekran paylaşımı onay penceresini arka plandan açabilmek için (yedek yol).</li>
