@@ -384,8 +384,8 @@
       "file": "tema_neon_80.utheme",
       "url": "media/tema_neon_80.utheme",
       "type": "application/zip",
-      "size": 466,
-      "sha256": "89cc9bee5c1fb7768c36dbb0ed60fc36d95c1564772f7c48e5b6213d2c062f49",
+      "size": 105234,
+      "sha256": "2f52d15c2c71b5880e9a82d9f802967413b1f7ddf3b26a282112027e6c9a0a1e",
       "thumb": "thumbs/tema_neon_80-gercek.jpg",
       "themeKey": "neon_80",
       "themeName": "Neon 80’ler",
@@ -399,7 +399,7 @@
         "Kanal listesi",
         "Bilgi çubuğu"
       ],
-      "description": "Mor zeminde pembe ve turkuaz neon çizgiler, dijital saatli bilgi paneli. Neon bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
+      "description": "Mor zeminde pembe ve turkuaz neon çizgiler, dijital saatli bilgi paneli. Neon bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür."
     },
     {
       "id": "tema_simdi_sonra",
@@ -434,8 +434,8 @@
       "file": "tema_elmas.utheme",
       "url": "media/tema_elmas.utheme",
       "type": "application/zip",
-      "size": 454,
-      "sha256": "6348263c97aba0b0142f897070455253505d17a33405904daee9693a34c70377",
+      "size": 119001,
+      "sha256": "ca47c6d6cd6674bd3eb74ef273e7d592f98bc209bea6449ccef83683c84187a1",
       "thumb": "thumbs/tema_elmas-gercek.jpg",
       "themeKey": "elmas",
       "themeName": "Elmas",
@@ -449,7 +449,7 @@
         "Kanal listesi",
         "Bilgi çubuğu"
       ],
-      "description": "Elmas biçimli logo alanı, pembe şerit ve ibreli saat. Elmas bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
+      "description": "Elmas biçimli logo alanı, pembe şerit ve ibreli saat. Elmas bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür."
     },
     {
       "id": "tema_ustten_panel",
@@ -559,8 +559,8 @@
       "file": "tema_siyah_altin_kule.utheme",
       "url": "media/tema_siyah_altin_kule.utheme",
       "type": "application/zip",
-      "size": 472,
-      "sha256": "a024c2a55e00002d546ee349ede47e0e2a3e8785cd3ed442c16479c544daeaf4",
+      "size": 32209,
+      "sha256": "27268161181d17e609fff38789fd6dbad78d6aa385623461f9a45682858297f9",
       "thumb": "thumbs/tema_siyah_altin_kule-gercek.jpg",
       "themeKey": "siyah_altin_kule",
       "themeName": "Siyah Altın Kule",
@@ -574,7 +574,7 @@
         "Kanal listesi",
         "Bilgi çubuğu"
       ],
-      "description": "Siyah ve altın renkler, solda kavisli kanal listesi, yüksek logo alanlı bilgi paneli. Bu görünüm için yeni uygulama sürümü gerekir; eski sürümde standart panel çıkar."
+      "description": "Siyah ve altın renkler, solda kavisli kanal listesi, yüksek logo alanlı bilgi paneli. Bu görünüm için yeni uygulama sürümü gerekir; eski sürümde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür."
     },
     {
       "id": "tema_toprak_kartlar",
@@ -584,8 +584,8 @@
       "file": "tema_toprak_kartlar.utheme",
       "url": "media/tema_toprak_kartlar.utheme",
       "type": "application/zip",
-      "size": 443,
-      "sha256": "2e8c1d8056bfa2ab0fc6dc725fad10b8628f331c85b7c421c10e3a909c1b4e4f",
+      "size": 74269,
+      "sha256": "511e1f08894bca9d457642cd83c4e53c7ff0cad283c0b0f80237ae3d0293e145",
       "thumb": "thumbs/tema_toprak_kartlar-gercek.jpg",
       "themeKey": "toprak_kartlar",
       "themeName": "Toprak Kartlar",
@@ -599,7 +599,7 @@
         "Kanal listesi",
         "Bilgi çubuğu"
       ],
-      "description": "Kahverengi ve kiremit tonları, kartlara bölünmüş bilgi paneli. Kartlı bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
+      "description": "Kahverengi ve kiremit tonları, kartlara bölünmüş bilgi paneli. Kartlı bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür."
     },
     {
       "id": "tema_mac_yayini",
@@ -609,8 +609,8 @@
       "file": "tema_mac_yayini.utheme",
       "url": "media/tema_mac_yayini.utheme",
       "type": "application/zip",
-      "size": 463,
-      "sha256": "fed4621017e452082a8c9bbc68f82e0ba9c5ea8c7a50b463b316604cf081001e",
+      "size": 80424,
+      "sha256": "89daf6e5dcf85d01dc36a5e3c1bfcdf1a2e53a58ce6dcbfd7e64355961e2aa84",
       "thumb": "thumbs/tema_mac_yayini-gercek.jpg",
       "themeKey": "mac_yayini",
       "themeName": "Maç Yayını",
@@ -624,7 +624,7 @@
         "Kanal listesi",
         "Bilgi çubuğu"
       ],
-      "description": "Maç yayını grafiği görünümü: lacivert zemin, sarı kanal numarası, beyaz saat bloğu, kırmızı SONRA etiketi; solda kanal listesi, sağda önizleme. Eğik bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar."
+      "description": "Maç yayını grafiği görünümü: lacivert zemin, sarı kanal numarası, beyaz saat bloğu, kırmızı SONRA etiketi; solda kanal listesi, sağda önizleme. Eğik bilgi paneli uygulamanın yeni sürümünde görünür; eski sürümde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür."
     },
     {
       "id": "tema_seffaf",
@@ -785,12 +785,12 @@
       "added": "2026-11-29",
       "category": "theme",
       "title": "Gün batımı",
-      "description": "Turuncu-mor gün batımı renkleri ve logo.",
+      "description": "Turuncu-mor gün batımı renkleri ve logo. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_sunset_glass.utheme",
       "url": "media/tema_sunset_glass.utheme",
       "type": "application/zip",
-      "size": 240465,
-      "sha256": "b422b2b4b04dc7a1589900027f843357e855deca7ec0cf3de951b3a6c4a102fe",
+      "size": 336231,
+      "sha256": "30add7e4315aacd01b38d9c1ae2bfb853d02ee8620825e42b1e0cfb1642eba7a",
       "thumb": "thumbs/tema_sunset_glass-gercek.jpg",
       "themeKey": "sunset_glass",
       "themeName": "Gün batımı",
@@ -1055,12 +1055,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Ahşap Radyo",
-      "description": "Ceviz kaplama eski radyo; frekans kadranı ve ibreli göstergeler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Ceviz kaplama eski radyo; frekans kadranı ve ibreli göstergeler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_ahsap_radyo.utheme",
       "url": "media/tema_ahsap_radyo.utheme",
       "type": "application/zip",
-      "size": 242157,
-      "sha256": "91a373d983f82b97b7e899a99578acdab639ba15c0f07fc4e82aff152b131608",
+      "size": 414186,
+      "sha256": "9fc04044cb55b2d21abe27c13e51195ec141178312235663f25ea09cc0560112",
       "thumb": "thumbs/tema_ahsap_radyo-gercek.jpg",
       "themeKey": "ahsap_radyo",
       "themeName": "Ahşap Radyo",
@@ -1080,12 +1080,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Çift Hoparlör",
-      "description": "İki hoparlörlü ceviz radyo; frekans kadranı ortada. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "İki hoparlörlü ceviz radyo; frekans kadranı ortada. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_cift_hoparlor.utheme",
       "url": "media/tema_cift_hoparlor.utheme",
       "type": "application/zip",
-      "size": 242164,
-      "sha256": "38a185f553e382f677402635f08d9d73b048f6e16884b9e36f107146e5f925d8",
+      "size": 366950,
+      "sha256": "cb95f4e4fe97042f0251db22a4bff4d13ae025cc805a499c1e3db6cf66f9ae33",
       "thumb": "thumbs/tema_cift_hoparlor-gercek.jpg",
       "themeKey": "cift_hoparlor",
       "themeName": "Çift Hoparlör",
@@ -1105,12 +1105,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Uçak Panosu",
-      "description": "Kanatlı havaalanı tabelası biçiminde bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Kanatlı havaalanı tabelası biçiminde bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_ucak_panosu.utheme",
       "url": "media/tema_ucak_panosu.utheme",
       "type": "application/zip",
-      "size": 461,
-      "sha256": "0bbb0c67438d5bcb4dea59becbd85d5b4cf71a531ae8d4d0cdaae80df72e6f51",
+      "size": 88317,
+      "sha256": "8c0645b627187ec59b57cffa62b813d6d7fc31f5389fb33d8e288b6f09976155",
       "thumb": "thumbs/tema_ucak_panosu-gercek.jpg",
       "themeKey": "ucak_panosu",
       "themeName": "Uçak Panosu",
@@ -1309,8 +1309,8 @@
       "file": "tema_pc_teknik_tv.utheme",
       "url": "media/tema_pc_teknik_tv.utheme",
       "type": "application/zip",
-      "size": 373611,
-      "sha256": "368d68550865e51ce74f80f8604279fedbcb8ef68f1e6fa3a55c6cc4bbe8e5ef",
+      "size": 373612,
+      "sha256": "020f149ef7429c34293d52d45d92f0c08d26a1653681141471b2bff0c42b4b96",
       "thumb": "thumbs/tema_pc_teknik_tv-gercek.jpg",
       "themeKey": "pc_teknik_tv",
       "themeName": "PC Teknik TV",
@@ -1357,12 +1357,12 @@
       "added": "2026-12-28",
       "category": "theme",
       "title": "Kış Partisi",
-      "description": "Karlı çam dalları ve sabit ışıklarla süslü ahşap bilgi paneli, koyu yeşil menüler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Karlı çam dalları ve sabit ışıklarla süslü ahşap bilgi paneli, koyu yeşil menüler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_kis_partisi.utheme",
       "url": "media/tema_kis_partisi.utheme",
       "type": "application/zip",
-      "size": 1042940,
-      "sha256": "82fbb9097de91fa59ad9cf915f87fff55dd5254c13789f53595fccd4e25c871f",
+      "size": 1132292,
+      "sha256": "ea085351a9492aa7db8fa72719f6ea79ef3065518cb7540eccfa5487b5705f4d",
       "thumb": "thumbs/tema_kis_partisi-gercek.jpg",
       "themeKey": "kis_partisi",
       "themeName": "Kış Partisi",
@@ -1857,12 +1857,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Bal Peteği",
-      "description": "Bal rengi petekler ve uçan arı. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Bal rengi petekler ve uçan arı. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_shape_bal.utheme",
       "url": "media/tema_shape_bal.utheme",
       "type": "application/zip",
-      "size": 464533,
-      "sha256": "5cb1c024d7eb2408041216366c21d8a0825041758c00fbe1e320b65834051222",
+      "size": 607341,
+      "sha256": "c6633f52ed0f8e27e912a605e1359c446dddbd788f29d39ef07a4d32587c865e",
       "thumb": "thumbs/tema_shape_bal-gercek.jpg",
       "themeKey": "shape_bal",
       "themeName": "Bal Peteği",
@@ -1882,12 +1882,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Bahar ve Çiçekler",
-      "description": "Bahar dalları, çiçekler ve kelebekler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Bahar dalları, çiçekler ve kelebekler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_shape_bahar.utheme",
       "url": "media/tema_shape_bahar.utheme",
       "type": "application/zip",
-      "size": 1307760,
-      "sha256": "c0a31d497302169861cde4e167b49a72d5e9f7c3cd1e6c233ff0d7aa0b0700aa",
+      "size": 1573156,
+      "sha256": "7ee39b201e40543bc6d753693f80f3417f5f13c151671bd95aeae68e1ef1f101",
       "thumb": "thumbs/tema_shape_bahar-gercek.jpg",
       "themeKey": "shape_bahar",
       "themeName": "Bahar ve Çiçekler",
@@ -1907,12 +1907,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Profesyonel VU",
-      "description": "Sinyal için iki ibreli VU göstergesi, metal çerçeve. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Sinyal için iki ibreli VU göstergesi, metal çerçeve. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_shape_vu.utheme",
       "url": "media/tema_shape_vu.utheme",
       "type": "application/zip",
-      "size": 754604,
-      "sha256": "336fe3327595824c7cfa36e94114e3f2e05435c6e29a0935d040993766b8ae93",
+      "size": 962816,
+      "sha256": "1270d2e94f6083d14d3c63d44fb5bc66bbbe0a2c1b340196e2f41e75c512ee3c",
       "thumb": "thumbs/tema_shape_vu-gercek.jpg",
       "themeKey": "shape_vu",
       "themeName": "Profesyonel VU",
@@ -1982,12 +1982,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Müzik Çalar",
-      "description": "İki pencereli müzik çalar görünümü, dijital saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "İki pencereli müzik çalar görünümü, dijital saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_shape_calar.utheme",
       "url": "media/tema_shape_calar.utheme",
       "type": "application/zip",
-      "size": 704595,
-      "sha256": "d3b51247b6426362938e5d12e55582f0ac8c3213a3b211306f601603620f3028",
+      "size": 780103,
+      "sha256": "800175c9be89c9acd39ce9b2ae828f66e0eecef87af5c803dad92f5302019eac",
       "thumb": "thumbs/tema_shape_calar-gercek.jpg",
       "themeKey": "shape_calar",
       "themeName": "Müzik Çalar",
@@ -2007,12 +2007,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Araç Teybi",
-      "description": "Işık halkalı düğmeleri ve mavi ekranıyla araç teybi. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Işık halkalı düğmeleri ve mavi ekranıyla araç teybi. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_shape_teyp.utheme",
       "url": "media/tema_shape_teyp.utheme",
       "type": "application/zip",
-      "size": 839210,
-      "sha256": "265eea9e434b29890dcf470284ad4c03f6499fd15590309426d8ca14bf4515b8",
+      "size": 1002808,
+      "sha256": "df4bf216ae6f58ae40da6b31e5147fe7abcbbc0eec8ee43e4b96a6163b2a253b",
       "thumb": "thumbs/tema_shape_teyp-gercek.jpg",
       "themeKey": "shape_teyp",
       "themeName": "Araç Teybi",
@@ -2032,12 +2032,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Hi-Fi Deck",
-      "description": "Fırçalanmış metal müzik seti, iki ibreli VU göstergesi. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Fırçalanmış metal müzik seti, iki ibreli VU göstergesi. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_shape_hifi.utheme",
       "url": "media/tema_shape_hifi.utheme",
       "type": "application/zip",
-      "size": 1111101,
-      "sha256": "bc066ab150fab455f88263a998cc85e9d224d515ca937b6009580ed3cd4ad1d6",
+      "size": 1319315,
+      "sha256": "0768177ffa083ce1d039ff08646ba807881fd92d1222ef24c02aaeb91de0b02e",
       "thumb": "thumbs/tema_shape_hifi-gercek.jpg",
       "themeKey": "shape_hifi",
       "themeName": "Hi-Fi Deck",
@@ -2103,16 +2103,1691 @@
       ]
     },
     {
+      "id": "tema_gumus_kavis",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Gümüş Kavis",
+      "description": "Solda gümüş metal kavis, sağda kırmızı çizgili koyu panel. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_gumus_kavis.utheme",
+      "url": "media/tema_gumus_kavis.utheme",
+      "type": "application/zip",
+      "size": 75505,
+      "sha256": "7b7c8baa374f21940c24a681d021fd5252df222ca856bb55dd9f53146f7089ef",
+      "thumb": "thumbs/tema_gumus_kavis-gercek.jpg",
+      "themeKey": "gumus_kavis",
+      "themeName": "Gümüş Kavis",
+      "previews": [
+        "thumbs/tema_gumus_kavis-1.jpg",
+        "thumbs/tema_gumus_kavis-2.jpg",
+        "thumbs/tema_gumus_kavis-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_bakir_kapsul",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Bakır Kapsül",
+      "description": "Bakır çerçeveli kapsül biçiminde bilgi paneli, renkli sinyal çubukları. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_bakir_kapsul.utheme",
+      "url": "media/tema_bakir_kapsul.utheme",
+      "type": "application/zip",
+      "size": 46784,
+      "sha256": "b16c2f760247c9bb2ae9bfe68543260fb999ccf172836e394efd192d1a6b83bb",
+      "thumb": "thumbs/tema_bakir_kapsul-gercek.jpg",
+      "themeKey": "bakir_kapsul",
+      "themeName": "Bakır Kapsül",
+      "previews": [
+        "thumbs/tema_bakir_kapsul-1.jpg",
+        "thumbs/tema_bakir_kapsul-2.jpg",
+        "thumbs/tema_bakir_kapsul-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_altin_serit",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Altın Şerit",
+      "description": "Altın şeritli koyu panel; kanal logosu ortada yuvarlak çerçevede. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_altin_serit.utheme",
+      "url": "media/tema_altin_serit.utheme",
+      "type": "application/zip",
+      "size": 54609,
+      "sha256": "45229ff8392ce96837c7093ee1c28d174187427665bd1896666b3ea73674eadd",
+      "thumb": "thumbs/tema_altin_serit-gercek.jpg",
+      "themeKey": "altin_serit",
+      "themeName": "Altın Şerit",
+      "previews": [
+        "thumbs/tema_altin_serit-1.jpg",
+        "thumbs/tema_altin_serit-2.jpg",
+        "thumbs/tema_altin_serit-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_siyah_cam",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Siyah Cam",
+      "description": "Siyah cam görünümü; kanal adı üstte, program bilgisi altta. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_siyah_cam.utheme",
+      "url": "media/tema_siyah_cam.utheme",
+      "type": "application/zip",
+      "size": 33209,
+      "sha256": "9bd7b329c49a59a9dda80574d778edccdafdeda5aec7b602be18c8c67cc5c40c",
+      "thumb": "thumbs/tema_siyah_cam-gercek.jpg",
+      "themeKey": "siyah_cam",
+      "themeName": "Siyah Cam",
+      "previews": [
+        "thumbs/tema_siyah_cam-1.jpg",
+        "thumbs/tema_siyah_cam-2.jpg",
+        "thumbs/tema_siyah_cam-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_mavi_krom",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Mavi Krom",
+      "description": "Mavi krom çerçeveli bölmeler, dikey sinyal çubuğu. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_mavi_krom.utheme",
+      "url": "media/tema_mavi_krom.utheme",
+      "type": "application/zip",
+      "size": 56395,
+      "sha256": "4f8d8501a4e32308a830884069cc4f8112fdcb990a6138f18d8b756d2e70ec7f",
+      "thumb": "thumbs/tema_mavi_krom-gercek.jpg",
+      "themeKey": "mavi_krom",
+      "themeName": "Mavi Krom",
+      "previews": [
+        "thumbs/tema_mavi_krom-1.jpg",
+        "thumbs/tema_mavi_krom-2.jpg",
+        "thumbs/tema_mavi_krom-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_celik_mavi",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Çelik Mavi",
+      "description": "Çelik çerçeveli panel, turkuaz dijital saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_celik_mavi.utheme",
+      "url": "media/tema_celik_mavi.utheme",
+      "type": "application/zip",
+      "size": 74017,
+      "sha256": "a4733c2312eb203b8b5621f1f61d6f85de648d6dfcf74039da0107e3943b5262",
+      "thumb": "thumbs/tema_celik_mavi-gercek.jpg",
+      "themeKey": "celik_mavi",
+      "themeName": "Çelik Mavi",
+      "previews": [
+        "thumbs/tema_celik_mavi-1.jpg",
+        "thumbs/tema_celik_mavi-2.jpg",
+        "thumbs/tema_celik_mavi-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_turkuaz_mozaik",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Turkuaz Mozaik",
+      "description": "Turkuaz mozaik desenli bilgi paneli, logo sağda. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_turkuaz_mozaik.utheme",
+      "url": "media/tema_turkuaz_mozaik.utheme",
+      "type": "application/zip",
+      "size": 48413,
+      "sha256": "6aba55e5a88431987562c21154c1edfb13122688539906257e509b027b6d96a1",
+      "thumb": "thumbs/tema_turkuaz_mozaik-gercek.jpg",
+      "themeKey": "turkuaz_mozaik",
+      "themeName": "Turkuaz Mozaik",
+      "previews": [
+        "thumbs/tema_turkuaz_mozaik-1.jpg",
+        "thumbs/tema_turkuaz_mozaik-2.jpg",
+        "thumbs/tema_turkuaz_mozaik-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_siyah_neon",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Siyah Neon",
+      "description": "Siyah panel, neon mavi çerçeveler ve dijital saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_siyah_neon.utheme",
+      "url": "media/tema_siyah_neon.utheme",
+      "type": "application/zip",
+      "size": 48347,
+      "sha256": "a70cb66306df9584d45d073bfee29f3118f7aa03a4f915d7efbe1aa426b816eb",
+      "thumb": "thumbs/tema_siyah_neon-gercek.jpg",
+      "themeKey": "siyah_neon",
+      "themeName": "Siyah Neon",
+      "previews": [
+        "thumbs/tema_siyah_neon-1.jpg",
+        "thumbs/tema_siyah_neon-2.jpg",
+        "thumbs/tema_siyah_neon-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_arduvaz_moduller",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Arduvaz Modüller",
+      "description": "Arduvaz grisi ayrı bölmeler, yeşil dijital saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_arduvaz_moduller.utheme",
+      "url": "media/tema_arduvaz_moduller.utheme",
+      "type": "application/zip",
+      "size": 66246,
+      "sha256": "9f0cf740b99519d9fee6c72cc5d029a5ed122cde804c6fc6b82ccc020806189a",
+      "thumb": "thumbs/tema_arduvaz_moduller-gercek.jpg",
+      "themeKey": "arduvaz_moduller",
+      "themeName": "Arduvaz Modüller",
+      "previews": [
+        "thumbs/tema_arduvaz_moduller-1.jpg",
+        "thumbs/tema_arduvaz_moduller-2.jpg",
+        "thumbs/tema_arduvaz_moduller-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_celik_raf",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Çelik Raf",
+      "description": "Çelik raf biçiminde basamaklı panel, turuncu yazılar. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_celik_raf.utheme",
+      "url": "media/tema_celik_raf.utheme",
+      "type": "application/zip",
+      "size": 85971,
+      "sha256": "73bf65fecc76a8fc6ccb4532b1fefb1a6e6e7d8eae7e4c9c169fb63d5a7e7b3d",
+      "thumb": "thumbs/tema_celik_raf-gercek.jpg",
+      "themeKey": "celik_raf",
+      "themeName": "Çelik Raf",
+      "previews": [
+        "thumbs/tema_celik_raf-1.jpg",
+        "thumbs/tema_celik_raf-2.jpg",
+        "thumbs/tema_celik_raf-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_beyaz_hat",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Beyaz Hat",
+      "description": "Beyaz çizgili siyah kutulardan oluşan bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_beyaz_hat.utheme",
+      "url": "media/tema_beyaz_hat.utheme",
+      "type": "application/zip",
+      "size": 40854,
+      "sha256": "171363fb959676533018bef3fbe7d2ac0d45cb2668c8d676a58f07fc928316fe",
+      "thumb": "thumbs/tema_beyaz_hat-gercek.jpg",
+      "themeKey": "beyaz_hat",
+      "themeName": "Beyaz Hat",
+      "previews": [
+        "thumbs/tema_beyaz_hat-1.jpg",
+        "thumbs/tema_beyaz_hat-2.jpg",
+        "thumbs/tema_beyaz_hat-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_mavi_cerceve",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Mavi Çerçeve",
+      "description": "Ekranın üstünde ve altında ışıklı mavi çerçeve. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_mavi_cerceve.utheme",
+      "url": "media/tema_mavi_cerceve.utheme",
+      "type": "application/zip",
+      "size": 52040,
+      "sha256": "df10d1cf5e7c2dc502941023dcc9940f5ee290669b1725808f6d2271990dda9c",
+      "thumb": "thumbs/tema_mavi_cerceve-gercek.jpg",
+      "themeKey": "mavi_cerceve",
+      "themeName": "Mavi Çerçeve",
+      "previews": [
+        "thumbs/tema_mavi_cerceve-1.jpg",
+        "thumbs/tema_mavi_cerceve-2.jpg",
+        "thumbs/tema_mavi_cerceve-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_mor_hat",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Mor Hat",
+      "description": "Mor ışıklı çizgiler arasında koyu bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_mor_hat.utheme",
+      "url": "media/tema_mor_hat.utheme",
+      "type": "application/zip",
+      "size": 13882,
+      "sha256": "6136e95c5206fc8ca60d33a3e0b8641c0d7b1c3556d4b6b2cd2dca62115cf026",
+      "thumb": "thumbs/tema_mor_hat-gercek.jpg",
+      "themeKey": "mor_hat",
+      "themeName": "Mor Hat",
+      "previews": [
+        "thumbs/tema_mor_hat-1.jpg",
+        "thumbs/tema_mor_hat-2.jpg",
+        "thumbs/tema_mor_hat-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_dumanli_cam",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Dumanlı Cam",
+      "description": "Dumanlı cam görünümlü panel, renkli sinyal çubukları. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_dumanli_cam.utheme",
+      "url": "media/tema_dumanli_cam.utheme",
+      "type": "application/zip",
+      "size": 19644,
+      "sha256": "27b115e69e2d3935b9901b23d0706295978fda339c8cf69b49450d3e6cb42020",
+      "thumb": "thumbs/tema_dumanli_cam-gercek.jpg",
+      "themeKey": "dumanli_cam",
+      "themeName": "Dumanlı Cam",
+      "previews": [
+        "thumbs/tema_dumanli_cam-1.jpg",
+        "thumbs/tema_dumanli_cam-2.jpg",
+        "thumbs/tema_dumanli_cam-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_ince_bant",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "İnce Bant",
+      "description": "İnce, koyu tek bant; mavi ayrıntılar. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_ince_bant.utheme",
+      "url": "media/tema_ince_bant.utheme",
+      "type": "application/zip",
+      "size": 16288,
+      "sha256": "6c5b0e5584e0584e5c5a719ac6b1c6a3cdf0a49b6a3226cb015dbb756698108d",
+      "thumb": "thumbs/tema_ince_bant-gercek.jpg",
+      "themeKey": "ince_bant",
+      "themeName": "İnce Bant",
+      "previews": [
+        "thumbs/tema_ince_bant-1.jpg",
+        "thumbs/tema_ince_bant-2.jpg",
+        "thumbs/tema_ince_bant-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_kirmizi_cizgi",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Kırmızı Çizgi",
+      "description": "Siyah panel, kırmızı çizgiler ve kırmızı ışıklı logo çerçevesi. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_kirmizi_cizgi.utheme",
+      "url": "media/tema_kirmizi_cizgi.utheme",
+      "type": "application/zip",
+      "size": 30435,
+      "sha256": "a22d5d62bffcfed9d24e0392ac7830de251e19a1de3e6ca82802d2487c83c59a",
+      "thumb": "thumbs/tema_kirmizi_cizgi-gercek.jpg",
+      "themeKey": "kirmizi_cizgi",
+      "themeName": "Kırmızı Çizgi",
+      "previews": [
+        "thumbs/tema_kirmizi_cizgi-1.jpg",
+        "thumbs/tema_kirmizi_cizgi-2.jpg",
+        "thumbs/tema_kirmizi_cizgi-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_gece_kavisi",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Gece Kavisi",
+      "description": "Gece mavisi panel, solda kavisli logo bölümü. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_gece_kavisi.utheme",
+      "url": "media/tema_gece_kavisi.utheme",
+      "type": "application/zip",
+      "size": 27376,
+      "sha256": "73acab3a7507da706af0f86bf0a6c661b40a01fcbb44ae262a2e260c8bc08ee2",
+      "thumb": "thumbs/tema_gece_kavisi-gercek.jpg",
+      "themeKey": "gece_kavisi",
+      "themeName": "Gece Kavisi",
+      "previews": [
+        "thumbs/tema_gece_kavisi-1.jpg",
+        "thumbs/tema_gece_kavisi-2.jpg",
+        "thumbs/tema_gece_kavisi-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_masa_saati",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Masa Saati",
+      "description": "Lacivert panel, sağda masa saati biçiminde saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_masa_saati.utheme",
+      "url": "media/tema_masa_saati.utheme",
+      "type": "application/zip",
+      "size": 95381,
+      "sha256": "9bdf3d29b9d7dafb7d6e57a857fe411d4c488b45211f381e889907a43f53cdb7",
+      "thumb": "thumbs/tema_masa_saati-gercek.jpg",
+      "themeKey": "masa_saati",
+      "themeName": "Masa Saati",
+      "previews": [
+        "thumbs/tema_masa_saati-1.jpg",
+        "thumbs/tema_masa_saati-2.jpg",
+        "thumbs/tema_masa_saati-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_kobalt",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Kobalt",
+      "description": "Kobalt mavisi panel, turuncu dijital saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_kobalt.utheme",
+      "url": "media/tema_kobalt.utheme",
+      "type": "application/zip",
+      "size": 38909,
+      "sha256": "7151c6ae85fef863a9275914da9fc996a1f5a3ce792341b641a268d6b9845b67",
+      "thumb": "thumbs/tema_kobalt-gercek.jpg",
+      "themeKey": "kobalt",
+      "themeName": "Kobalt",
+      "previews": [
+        "thumbs/tema_kobalt-1.jpg",
+        "thumbs/tema_kobalt-2.jpg",
+        "thumbs/tema_kobalt-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_gri_kart",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Gri Kart",
+      "description": "Gri çerçeveli, açık renk program alanlı kart. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_gri_kart.utheme",
+      "url": "media/tema_gri_kart.utheme",
+      "type": "application/zip",
+      "size": 30666,
+      "sha256": "a6737fce54f6ed9bbeb0bd5ca09887306a74a3ead9be65303ce21132cd899f40",
+      "thumb": "thumbs/tema_gri_kart-gercek.jpg",
+      "themeKey": "gri_kart",
+      "themeName": "Gri Kart",
+      "previews": [
+        "thumbs/tema_gri_kart-1.jpg",
+        "thumbs/tema_gri_kart-2.jpg",
+        "thumbs/tema_gri_kart-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_rainbow_neon",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Rainbow",
+      "description": "Lacivert panel, pembe ve turuncu geçişli neon vurgular. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_rainbow_neon.utheme",
+      "url": "media/tema_rainbow_neon.utheme",
+      "type": "application/zip",
+      "size": 101236,
+      "sha256": "8f1b5d93f0d0932bfa079295b687c9db9543adacce7d425e5fee10134ef7d609",
+      "thumb": "thumbs/tema_rainbow_neon-gercek.jpg",
+      "themeKey": "rainbow_neon",
+      "themeName": "Rainbow",
+      "previews": [
+        "thumbs/tema_rainbow_neon-1.jpg",
+        "thumbs/tema_rainbow_neon-2.jpg",
+        "thumbs/tema_rainbow_neon-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_mavi_tas",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Mavi Taş",
+      "description": "Mavi taş dokulu program alanı, turuncu dijital saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_mavi_tas.utheme",
+      "url": "media/tema_mavi_tas.utheme",
+      "type": "application/zip",
+      "size": 247298,
+      "sha256": "0cd71ff9903134c9b1b24dd8ccb39ecfb281d31de9382b8917c6d62c815c8fa4",
+      "thumb": "thumbs/tema_mavi_tas-gercek.jpg",
+      "themeKey": "mavi_tas",
+      "themeName": "Mavi Taş",
+      "previews": [
+        "thumbs/tema_mavi_tas-1.jpg",
+        "thumbs/tema_mavi_tas-2.jpg",
+        "thumbs/tema_mavi_tas-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_kara_karbon",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Kara Karbon",
+      "description": "Kara karbon dokulu panel, turkuaz ayrıntılar. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_kara_karbon.utheme",
+      "url": "media/tema_kara_karbon.utheme",
+      "type": "application/zip",
+      "size": 527372,
+      "sha256": "fdca47bc6e2e5ee627c218dbb47ac228a2b1cf2b42f3dcb63caedea25b77afce",
+      "thumb": "thumbs/tema_kara_karbon-gercek.jpg",
+      "themeKey": "kara_karbon",
+      "themeName": "Kara Karbon",
+      "previews": [
+        "thumbs/tema_kara_karbon-1.jpg",
+        "thumbs/tema_kara_karbon-2.jpg",
+        "thumbs/tema_kara_karbon-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_klasik_kart",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Klasik Kart",
+      "description": "Siyah, sade kart biçiminde bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_klasik_kart.utheme",
+      "url": "media/tema_klasik_kart.utheme",
+      "type": "application/zip",
+      "size": 19325,
+      "sha256": "a6f5c44496ad5c5937cff6bd305951dd8ed78a53b9325096004dd346cd3a1216",
+      "thumb": "thumbs/tema_klasik_kart-gercek.jpg",
+      "themeKey": "klasik_kart",
+      "themeName": "Klasik Kart",
+      "previews": [
+        "thumbs/tema_klasik_kart-1.jpg",
+        "thumbs/tema_klasik_kart-2.jpg",
+        "thumbs/tema_klasik_kart-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_mavi_klasik",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Mavi Klasik",
+      "description": "Mavi kart; saat ve yayın bilgisi üstte ayrı şeritte. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_mavi_klasik.utheme",
+      "url": "media/tema_mavi_klasik.utheme",
+      "type": "application/zip",
+      "size": 40258,
+      "sha256": "cfe311c7d30ce107bf003aa098b8c7fe8171082f68611c6142a6e5e8fd221980",
+      "thumb": "thumbs/tema_mavi_klasik-gercek.jpg",
+      "themeKey": "mavi_klasik",
+      "themeName": "Mavi Klasik",
+      "previews": [
+        "thumbs/tema_mavi_klasik-1.jpg",
+        "thumbs/tema_mavi_klasik-2.jpg",
+        "thumbs/tema_mavi_klasik-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_dort_bolme",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Dört Bölme",
+      "description": "Dört bölmeli lacivert ve mor bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_dort_bolme.utheme",
+      "url": "media/tema_dort_bolme.utheme",
+      "type": "application/zip",
+      "size": 26969,
+      "sha256": "b218a741edcbe91d498240af5c7afa0fa6b2b0c2a46079378f66fa3cd29e5a78",
+      "thumb": "thumbs/tema_dort_bolme-gercek.jpg",
+      "themeKey": "dort_bolme",
+      "themeName": "Dört Bölme",
+      "previews": [
+        "thumbs/tema_dort_bolme-1.jpg",
+        "thumbs/tema_dort_bolme-2.jpg",
+        "thumbs/tema_dort_bolme-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_mavi_baslik",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Mavi Başlık",
+      "description": "Mavi başlık şeritli koyu bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_mavi_baslik.utheme",
+      "url": "media/tema_mavi_baslik.utheme",
+      "type": "application/zip",
+      "size": 13289,
+      "sha256": "7e7e0f1ae1755ebe77bd5f516d492afdf67b42f4b934c7e502f00a0b2b02e6e8",
+      "thumb": "thumbs/tema_mavi_baslik-gercek.jpg",
+      "themeKey": "mavi_baslik",
+      "themeName": "Mavi Başlık",
+      "previews": [
+        "thumbs/tema_mavi_baslik-1.jpg",
+        "thumbs/tema_mavi_baslik-2.jpg",
+        "thumbs/tema_mavi_baslik-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_egik_serit",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Eğik Şerit",
+      "description": "Eğik kenarlı üst şerit, sarı ayrıntılar. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_egik_serit.utheme",
+      "url": "media/tema_egik_serit.utheme",
+      "type": "application/zip",
+      "size": 13662,
+      "sha256": "197206062c89f3b4db402a9ccd1e1a9eba431476ccbd3a7d8987102755885765",
+      "thumb": "thumbs/tema_egik_serit-gercek.jpg",
+      "themeKey": "egik_serit",
+      "themeName": "Eğik Şerit",
+      "previews": [
+        "thumbs/tema_egik_serit-1.jpg",
+        "thumbs/tema_egik_serit-2.jpg",
+        "thumbs/tema_egik_serit-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_sarmasik",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Sarmaşık",
+      "description": "Ekranın solunda yeşil sarmaşık, koyu yeşil bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_sarmasik.utheme",
+      "url": "media/tema_sarmasik.utheme",
+      "type": "application/zip",
+      "size": 480128,
+      "sha256": "8d3454a34a9151207dc000a50ff946c1a7c96a13af44e8a9eb0b59d7c24e618c",
+      "thumb": "thumbs/tema_sarmasik-gercek.jpg",
+      "themeKey": "sarmasik",
+      "themeName": "Sarmaşık",
+      "previews": [
+        "thumbs/tema_sarmasik-1.jpg",
+        "thumbs/tema_sarmasik-2.jpg",
+        "thumbs/tema_sarmasik-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_pembe_guller",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Pembe Güller",
+      "description": "Köşelerde pembe güller, gül rengi bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_pembe_guller.utheme",
+      "url": "media/tema_pembe_guller.utheme",
+      "type": "application/zip",
+      "size": 496467,
+      "sha256": "6988ea776ffdb959ae94654045144466c20f509136feac38efe831e9322491e2",
+      "thumb": "thumbs/tema_pembe_guller-gercek.jpg",
+      "themeKey": "pembe_guller",
+      "themeName": "Pembe Güller",
+      "previews": [
+        "thumbs/tema_pembe_guller-1.jpg",
+        "thumbs/tema_pembe_guller-2.jpg",
+        "thumbs/tema_pembe_guller-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_begonvil",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Begonvil",
+      "description": "Sağ üstte pembe begonvil, koyu mor bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_begonvil.utheme",
+      "url": "media/tema_begonvil.utheme",
+      "type": "application/zip",
+      "size": 406567,
+      "sha256": "5b003d332c1cf2f66f372f39141587bb3bd13d7cae27cdfecdce049c63578695",
+      "thumb": "thumbs/tema_begonvil-gercek.jpg",
+      "themeKey": "begonvil",
+      "themeName": "Begonvil",
+      "previews": [
+        "thumbs/tema_begonvil-1.jpg",
+        "thumbs/tema_begonvil-2.jpg",
+        "thumbs/tema_begonvil-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_mor_salkim",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Mor Salkım",
+      "description": "Ekranın üstünde mor salkımlar, lacivert ve mor bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_mor_salkim.utheme",
+      "url": "media/tema_mor_salkim.utheme",
+      "type": "application/zip",
+      "size": 388687,
+      "sha256": "698af7fdbdc6ff1df0fe5cb981deaafdad3e4debc4c87e4d33698ef6a4e13d08",
+      "thumb": "thumbs/tema_mor_salkim-gercek.jpg",
+      "themeKey": "mor_salkim",
+      "themeName": "Mor Salkım",
+      "previews": [
+        "thumbs/tema_mor_salkim-1.jpg",
+        "thumbs/tema_mor_salkim-2.jpg",
+        "thumbs/tema_mor_salkim-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_kiraz_cicegi",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Kiraz Çiçeği",
+      "description": "Sağ üstte kiraz çiçekleri, pembe tonlu bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_kiraz_cicegi.utheme",
+      "url": "media/tema_kiraz_cicegi.utheme",
+      "type": "application/zip",
+      "size": 260125,
+      "sha256": "af2b3235f3eea7415d9ef0f39759a3a0bc9e0b30122a3c73a3c1397d6bd9c336",
+      "thumb": "thumbs/tema_kiraz_cicegi-gercek.jpg",
+      "themeKey": "kiraz_cicegi",
+      "themeName": "Kiraz Çiçeği",
+      "previews": [
+        "thumbs/tema_kiraz_cicegi-1.jpg",
+        "thumbs/tema_kiraz_cicegi-2.jpg",
+        "thumbs/tema_kiraz_cicegi-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_lavanta",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Lavanta",
+      "description": "Ekranın altında lavantalar, mor bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_lavanta.utheme",
+      "url": "media/tema_lavanta.utheme",
+      "type": "application/zip",
+      "size": 480874,
+      "sha256": "e83d1fdff68dad796340862d27d7860a981334adcc5a8a0a987b33b4c9a10f0d",
+      "thumb": "thumbs/tema_lavanta-gercek.jpg",
+      "themeKey": "lavanta",
+      "themeName": "Lavanta",
+      "previews": [
+        "thumbs/tema_lavanta-1.jpg",
+        "thumbs/tema_lavanta-2.jpg",
+        "thumbs/tema_lavanta-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_gelincik",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Gelincik",
+      "description": "Ekranın altında gelincikler, kırmızı ayrıntılı koyu panel. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_gelincik.utheme",
+      "url": "media/tema_gelincik.utheme",
+      "type": "application/zip",
+      "size": 435200,
+      "sha256": "f074e591b91dd9ad620c5760f3453cd7149c7fe9dbe711a8bc681cccec970dfb",
+      "thumb": "thumbs/tema_gelincik-gercek.jpg",
+      "themeKey": "gelincik",
+      "themeName": "Gelincik",
+      "previews": [
+        "thumbs/tema_gelincik-1.jpg",
+        "thumbs/tema_gelincik-2.jpg",
+        "thumbs/tema_gelincik-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_asma",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Asma",
+      "description": "Ekranın üstünde asma yaprakları ve üzümler, ahşap çerçeveli panel. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_asma.utheme",
+      "url": "media/tema_asma.utheme",
+      "type": "application/zip",
+      "size": 569018,
+      "sha256": "5884602d963a1122e75aa680fcd8c1cfee39d68b88d39528e3f8790f4a2d73b7",
+      "thumb": "thumbs/tema_asma-gercek.jpg",
+      "themeKey": "asma",
+      "themeName": "Asma",
+      "previews": [
+        "thumbs/tema_asma-1.jpg",
+        "thumbs/tema_asma-2.jpg",
+        "thumbs/tema_asma-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_zeytin",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Zeytin Dalı",
+      "description": "Köşelerde zeytin dalları, ahşap çerçeveli panel. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_zeytin.utheme",
+      "url": "media/tema_zeytin.utheme",
+      "type": "application/zip",
+      "size": 414663,
+      "sha256": "63e69681d21868073941585c181bcdf5ded7fa4f7d15205fac05ec6da1b38ab6",
+      "thumb": "thumbs/tema_zeytin-gercek.jpg",
+      "themeKey": "zeytin",
+      "themeName": "Zeytin Dalı",
+      "previews": [
+        "thumbs/tema_zeytin-1.jpg",
+        "thumbs/tema_zeytin-2.jpg",
+        "thumbs/tema_zeytin-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_tropik",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Tropik",
+      "description": "Köşelerde tropik yapraklar, yeşil bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_tropik.utheme",
+      "url": "media/tema_tropik.utheme",
+      "type": "application/zip",
+      "size": 590472,
+      "sha256": "a95e39111156a9b2c235e220c172ce55a18b07ccb0868d631a0ffc01ef722288",
+      "thumb": "thumbs/tema_tropik-gercek.jpg",
+      "themeKey": "tropik",
+      "themeName": "Tropik",
+      "previews": [
+        "thumbs/tema_tropik-1.jpg",
+        "thumbs/tema_tropik-2.jpg",
+        "thumbs/tema_tropik-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_cicekli_tv",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Çiçekli TV",
+      "description": "Köşesinde yapraklar ve papatyalar olan ahşap televizyon çerçevesi. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_cicekli_tv.utheme",
+      "url": "media/tema_cicekli_tv.utheme",
+      "type": "application/zip",
+      "size": 645218,
+      "sha256": "d9cd5de4546116db69187c3367c2da8a1842b9cd2b2c1b71200c64d1590b2664",
+      "thumb": "thumbs/tema_cicekli_tv-gercek.jpg",
+      "themeKey": "cicekli_tv",
+      "themeName": "Çiçekli TV",
+      "previews": [
+        "thumbs/tema_cicekli_tv-1.jpg",
+        "thumbs/tema_cicekli_tv-2.jpg",
+        "thumbs/tema_cicekli_tv-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_yaldizli_tablo",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Yaldızlı Tablo",
+      "description": "Ekranı yaldızlı bir tablo çerçevesi çevreler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_yaldizli_tablo.utheme",
+      "url": "media/tema_yaldizli_tablo.utheme",
+      "type": "application/zip",
+      "size": 870027,
+      "sha256": "75ce0d87376bad50da312b19e757e5dea9d8822399eff346f0bd0d5a927e6646",
+      "thumb": "thumbs/tema_yaldizli_tablo-gercek.jpg",
+      "themeKey": "yaldizli_tablo",
+      "themeName": "Yaldızlı Tablo",
+      "previews": [
+        "thumbs/tema_yaldizli_tablo-1.jpg",
+        "thumbs/tema_yaldizli_tablo-2.jpg",
+        "thumbs/tema_yaldizli_tablo-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_gemi_lombozu",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Gemi Lombozu",
+      "description": "Ekranı pirinç bir gemi lombozu çevreler. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_gemi_lombozu.utheme",
+      "url": "media/tema_gemi_lombozu.utheme",
+      "type": "application/zip",
+      "size": 946278,
+      "sha256": "0f3f7c22a34911ccb51601ebb8b98a1d6694c47f1514c8d17a4a138fca67370e",
+      "thumb": "thumbs/tema_gemi_lombozu-gercek.jpg",
+      "themeKey": "gemi_lombozu",
+      "themeName": "Gemi Lombozu",
+      "previews": [
+        "thumbs/tema_gemi_lombozu-1.jpg",
+        "thumbs/tema_gemi_lombozu-2.jpg",
+        "thumbs/tema_gemi_lombozu-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_isik_zinciri",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Işık Zinciri",
+      "description": "Ekranın üstünde ışık zinciri, amber renkli bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_isik_zinciri.utheme",
+      "url": "media/tema_isik_zinciri.utheme",
+      "type": "application/zip",
+      "size": 515530,
+      "sha256": "da6118c9ef0191e53788f4ace303c4e1cd4fda0fe3cb65af923206d03fb6b746",
+      "thumb": "thumbs/tema_isik_zinciri-gercek.jpg",
+      "themeKey": "isik_zinciri",
+      "themeName": "Işık Zinciri",
+      "previews": [
+        "thumbs/tema_isik_zinciri-1.jpg",
+        "thumbs/tema_isik_zinciri-2.jpg",
+        "thumbs/tema_isik_zinciri-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_buzlu_cam",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Buzlu Cam",
+      "description": "Köşelerde buz kristalleri, buz mavisi bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_buzlu_cam.utheme",
+      "url": "media/tema_buzlu_cam.utheme",
+      "type": "application/zip",
+      "size": 755558,
+      "sha256": "a65276a7aad5130192d9e445e3f2a57cb616b1e373dec0836b3c813966b64be5",
+      "thumb": "thumbs/tema_buzlu_cam-gercek.jpg",
+      "themeKey": "buzlu_cam",
+      "themeName": "Buzlu Cam",
+      "previews": [
+        "thumbs/tema_buzlu_cam-1.jpg",
+        "thumbs/tema_buzlu_cam-2.jpg",
+        "thumbs/tema_buzlu_cam-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_deniz_kabugu",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Deniz Kabuğu",
+      "description": "Halat çerçeve, deniz kabukları ve deniz yıldızı. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_deniz_kabugu.utheme",
+      "url": "media/tema_deniz_kabugu.utheme",
+      "type": "application/zip",
+      "size": 1079943,
+      "sha256": "92b2f8ec1cf643c90f20f15a2f769cc5ac7e4e77f72b92e53d8bf45393b8da6f",
+      "thumb": "thumbs/tema_deniz_kabugu-gercek.jpg",
+      "themeKey": "deniz_kabugu",
+      "themeName": "Deniz Kabuğu",
+      "previews": [
+        "thumbs/tema_deniz_kabugu-1.jpg",
+        "thumbs/tema_deniz_kabugu-2.jpg",
+        "thumbs/tema_deniz_kabugu-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_cam_raf",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Cam Raf",
+      "description": "Cam raf üzerinde duran koyu bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_cam_raf.utheme",
+      "url": "media/tema_cam_raf.utheme",
+      "type": "application/zip",
+      "size": 93628,
+      "sha256": "c36150c0f7ff6c1e5e4d58d6a060acbef4765431b3e5625339dd381a08d9549f",
+      "thumb": "thumbs/tema_cam_raf-gercek.jpg",
+      "themeKey": "cam_raf",
+      "themeName": "Cam Raf",
+      "previews": [
+        "thumbs/tema_cam_raf-1.jpg",
+        "thumbs/tema_cam_raf-2.jpg",
+        "thumbs/tema_cam_raf-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_beyaz_saat",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Beyaz Saat",
+      "description": "Gri bilgi paneli, sağda beyaz kadranlı çalışan analog saat. Analog saat 1.1.16.1 ve sonrasında çalışır, daha eski sürümde yeri boş kalır.",
+      "file": "tema_beyaz_saat.utheme",
+      "url": "media/tema_beyaz_saat.utheme",
+      "type": "application/zip",
+      "size": 239818,
+      "sha256": "1745b7e7aabb56be780ef9143b88b0227a2270c0c16d78257b6afbab89c64454",
+      "thumb": "thumbs/tema_beyaz_saat-gercek.jpg",
+      "themeKey": "beyaz_saat",
+      "themeName": "Beyaz Saat",
+      "previews": [
+        "thumbs/tema_beyaz_saat-1.jpg",
+        "thumbs/tema_beyaz_saat-2.jpg",
+        "thumbs/tema_beyaz_saat-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_siyah_saat",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Siyah Saat",
+      "description": "Siyah bilgi paneli, sağda siyah kadranlı çalışan analog saat. Analog saat 1.1.16.1 ve sonrasında çalışır, daha eski sürümde yeri boş kalır.",
+      "file": "tema_siyah_saat.utheme",
+      "url": "media/tema_siyah_saat.utheme",
+      "type": "application/zip",
+      "size": 236710,
+      "sha256": "8a0b77061c560a61877b36dbacf60894e931b10b236fe96ab9c0017d55eec2a4",
+      "thumb": "thumbs/tema_siyah_saat-gercek.jpg",
+      "themeKey": "siyah_saat",
+      "themeName": "Siyah Saat",
+      "previews": [
+        "thumbs/tema_siyah_saat-1.jpg",
+        "thumbs/tema_siyah_saat-2.jpg",
+        "thumbs/tema_siyah_saat-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_gumus_saat",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Gümüş Saat",
+      "description": "Gümüş çerçeveli panel, sağda çalışan analog saat. Analog saat 1.1.16.1 ve sonrasında çalışır, daha eski sürümde yeri boş kalır.",
+      "file": "tema_gumus_saat.utheme",
+      "url": "media/tema_gumus_saat.utheme",
+      "type": "application/zip",
+      "size": 292967,
+      "sha256": "44349df194e41c27d7c079d882fbe85ada2864f030f69073eed1ba8736655680",
+      "thumb": "thumbs/tema_gumus_saat-gercek.jpg",
+      "themeKey": "gumus_saat",
+      "themeName": "Gümüş Saat",
+      "previews": [
+        "thumbs/tema_gumus_saat-1.jpg",
+        "thumbs/tema_gumus_saat-2.jpg",
+        "thumbs/tema_gumus_saat-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_ahsap_saat",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Ahşap Saat",
+      "description": "Ahşap bilgi paneli, sağda Roma rakamlı çalışan analog saat. Analog saat 1.1.16.1 ve sonrasında çalışır, daha eski sürümde yeri boş kalır.",
+      "file": "tema_ahsap_saat.utheme",
+      "url": "media/tema_ahsap_saat.utheme",
+      "type": "application/zip",
+      "size": 763880,
+      "sha256": "f1ba7a26f36d9dd9f1ce02b5c2112365cd09940239aa8fe4be8dcf0f138adebb",
+      "thumb": "thumbs/tema_ahsap_saat-gercek.jpg",
+      "themeKey": "ahsap_saat",
+      "themeName": "Ahşap Saat",
+      "previews": [
+        "thumbs/tema_ahsap_saat-1.jpg",
+        "thumbs/tema_ahsap_saat-2.jpg",
+        "thumbs/tema_ahsap_saat-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_lacivert_saat",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Lacivert Saat",
+      "description": "Lacivert bilgi paneli, sağda çalışan analog saat. Analog saat 1.1.16.1 ve sonrasında çalışır, daha eski sürümde yeri boş kalır.",
+      "file": "tema_lacivert_saat.utheme",
+      "url": "media/tema_lacivert_saat.utheme",
+      "type": "application/zip",
+      "size": 239612,
+      "sha256": "8735de88626b43fc98f53f6fc3dbd15b2f29cb80ea9fcff4a5f23d0cfb6d24ed",
+      "thumb": "thumbs/tema_lacivert_saat-gercek.jpg",
+      "themeKey": "lacivert_saat",
+      "themeName": "Lacivert Saat",
+      "previews": [
+        "thumbs/tema_lacivert_saat-1.jpg",
+        "thumbs/tema_lacivert_saat-2.jpg",
+        "thumbs/tema_lacivert_saat-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_beyaz_cizgi",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Beyaz Çizgi",
+      "description": "Beyaz çizgili ve beyaz başlıklı sade bilgi paneli. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_beyaz_cizgi.utheme",
+      "url": "media/tema_beyaz_cizgi.utheme",
+      "type": "application/zip",
+      "size": 5599,
+      "sha256": "94dc4cead8b1de24dde7bcfd73a0c1e8f48803811902ba63f2a23a010263cea3",
+      "thumb": "thumbs/tema_beyaz_cizgi-gercek.jpg",
+      "themeKey": "beyaz_cizgi",
+      "themeName": "Beyaz Çizgi",
+      "previews": [
+        "thumbs/tema_beyaz_cizgi-1.jpg",
+        "thumbs/tema_beyaz_cizgi-2.jpg",
+        "thumbs/tema_beyaz_cizgi-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_kalkan",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Lacivert Kalkan",
+      "description": "Yanları kalkan biçiminde lacivert panel, turuncu ayrıntılar. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_kalkan.utheme",
+      "url": "media/tema_kalkan.utheme",
+      "type": "application/zip",
+      "size": 107913,
+      "sha256": "d973dbc964880795cb6d7a2aa142cfa09320474aa4035f6a5f3f44dfc2628f65",
+      "thumb": "thumbs/tema_kalkan-gercek.jpg",
+      "themeKey": "kalkan",
+      "themeName": "Lacivert Kalkan",
+      "previews": [
+        "thumbs/tema_kalkan-1.jpg",
+        "thumbs/tema_kalkan-2.jpg",
+        "thumbs/tema_kalkan-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_aynali_dolap",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Aynalı Dolap",
+      "description": "Yayın, bilgi paneli açılınca aynalı ahşap dolabın içine yerleşir; bilgiler çekmecelerde. Yayının çerçeveye yerleşmesi 1.1.16 ve sonrasında, bilgi paneli 1.1.15 ve sonrasında görünür. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_aynali_dolap.utheme",
+      "url": "media/tema_aynali_dolap.utheme",
+      "type": "application/zip",
+      "size": 1783469,
+      "sha256": "867a4320cfaf7b88fb5e0eaeb435861e4e560339e928604bbe7eabbd07c5da45",
+      "thumb": "thumbs/tema_aynali_dolap-gercek.jpg",
+      "themeKey": "aynali_dolap",
+      "themeName": "Aynalı Dolap",
+      "previews": [
+        "thumbs/tema_aynali_dolap-1.jpg",
+        "thumbs/tema_aynali_dolap-2.jpg",
+        "thumbs/tema_aynali_dolap-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_tv_sehpasi",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "TV Sehpası",
+      "description": "Bilgi paneli ahşap bir TV sehpası; saat ortadaki cihazda. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_tv_sehpasi.utheme",
+      "url": "media/tema_tv_sehpasi.utheme",
+      "type": "application/zip",
+      "size": 644135,
+      "sha256": "cee9e68c62bab293d6f604badc581b88161c1133393d3bc1caefff3447a4b02f",
+      "thumb": "thumbs/tema_tv_sehpasi-gercek.jpg",
+      "themeKey": "tv_sehpasi",
+      "themeName": "TV Sehpası",
+      "previews": [
+        "thumbs/tema_tv_sehpasi-1.jpg",
+        "thumbs/tema_tv_sehpasi-2.jpg",
+        "thumbs/tema_tv_sehpasi-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_mavi_alici",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Mavi Alıcı",
+      "description": "Uydu alıcısı görünümü; mavi ve gümüş gövde, dijital saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_mavi_alici.utheme",
+      "url": "media/tema_mavi_alici.utheme",
+      "type": "application/zip",
+      "size": 341724,
+      "sha256": "01ef55cc7a90fea79d43966189f183b2c2dbfa7898eb7f255cb6fa22ea991937",
+      "thumb": "thumbs/tema_mavi_alici-gercek.jpg",
+      "themeKey": "mavi_alici",
+      "themeName": "Mavi Alıcı",
+      "previews": [
+        "thumbs/tema_mavi_alici-1.jpg",
+        "thumbs/tema_mavi_alici-2.jpg",
+        "thumbs/tema_mavi_alici-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_siyah_dalga",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Siyah Dalga",
+      "description": "Uydu alıcısı görünümü; siyah gövde, amber dijital saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_siyah_dalga.utheme",
+      "url": "media/tema_siyah_dalga.utheme",
+      "type": "application/zip",
+      "size": 75153,
+      "sha256": "669991442bc640c41e13b974d3ce0f82e2668fa0b5dbd2146d3143d1b5d0aef1",
+      "thumb": "thumbs/tema_siyah_dalga-gercek.jpg",
+      "themeKey": "siyah_dalga",
+      "themeName": "Siyah Dalga",
+      "previews": [
+        "thumbs/tema_siyah_dalga-1.jpg",
+        "thumbs/tema_siyah_dalga-2.jpg",
+        "thumbs/tema_siyah_dalga-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_gumus_dalga",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Gümüş Dalga",
+      "description": "Uydu alıcısı görünümü; gümüş gövde, turkuaz dijital saat. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "file": "tema_gumus_dalga.utheme",
+      "url": "media/tema_gumus_dalga.utheme",
+      "type": "application/zip",
+      "size": 115743,
+      "sha256": "487ffe0438ccb422f02001c62f0a86e1b6ec9c1729e28caa72120d93e298970b",
+      "thumb": "thumbs/tema_gumus_dalga-gercek.jpg",
+      "themeKey": "gumus_dalga",
+      "themeName": "Gümüş Dalga",
+      "previews": [
+        "thumbs/tema_gumus_dalga-1.jpg",
+        "thumbs/tema_gumus_dalga-2.jpg",
+        "thumbs/tema_gumus_dalga-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_haber_bandi",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Haber Bandı",
+      "description": "Haber bandı görünümü; altta kırmızı başlıklı kayan yayın akışı. Kayan yayın akışı 1.1.16 ve sonrasında, bilgi paneli 1.1.15 ve sonrasında görünür. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_haber_bandi.utheme",
+      "url": "media/tema_haber_bandi.utheme",
+      "type": "application/zip",
+      "size": 54416,
+      "sha256": "70b723b1372da83f4c45edfff341dd38fb0c21dd1bf383446f555af849db882c",
+      "thumb": "thumbs/tema_haber_bandi-gercek.jpg",
+      "themeKey": "haber_bandi",
+      "themeName": "Haber Bandı",
+      "previews": [
+        "thumbs/tema_haber_bandi-1.jpg",
+        "thumbs/tema_haber_bandi-2.jpg",
+        "thumbs/tema_haber_bandi-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_cam_rehber",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Cam Rehber",
+      "description": "Turkuaz cam panel, altında kayan yayın akışı. Kayan yayın akışı 1.1.16 ve sonrasında, bilgi paneli 1.1.15 ve sonrasında görünür.",
+      "file": "tema_cam_rehber.utheme",
+      "url": "media/tema_cam_rehber.utheme",
+      "type": "application/zip",
+      "size": 39228,
+      "sha256": "8d00a6dbef8af092bac4ca51248f28f56f3e8ead2fc3ece585906504504b2664",
+      "thumb": "thumbs/tema_cam_rehber-gercek.jpg",
+      "themeKey": "cam_rehber",
+      "themeName": "Cam Rehber",
+      "previews": [
+        "thumbs/tema_cam_rehber-1.jpg",
+        "thumbs/tema_cam_rehber-2.jpg",
+        "thumbs/tema_cam_rehber-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_program_karti",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Program Kartı",
+      "description": "Program açıklamasını da gösteren amber renkli kart. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_program_karti.utheme",
+      "url": "media/tema_program_karti.utheme",
+      "type": "application/zip",
+      "size": 195526,
+      "sha256": "3f3db1f7cef40055fc2ddc8e9eff046fb99a06aed83d2d5393f45d3c226dac9f",
+      "thumb": "thumbs/tema_program_karti-gercek.jpg",
+      "themeKey": "program_karti",
+      "themeName": "Program Kartı",
+      "previews": [
+        "thumbs/tema_program_karti-1.jpg",
+        "thumbs/tema_program_karti-2.jpg",
+        "thumbs/tema_program_karti-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_deri_defter",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Deri Defter",
+      "description": "Deri defter görünümü; program açıklaması ve kayan yayın akışı. Kayan yayın akışı 1.1.16 ve sonrasında, bilgi paneli 1.1.15 ve sonrasında görünür. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_deri_defter.utheme",
+      "url": "media/tema_deri_defter.utheme",
+      "type": "application/zip",
+      "size": 890253,
+      "sha256": "30f657bf9cbc509354e9eda2ccc3c92947ff4de581a6f1766cfca8d18bd27eb7",
+      "thumb": "thumbs/tema_deri_defter-gercek.jpg",
+      "themeKey": "deri_defter",
+      "themeName": "Deri Defter",
+      "previews": [
+        "thumbs/tema_deri_defter-1.jpg",
+        "thumbs/tema_deri_defter-2.jpg",
+        "thumbs/tema_deri_defter-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_mavi_rehber",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Mavi Rehber",
+      "description": "Mavi panel; program açıklaması, sıradaki program ve kayan yayın akışı. Kayan yayın akışı 1.1.16 ve sonrasında, bilgi paneli 1.1.15 ve sonrasında görünür.",
+      "file": "tema_mavi_rehber.utheme",
+      "url": "media/tema_mavi_rehber.utheme",
+      "type": "application/zip",
+      "size": 45926,
+      "sha256": "15e3a9f870f4d4f0365285a24a6351c646c51270ad621fdf8f05c65ec08d0643",
+      "thumb": "thumbs/tema_mavi_rehber-gercek.jpg",
+      "themeKey": "mavi_rehber",
+      "themeName": "Mavi Rehber",
+      "previews": [
+        "thumbs/tema_mavi_rehber-1.jpg",
+        "thumbs/tema_mavi_rehber-2.jpg",
+        "thumbs/tema_mavi_rehber-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_istasyon_panosu",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "İstasyon Panosu",
+      "description": "İstasyon panosu görünümü; sarı dijital rakamlar ve kayan yayın akışı. Kayan yayın akışı 1.1.16 ve sonrasında, bilgi paneli 1.1.15 ve sonrasında görünür. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_istasyon_panosu.utheme",
+      "url": "media/tema_istasyon_panosu.utheme",
+      "type": "application/zip",
+      "size": 296952,
+      "sha256": "3fbc66e75a32af3d275aeba615d5cbf00946c1b1e3a3405707ea74d1bbd3c968",
+      "thumb": "thumbs/tema_istasyon_panosu-gercek.jpg",
+      "themeKey": "istasyon_panosu",
+      "themeName": "İstasyon Panosu",
+      "previews": [
+        "thumbs/tema_istasyon_panosu-1.jpg",
+        "thumbs/tema_istasyon_panosu-2.jpg",
+        "thumbs/tema_istasyon_panosu-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_mor_istanbul",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Mor İstanbul",
+      "description": "Mor renkler, panelin üstünde İstanbul Boğazı manzarası. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_mor_istanbul.utheme",
+      "url": "media/tema_mor_istanbul.utheme",
+      "type": "application/zip",
+      "size": 906282,
+      "sha256": "15066b362d679f376af973a01b8dd48612dc6e33e8b21599d32093f50480a5ac",
+      "thumb": "thumbs/tema_mor_istanbul-gercek.jpg",
+      "themeKey": "mor_istanbul",
+      "themeName": "Mor İstanbul",
+      "previews": [
+        "thumbs/tema_mor_istanbul-1.jpg",
+        "thumbs/tema_mor_istanbul-2.jpg",
+        "thumbs/tema_mor_istanbul-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_ramazan",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Hoş Geldin Ramazan",
+      "description": "Ramazan teması: cami silüeti, kandiller ve mahya; imsak, iftar ve kalan süre. İmsak, iftar ve kalan süre 1.1.16.1 ve sonrasında görünür, daha eski sürümde yerleri boş kalır. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_ramazan.utheme",
+      "url": "media/tema_ramazan.utheme",
+      "type": "application/zip",
+      "size": 917157,
+      "sha256": "674213ab9d90d3e3cdf433448a0239b852240fd3f26d8e710cd26037fa0563b0",
+      "thumb": "thumbs/tema_ramazan-gercek.jpg",
+      "themeKey": "ramazan",
+      "themeName": "Hoş Geldin Ramazan",
+      "previews": [
+        "thumbs/tema_ramazan-1.jpg",
+        "thumbs/tema_ramazan-2.jpg",
+        "thumbs/tema_ramazan-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_istanbul_silueti",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "İstanbul Silüeti",
+      "description": "Siyah ve altın renkler, panelin üstünde İstanbul silüeti. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_istanbul_silueti.utheme",
+      "url": "media/tema_istanbul_silueti.utheme",
+      "type": "application/zip",
+      "size": 384492,
+      "sha256": "35bf37a3672eee5226ee8f7af0a68e78f712e8bcdf2ed2a33e9ceb463cd4cd1b",
+      "thumb": "thumbs/tema_istanbul_silueti-gercek.jpg",
+      "themeKey": "istanbul_silueti",
+      "themeName": "İstanbul Silüeti",
+      "previews": [
+        "thumbs/tema_istanbul_silueti-1.jpg",
+        "thumbs/tema_istanbul_silueti-2.jpg",
+        "thumbs/tema_istanbul_silueti-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_parti",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Parti",
+      "description": "Doğum günü teması: balonlar, hediye kutusu ve pasta. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_parti.utheme",
+      "url": "media/tema_parti.utheme",
+      "type": "application/zip",
+      "size": 669345,
+      "sha256": "beeaa405058d8b65f41fa1b7787f30784e7e199e27d607a43e49fdaa813360dc",
+      "thumb": "thumbs/tema_parti-gercek.jpg",
+      "themeKey": "parti",
+      "themeName": "Parti",
+      "previews": [
+        "thumbs/tema_parti-1.jpg",
+        "thumbs/tema_parti-2.jpg",
+        "thumbs/tema_parti-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
       "id": "tema_shape_tuplu",
       "added": "2026-12-26",
       "category": "theme",
       "title": "Tüplü TV Ahşap",
-      "description": "Yayın, bilgi paneli açılınca ahşap kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Yayın, bilgi paneli açılınca ahşap kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_shape_tuplu.utheme",
       "url": "media/tema_shape_tuplu.utheme",
       "type": "application/zip",
-      "size": 1132878,
-      "sha256": "c2929e52221f027cb56f11da263952148ea0c5515db833db487dff6bbdde2460",
+      "size": 1184466,
+      "sha256": "d824d5a126c4ac7cb2e4c2f7ef8d49bb67475a43c4ea6dc87d6db263466139ea",
       "thumb": "thumbs/tema_shape_tuplu-gercek.jpg",
       "themeKey": "shape_tuplu",
       "themeName": "Tüplü TV Ahşap",
@@ -2132,12 +3807,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Tüplü TV Ceviz",
-      "description": "Yayın, bilgi paneli açılınca ceviz kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Yayın, bilgi paneli açılınca ceviz kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_shape_tuplu2.utheme",
       "url": "media/tema_shape_tuplu2.utheme",
       "type": "application/zip",
-      "size": 1914296,
-      "sha256": "430ef7e6afa8c63fdcdb43d8b7f6b1644b41acbdde682592f6751d8e550a1a32",
+      "size": 1989213,
+      "sha256": "813defd1857019104e0e3ea63a4b6a4dc1eb57cbe7d864c71cfcc29e0a1283f4",
       "thumb": "thumbs/tema_shape_tuplu2-gercek.jpg",
       "themeKey": "shape_tuplu2",
       "themeName": "Tüplü TV Ceviz",
@@ -2157,12 +3832,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Tüplü TV Siyah",
-      "description": "Yayın, bilgi paneli açılınca siyah kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Yayın, bilgi paneli açılınca siyah kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_shape_tuplu3.utheme",
       "url": "media/tema_shape_tuplu3.utheme",
       "type": "application/zip",
-      "size": 1195651,
-      "sha256": "fc7077378cf14dbad8c1df66301abbf6004c1ce0771caee59845dbbccd9fdcf7",
+      "size": 1257312,
+      "sha256": "d9a51732b36a10f0d91d3c7eb28fdc4d73ab8840d75acce6aa8045511d5e6c55",
       "thumb": "thumbs/tema_shape_tuplu3-gercek.jpg",
       "themeKey": "shape_tuplu3",
       "themeName": "Tüplü TV Siyah",
@@ -2182,12 +3857,12 @@
       "added": "2026-12-26",
       "category": "theme",
       "title": "Tüplü TV Gri",
-      "description": "Yayın, bilgi paneli açılınca gri-siyah kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar.",
+      "description": "Yayın, bilgi paneli açılınca gri-siyah kasalı tüplü televizyonun camına yerleşir. Bu bilgi paneli 1.1.15 ve sonrasında görünür; eski sürümlerde standart panel çıkar. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
       "file": "tema_shape_tuplu4.utheme",
       "url": "media/tema_shape_tuplu4.utheme",
       "type": "application/zip",
-      "size": 1224578,
-      "sha256": "17d0f4b2c88982e614833b194d428af63fc2a70418bdd111e72f3e7afe4dad3d",
+      "size": 1282620,
+      "sha256": "8f879b4768117bba10c5059846aa4b3ad0338124dbe72a79bd8a81d4fe47902b",
       "thumb": "thumbs/tema_shape_tuplu4-gercek.jpg",
       "themeKey": "shape_tuplu4",
       "themeName": "Tüplü TV Gri",
@@ -2195,6 +3870,56 @@
         "thumbs/tema_shape_tuplu4-1.jpg",
         "thumbs/tema_shape_tuplu4-2.jpg",
         "thumbs/tema_shape_tuplu4-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_krem_tv",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Krem Tüplü TV",
+      "description": "Yayın, bilgi paneli açılınca krem kasalı tüplü televizyonun camına yerleşir. Yayının çerçeveye yerleşmesi 1.1.16 ve sonrasında, bilgi paneli 1.1.15 ve sonrasında görünür. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_krem_tv.utheme",
+      "url": "media/tema_krem_tv.utheme",
+      "type": "application/zip",
+      "size": 1013579,
+      "sha256": "4d9a123dab9183f63aaec159c49859a22853d01bfd8043d472aa6150a5f6f91e",
+      "thumb": "thumbs/tema_krem_tv-gercek.jpg",
+      "themeKey": "krem_tv",
+      "themeName": "Krem Tüplü TV",
+      "previews": [
+        "thumbs/tema_krem_tv-1.jpg",
+        "thumbs/tema_krem_tv-2.jpg",
+        "thumbs/tema_krem_tv-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_turuncu_tv",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Turuncu Tüplü TV",
+      "description": "Yayın, bilgi paneli açılınca turuncu kasalı tüplü televizyonun camına yerleşir. Yayının çerçeveye yerleşmesi 1.1.16 ve sonrasında, bilgi paneli 1.1.15 ve sonrasında görünür. Kanal listesinin üstündeki amblem 1.1.16.1 ve sonrasında görünür.",
+      "file": "tema_turuncu_tv.utheme",
+      "url": "media/tema_turuncu_tv.utheme",
+      "type": "application/zip",
+      "size": 1354451,
+      "sha256": "8f72bc62a5657bd14bab64f3e0f42bc799b2e3d34070844fd553b1ac37b1f62a",
+      "thumb": "thumbs/tema_turuncu_tv-gercek.jpg",
+      "themeKey": "turuncu_tv",
+      "themeName": "Turuncu Tüplü TV",
+      "previews": [
+        "thumbs/tema_turuncu_tv-1.jpg",
+        "thumbs/tema_turuncu_tv-2.jpg",
+        "thumbs/tema_turuncu_tv-3.jpg"
       ],
       "previewTitles": [
         "Bilgi çubuğu",
