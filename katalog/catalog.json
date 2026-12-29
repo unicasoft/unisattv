@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "categories": [
     {
       "id": "theme",
@@ -1920,6 +1920,31 @@
         "thumbs/tema_shape_vu-1.jpg",
         "thumbs/tema_shape_vu-2.jpg",
         "thumbs/tema_shape_vu-3.jpg"
+      ],
+      "previewTitles": [
+        "Bilgi çubuğu",
+        "Menü",
+        "Kanal listesi"
+      ]
+    },
+    {
+      "id": "tema_shape_dijital_ekran",
+      "added": "2026-12-29",
+      "category": "theme",
+      "title": "Dijital Ekran",
+      "description": "Koyu lacivert dijital panel: altta kayan yayın akışı, sağda sinyal, kalite ve ses için üç dikey ışık çubuğu, büyük saat. Kayan yayın akışı ve ses çubuğu 1.1.15.6 ve sonrasında, bilgi paneli 1.1.15 ve sonrasında görünür.",
+      "file": "tema_shape_dijital_ekran.utheme",
+      "url": "media/tema_shape_dijital_ekran.utheme",
+      "type": "application/zip",
+      "size": 165062,
+      "sha256": "7bbae602453c895b67d1281d7ecd0f231d290b66fc6c1415b2aa84697bc1768d",
+      "thumb": "thumbs/tema_shape_dijital_ekran-gercek.jpg",
+      "themeKey": "shape_dijital_ekran",
+      "themeName": "Dijital Ekran",
+      "previews": [
+        "thumbs/tema_shape_dijital_ekran-1.jpg",
+        "thumbs/tema_shape_dijital_ekran-2.jpg",
+        "thumbs/tema_shape_dijital_ekran-3.jpg"
       ],
       "previewTitles": [
         "Bilgi çubuğu",
