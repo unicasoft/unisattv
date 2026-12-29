@@ -21,17 +21,17 @@
 <!-- UniSat TV (Google Play) sürümünün metni; kutu sürümününki UniTV-IPTV-TEMA/app/assets. Bu dosya hem uygulamada (Ayarlar > Sistem > Uygulama hakkında > Gizlilik politikası) hem web
      sayfası olarak kullanılır; Google Play'e bu sayfanın yayımlandığı adres verilir. -->
 <h1>UniSat TV Gizlilik Politikası</h1>
-<p class="date">Son güncelleme: 10.11.2026</p>
+<p class="date">Son güncelleme: 29.12.2026</p>
 
-<p>UniSat TV; USB uydu alıcısı (DVB-S2) ve IPTV için bir TV uygulamasıdır.
+<p>UniSat TV; USB uydu alıcısı (DVB-S2), bazı Android TV'lerin dahili uydu tuneri ve IPTV için bir TV uygulamasıdır.
 Bu sayfa, uygulamanın hangi bilgileri kullandığını, nerede sakladığını ve kimlerle paylaştığını anlatır.</p>
 
 <h2>Kısaca</h2>
 <ul>
 <li>Hesap açılmaz, kayıt istenmez.</li>
 <li>Reklam, analiz ya da kullanıcı izleme aracı yoktur.</li>
-<li>Kişisel bilgileriniz geliştiriciye gönderilmez, satılmaz, başkasıyla paylaşılmaz.</li>
-<li>Bilgileriniz yalnız cihazınızda saklanır.</li>
+<li>Hesap bilgileriniz, IPTV ve kart sunucusu bilgileriniz geliştiriciye gönderilmez; hiçbir bilgi satılmaz.</li>
+<li>Listeleriniz, hesaplarınız ve ayarlarınız yalnız cihazınızda saklanır. Bir sorun olursa kimlik içermeyen teknik rapor gönderilir ("Sorun raporları").</li>
 </ul>
 
 <h2>İçerik</h2>
@@ -59,9 +59,20 @@ verileri silindiğinde silinir. İndirilenler klasörüne aldığınız yedek do
 gizlilik koşulları kendi sahiplerine aittir.</li>
 <li><b>Türksat frekans listesi:</b> "Türksat listesini güncelle" seçildiğinde turksat.com.tr adresinden indirilir.</li>
 <li><b>Hava durumu:</b> açıksa, ayarlarda seçtiğiniz şehrin adı Meteoroloji Genel Müdürlüğü'ne
-(mgm.gov.tr) ya da Open-Meteo'ya (open-meteo.com) gönderilir. Konumunuz (GPS) kullanılmaz.</li>
+(mgm.gov.tr) ya da Open-Meteo'ya (open-meteo.com) gönderilir. Yurt dışındaki şehirlerde şehrin merkez koordinatı da gönderilebilir.</li>
+<li><b>Bilgi hizmetleri ve katalog:</b> kanalların program bilgisi, döviz ve piyasa değerleri, namaz vakitleri, film ve dizi bilgileri, tema ve logo kataloğu ile güncelleme bilgisi internetten indirilir. Namaz vakti için yalnız seçtiğiniz şehir ya da ilçe gönderilir (ezanvakti.emushaf.net, aladhan.com). Katalogda puan verir ya da bir öğe indirirseniz, aynı cihazın iki kez sayılmaması için uygulamanın ürettiği rastgele bir numara da gönderilir ve puanla birlikte saklanır; bu numara cihazınızın ya da hesabınızın kimliği değildir. IPTV listenizde konusu bulunmayan bir film seçildiğinde ya da oynatıldığında, yılı, yönetmeni, oyuncuları ve konusu Wikidata ve Vikipedi'den istenir; yalnız filmin numarası ya da sayfa adı gönderilir, izlediğiniz yayının adresi ve hesabınız gönderilmez.</li>
+<li><b>Koşullu erişim:</b> kart sunucusunu adıyla eklediyseniz, bu ad IP adresini bulmak için Cloudflare'e (1.1.1.1), yanıt gelmezse Google'a (8.8.8.8) şifreli sorulur. Kullanıcı adı ve şifre gönderilmez.</li>
+<li><b>Sorun raporları:</b> uygulama çöker ya da kilitlenir, görüntü donar, kart sunucusuna ulaşılamaz ya da dahili tunerde kanal açılamazsa, aşağıdaki teknik rapor geliştiricinin Cloudflare üzerindeki sunucusuna gönderilir.</li>
 </ul>
 <p>Uydu yayınları internetten değil, alıcınızdan gelir.</p>
+
+<h2>Sorun raporları</h2>
+<ul>
+<li>İçinde olanlar: cihazın markası, modeli, Android ve uygulama sürümü, işlemci, ekran ve video çözücü bilgisi, takılı USB cihazlarının ve TV girişlerinin adları, hatanın teknik izi, son sorunların saati, donan ya da açılamayan kanalın adı ve sinyal değeri.</li>
+<li>İçinde olmayanlar: ad, e-posta, hesap, şifre, IPTV ya da kart sunucusu adresi, cihaz ya da reklam kimliği, konum.</li>
+<li>IP adresiniz rapora yazılmaz; yalnız aşırı gönderimi önlemek için kısa süre sayılır.</li>
+<li>Raporlar yalnız sorunları gidermek için kullanılır, başkasıyla paylaşılmaz ve en geç 7 gün sonra silinir.</li>
+</ul>
 
 <h2>İzinler ve ne için kullanıldıkları</h2>
 <ul>
@@ -69,7 +80,13 @@ gizlilik koşulları kendi sahiplerine aittir.</li>
 ekranında yapılır. Ses, cihazınızın konuşma tanıma hizmetine (genellikle Google) verilir; UniSat TV sesi
 kaydetmez, saklamaz, geliştiriciye göndermez.
 Bu hizmetin koşulları hizmeti sağlayan şirkete aittir.</li>
+<li><b>Yaklaşık konum:</b> yalnız Hava durumu ya da Namaz vakitleri ayarında "Konumdan bul"u seçtiğinizde ve izin
+verdiğinizde, bulunduğunuz şehri bir kez bulmak için kullanılır. Şehir adını bulmak için konum, cihazınızın adres
+hizmetine (genellikle Google) sorulabilir. UniSat TV konumun kendisini saklamaz ve geliştiriciye göndermez; yalnız
+bulunan şehir ve ilçe ayarlarınıza yazılır, hava durumu ve namaz vakti için kullanılır. İzin vermezseniz şehri
+listeden kendiniz seçersiniz.</li>
 <li><b>USB:</b> USB uydu alıcısıyla haberleşmek için.</li>
+<li><b>TV kanal listesi:</b> Android TV'nizin kendi uydu tuneri varsa, TV'nin kanal listesini okuyup kanalları açmak için, siz izin verince. Liste cihazınızda kalır.</li>
 <li><b>Depolama:</b> genel dosya izni istenmez. Kayıtlar uygulamanın kendi klasörüne yazılır; m3u dosyası,
 cihazda varsa sistemin dosya seçicisiyle, sizin seçtiğiniz tek dosya olarak okunur.</li>
 <li><b>Diğer uygulamaların üzerinde gösterme, açılışta başlatma, kesin alarm, uyanık tutma:</b>
